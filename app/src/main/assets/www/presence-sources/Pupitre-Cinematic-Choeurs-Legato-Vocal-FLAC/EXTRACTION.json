@@ -1,0 +1,1388 @@
+{
+  "record": "1193957",
+  "license": "CC-BY-4.0",
+  "sourceArchiveChecksumNotFullyVerified": true,
+  "entryCRCVerified": true,
+  "contiguousPCMExcerpts": [
+    {
+      "source": "FULL/female1/long_tones/pp/f1_long_pp_u.wav",
+      "sourceSHA256": "c3be1ef2d6db8431d848d720640975950297763a072dac7372ad7abf5b4740d1",
+      "startFrame": 162204,
+      "endFrame": 284092,
+      "pcmSHA256": "3d441c02e9601c1fa3032036d782ca0b6f80d489399f967d4c88e0a6808a4d2d"
+    },
+    {
+      "source": "FULL/female1/long_tones/pp/f1_long_pp_u.wav",
+      "sourceSHA256": "c3be1ef2d6db8431d848d720640975950297763a072dac7372ad7abf5b4740d1",
+      "startFrame": 319284,
+      "endFrame": 442052,
+      "pcmSHA256": "15e37178015ecb3e8169efe41342ef279569912514d64e5aec5d1fad9906aaf3"
+    },
+    {
+      "source": "FULL/female1/long_tones/pp/f1_long_pp_a.wav",
+      "sourceSHA256": "3fe2e75c0977b3f08266b6e31f225572e5656522812b045ae63e0c293e311004",
+      "startFrame": 182884,
+      "endFrame": 281012,
+      "pcmSHA256": "7cdbb45381f8cad5304681421df91442942bfa2c43543398e289bd610fdb93d9"
+    },
+    {
+      "source": "FULL/female1/long_tones/pp/f1_long_pp_a.wav",
+      "sourceSHA256": "3fe2e75c0977b3f08266b6e31f225572e5656522812b045ae63e0c293e311004",
+      "startFrame": 312684,
+      "endFrame": 431492,
+      "pcmSHA256": "1b82ebdd230e704b8fad070d9c56901436aaac6ea3f315b6315ab5fdb5248587"
+    },
+    {
+      "source": "FULL/female1/long_tones/straight/f1_long_straight_u.wav",
+      "sourceSHA256": "6eb6c64b7c9d9a53a0e6ca192689dde027dde7addef89c97929b3848de730d42",
+      "startFrame": 159564,
+      "endFrame": 259012,
+      "pcmSHA256": "a50d8052cd59033f714116541af1a378b8b98af1ee64a83d955da6b01a5fe82b"
+    },
+    {
+      "source": "FULL/female1/long_tones/straight/f1_long_straight_u.wav",
+      "sourceSHA256": "6eb6c64b7c9d9a53a0e6ca192689dde027dde7addef89c97929b3848de730d42",
+      "startFrame": 296844,
+      "endFrame": 420932,
+      "pcmSHA256": "a18081b704d0e4d6f79fa928c235504f5eb483d82426126695000771dd9ffded"
+    },
+    {
+      "source": "FULL/female1/long_tones/straight/f1_long_straight_a.wav",
+      "sourceSHA256": "e1ff90d89de7e30a4dd717dd642173e57b083832f38e74eb8033d349c02bc340",
+      "startFrame": 202684,
+      "endFrame": 302132,
+      "pcmSHA256": "829ff6a9aca25a88cca825a475cb7225ca52093ccfa6bb8e7b289e6034f994e3"
+    },
+    {
+      "source": "FULL/female1/long_tones/straight/f1_long_straight_a.wav",
+      "sourceSHA256": "e1ff90d89de7e30a4dd717dd642173e57b083832f38e74eb8033d349c02bc340",
+      "startFrame": 336884,
+      "endFrame": 472412,
+      "pcmSHA256": "f79b3f55b687b7449537127d4a40743009701129a93550f52787a79157618990"
+    },
+    {
+      "source": "FULL/male3/long_tones/pp/m3_long_pp_a.wav",
+      "sourceSHA256": "2851666f31ec63da34be03f8571e45ec96b08f3d3634c1fb3d9458f847bd5525",
+      "startFrame": 228644,
+      "endFrame": 329852,
+      "pcmSHA256": "e8f2e7bf99588f9555f25f139259b4ff2eb6dd84cff79c8d01ae2b20e9b4c1e5"
+    },
+    {
+      "source": "FULL/male3/long_tones/pp/m3_long_pp_u.wav",
+      "sourceSHA256": "6ceb178df94be0e218a67659b425328e8dfd24c4a34099ba404f63191ea7e3dc",
+      "startFrame": 130964,
+      "endFrame": 211932,
+      "pcmSHA256": "e91fd55bc9b80c5d34c3078c3fa3294adfb5b08b61de29d1d059cd0497076863"
+    },
+    {
+      "source": "FULL/male3/long_tones/pp/m3_long_pp_u.wav",
+      "sourceSHA256": "6ceb178df94be0e218a67659b425328e8dfd24c4a34099ba404f63191ea7e3dc",
+      "startFrame": 233044,
+      "endFrame": 343492,
+      "pcmSHA256": "554a88f8337b88fb213d64d0a09eae314e02e4f4b18af76bda822bcdf2da0263"
+    },
+    {
+      "source": "FULL/male3/long_tones/straight/m3_long_straight_a.wav",
+      "sourceSHA256": "0220658c4ac8b96392c2bbcc3348fa757ed6264185610d31daef87ec0399cf4f",
+      "startFrame": 14804,
+      "endFrame": 159132,
+      "pcmSHA256": "368822a5013d45061e219348e30293ae67e110c3122cb0caa9e4a72df46fb2c4"
+    },
+    {
+      "source": "FULL/male3/long_tones/straight/m3_long_straight_a.wav",
+      "sourceSHA256": "0220658c4ac8b96392c2bbcc3348fa757ed6264185610d31daef87ec0399cf4f",
+      "startFrame": 191684,
+      "endFrame": 336892,
+      "pcmSHA256": "f555293b11306533257ced3de4037cd08764cdd463a4b02b975aaef0c0a85c5a"
+    },
+    {
+      "source": "FULL/male3/long_tones/straight/m3_long_straight_a.wav",
+      "sourceSHA256": "0220658c4ac8b96392c2bbcc3348fa757ed6264185610d31daef87ec0399cf4f",
+      "startFrame": 362404,
+      "endFrame": 502772,
+      "pcmSHA256": "d24e62fcb55cd2687c01bc2087fa216b790f50fd9f72966aa5d4ca3262a5deea"
+    },
+    {
+      "source": "FULL/male3/long_tones/straight/m3_long_straight_u.wav",
+      "sourceSHA256": "46ea405124a2763cc1acfa92a00878fc5ee8f1bb9b00f592b1ca2c2e4d053f7f",
+      "startFrame": 15244,
+      "endFrame": 140652,
+      "pcmSHA256": "48407009d3d5595233dd962ecd99d8874820a8e5f6c137279bd3390546634a35"
+    },
+    {
+      "source": "FULL/male3/long_tones/straight/m3_long_straight_u.wav",
+      "sourceSHA256": "46ea405124a2763cc1acfa92a00878fc5ee8f1bb9b00f592b1ca2c2e4d053f7f",
+      "startFrame": 189044,
+      "endFrame": 325892,
+      "pcmSHA256": "f815ef841e7b820687e7633b682fbc05c6a675e8dbdcef22407947dc97a541ba"
+    },
+    {
+      "source": "FULL/male3/long_tones/straight/m3_long_straight_u.wav",
+      "sourceSHA256": "46ea405124a2763cc1acfa92a00878fc5ee8f1bb9b00f592b1ca2c2e4d053f7f",
+      "startFrame": 371644,
+      "endFrame": 548972,
+      "pcmSHA256": "0ac28a4c3c3ccdc0d1310737728f4cdb5d6a37e430087545547c3f69469f0d9c"
+    },
+    {
+      "source": "FULL/male3/long_tones/forte/m3_long_forte_u.wav",
+      "sourceSHA256": "884dd95db21a996aa51bcd7dc7f6e9094018f42aa1a9bcda037c501f8f66ee84",
+      "startFrame": 119084,
+      "endFrame": 215452,
+      "pcmSHA256": "9a7db4909a02256b44eafb4550a2cb3bcc518409a085146a38f20a36230f6e62"
+    },
+    {
+      "source": "FULL/male3/long_tones/forte/m3_long_forte_u.wav",
+      "sourceSHA256": "884dd95db21a996aa51bcd7dc7f6e9094018f42aa1a9bcda037c501f8f66ee84",
+      "startFrame": 222484,
+      "endFrame": 306972,
+      "pcmSHA256": "f45c94ba32070b3d777c466c1b98eb294f7d0d817fd0d8a5f624c191ad058352"
+    },
+    {
+      "source": "FULL/male3/long_tones/forte/m3_long_forte_a.wav",
+      "sourceSHA256": "7ed3ce85e98c8d905958454dedefbf3b292d5d36a26d2b9d3a67eb7ec95e9586",
+      "startFrame": 13924,
+      "endFrame": 113372,
+      "pcmSHA256": "fd10393e0b871577f768b236727ee0241d5142d1eeeb8049da5f65f50151d43b"
+    },
+    {
+      "source": "FULL/male3/long_tones/forte/m3_long_forte_a.wav",
+      "sourceSHA256": "7ed3ce85e98c8d905958454dedefbf3b292d5d36a26d2b9d3a67eb7ec95e9586",
+      "startFrame": 213684,
+      "endFrame": 313132,
+      "pcmSHA256": "ce49d99b99bd8f4a82b1c9b8591258c2a466bf91b6e09c8a18ff8c52aba0a9a9"
+    },
+    {
+      "source": "FULL/male2/long_tones/pp/m2_long_pp_a.wav",
+      "sourceSHA256": "2139d1d58b82ee64f569ca907a75f69cf626cb5bcdeeb291c683b334554a961b",
+      "startFrame": 13044,
+      "endFrame": 87852,
+      "pcmSHA256": "c6f62b1b1b767728c20612e2a98c85590b97fad78281274594971488eb78e9d8"
+    },
+    {
+      "source": "FULL/male2/long_tones/pp/m2_long_pp_a.wav",
+      "sourceSHA256": "2139d1d58b82ee64f569ca907a75f69cf626cb5bcdeeb291c683b334554a961b",
+      "startFrame": 247124,
+      "endFrame": 384852,
+      "pcmSHA256": "a6ed69aee59d6fb4b94f0cf8432a5953c6b83ebeadbc2ffae8e05ec77d3e1742"
+    },
+    {
+      "source": "FULL/male2/long_tones/pp/m2_long_pp_u.wav",
+      "sourceSHA256": "c9262583c3928058eabd82c2d79968c4c60f35ec84cf0e6192b6cdb6715635b2",
+      "startFrame": 16124,
+      "endFrame": 84332,
+      "pcmSHA256": "09301eb66fe8acaa3170a374531b3ff2529dd37825982ad73b493c7de2a9fefd"
+    },
+    {
+      "source": "FULL/male2/long_tones/pp/m2_long_pp_u.wav",
+      "sourceSHA256": "c9262583c3928058eabd82c2d79968c4c60f35ec84cf0e6192b6cdb6715635b2",
+      "startFrame": 141084,
+      "endFrame": 257252,
+      "pcmSHA256": "de38321e5c8535b3b74028d55e4afea027487852ce5be812ddce92c2cd119f9d"
+    },
+    {
+      "source": "FULL/male2/long_tones/pp/m2_long_pp_u.wav",
+      "sourceSHA256": "c9262583c3928058eabd82c2d79968c4c60f35ec84cf0e6192b6cdb6715635b2",
+      "startFrame": 286284,
+      "endFrame": 433692,
+      "pcmSHA256": "e88337a6f40a20222c8f3b593854fc3e53efc7f07cea21e869df4f2d69c14bbc"
+    },
+    {
+      "source": "FULL/male2/long_tones/straight/m2_long_straight_a.wav",
+      "sourceSHA256": "d82342655730126bfe78d0f351714a0bab8438bb23a4a4dccd6426633eb3610e",
+      "startFrame": 142404,
+      "endFrame": 211932,
+      "pcmSHA256": "825c9305fbe902518b8eeba7f30ec3dfcf1531794f11faa499ff149f480ebf37"
+    },
+    {
+      "source": "FULL/male2/long_tones/straight/m2_long_straight_u.wav",
+      "sourceSHA256": "1da7e550015119636d15c09585fb59aae00471145e161e1c0da4b6273c22c3a7",
+      "startFrame": 134044,
+      "endFrame": 229092,
+      "pcmSHA256": "3e1d7c78cadd37882688a97b3c4ea8139fd3ad50ca887f4e935c01f096b50c64"
+    },
+    {
+      "source": "FULL/male2/long_tones/straight/m2_long_straight_u.wav",
+      "sourceSHA256": "1da7e550015119636d15c09585fb59aae00471145e161e1c0da4b6273c22c3a7",
+      "startFrame": 254604,
+      "endFrame": 358892,
+      "pcmSHA256": "6a296000a566d4a7b9ce72b90becbade17c6378da798046dcb1ac17ae1f71481"
+    },
+    {
+      "source": "FULL/male2/long_tones/forte/m2_long_forte_u.wav",
+      "sourceSHA256": "55906373ea233e94287bfd1742b5865722c0de882da45c5a7f799fdcc10711c6",
+      "startFrame": 12164,
+      "endFrame": 108092,
+      "pcmSHA256": "21dfa60e9d6ce76f6a7087d21c129c6618961a13b8ff61c56b42da93256b8af4"
+    },
+    {
+      "source": "FULL/female3/long_tones/pp/f3_long_pp_a.wav",
+      "sourceSHA256": "9bb9844e8006a2cb7f15b183873c6bd757ef7a3df00e9f2057a1090d607735bd",
+      "startFrame": 22284,
+      "endFrame": 135372,
+      "pcmSHA256": "5c34d5f3826569a08985306d19ca3a78ab0a04591ad8238269303dc00f310226"
+    },
+    {
+      "source": "FULL/female3/long_tones/pp/f3_long_pp_u.wav",
+      "sourceSHA256": "13ca588eee05b9b6afa24b7ec265c6c0f354df4276099a140228296b234449a1",
+      "startFrame": 23164,
+      "endFrame": 145932,
+      "pcmSHA256": "53c1835f43e043308746503ae01b8c7e3ee0076bae5fabd2ca8493a3cae84082"
+    },
+    {
+      "source": "FULL/female3/long_tones/straight/f3_long_straight_a.wav",
+      "sourceSHA256": "01953e7b2f44625e3ca42452620570d5f2c59158d64e4766c8f03ea80b0f5818",
+      "startFrame": 326764,
+      "endFrame": 453052,
+      "pcmSHA256": "761f2ba9726d7f1c72a8eb3c7cfb7d48634c5a26e1a6d0da0acd3234ee93d51a"
+    },
+    {
+      "source": "FULL/female3/long_tones/forte/f3_long_forte_a.wav",
+      "sourceSHA256": "8a73f50676d4ebf015861eecf9ac81855c912fcb7db03039aa58847d4253fc1b",
+      "startFrame": 27124,
+      "endFrame": 119092,
+      "pcmSHA256": "8f60f90a908986cc57dce8a572b592e582b4a9b5c853cf45fe96969c0706a210"
+    },
+    {
+      "source": "FULL/female2/long_tones/straight/f2_long_straight_a.wav",
+      "sourceSHA256": "2ec3b7655fc7e9500d74fb21fc9c38c35153fd8bd548bfe654f10f2dd7b0ef2e",
+      "startFrame": 42084,
+      "endFrame": 195652,
+      "pcmSHA256": "3b7613acf8b0e57ddc973edf3991f748b6c96befd25f87bca6eb441e6b0da66f"
+    },
+    {
+      "source": "FULL/female2/long_tones/straight/f2_long_straight_a.wav",
+      "sourceSHA256": "2ec3b7655fc7e9500d74fb21fc9c38c35153fd8bd548bfe654f10f2dd7b0ef2e",
+      "startFrame": 200044,
+      "endFrame": 349212,
+      "pcmSHA256": "3973ee8ef1b714a4a17e62c805934045983716b3a8c1e9a9b242f8fab8412af7"
+    },
+    {
+      "source": "FULL/female2/long_tones/straight/f2_long_straight_a.wav",
+      "sourceSHA256": "2ec3b7655fc7e9500d74fb21fc9c38c35153fd8bd548bfe654f10f2dd7b0ef2e",
+      "startFrame": 349644,
+      "endFrame": 490452,
+      "pcmSHA256": "8da824149b75a17cd4dcb590a690c7e739ad7f81831991bb69afc7b008eb7dc5"
+    },
+    {
+      "source": "FULL/female2/long_tones/straight/f2_long_straight_u.wav",
+      "sourceSHA256": "4824d66bfc3e0b618e40fd9fdbad4c3551ad4daec51daba84936a48982da2caa",
+      "startFrame": 161324,
+      "endFrame": 268252,
+      "pcmSHA256": "2b8c6f8b4ac15b1cdf30876c3443e2984430c3678c06e9501d3b988fe8dd0ae5"
+    },
+    {
+      "source": "FULL/female2/long_tones/straight/f2_long_straight_u.wav",
+      "sourceSHA256": "4824d66bfc3e0b618e40fd9fdbad4c3551ad4daec51daba84936a48982da2caa",
+      "startFrame": 268684,
+      "endFrame": 351412,
+      "pcmSHA256": "db78cfdc2d182d2dc72e41ee6621ed22f342774d4648cdfc1d38e1c8f8d3566f"
+    },
+    {
+      "source": "FULL/female2/long_tones/forte/f2_long_forte_a.wav",
+      "sourceSHA256": "5dc3a8050e4846e2a68692722db258d13e0b3880cc69cbb47fe8286190115dc8",
+      "startFrame": 11284,
+      "endFrame": 135372,
+      "pcmSHA256": "41cf73ee8f8574ee34f5dfbd5b56466f65c401f513199042c162d1925d58c2ee"
+    },
+    {
+      "source": "FULL/female2/long_tones/forte/f2_long_forte_u.wav",
+      "sourceSHA256": "1db603a7bbe07883994589eeb4604b7f260933f2b909694a453d48c82b3d571f",
+      "startFrame": 128764,
+      "endFrame": 178052,
+      "pcmSHA256": "658a509a800bc3a00104bc0af164978267c885acd12a27b8d4053608c5c6892c"
+    },
+    {
+      "source": "FULL/male1/long_tones/pp/m1_long_pp_u.wav",
+      "sourceSHA256": "e9f01941b5ff5c987174789618d3d904b79fbafe7f54ebabe58e702cde8ab2d6",
+      "startFrame": 138004,
+      "endFrame": 270012,
+      "pcmSHA256": "88f61033d9fff81f619f23d8a0aff2ff2c61b57565827e22a7e0fd57d8b40fff"
+    },
+    {
+      "source": "FULL/male1/long_tones/pp/m1_long_pp_u.wav",
+      "sourceSHA256": "e9f01941b5ff5c987174789618d3d904b79fbafe7f54ebabe58e702cde8ab2d6",
+      "startFrame": 270884,
+      "endFrame": 390132,
+      "pcmSHA256": "311f948e7e2b44dc07a16e05826cc5755af9fe1ddbdec561b4fa76c38a9cf962"
+    },
+    {
+      "source": "FULL/male1/long_tones/pp/m1_long_pp_a.wav",
+      "sourceSHA256": "f49a545dbc67dd0c1318d703d4adf72c0e6a12ce9f245ccd436133de8aabfeff",
+      "startFrame": 222044,
+      "endFrame": 355812,
+      "pcmSHA256": "a93071086ce764f00092de851149c27876210532d1aafa03b9fb4ac117341f39"
+    },
+    {
+      "source": "FULL/male1/long_tones/straight/m1_long_straight_u.wav",
+      "sourceSHA256": "533177fc95db9c7272195d310b20603f7cd7a895bb1d3ca0acd9b27afeb4fc25",
+      "startFrame": 50884,
+      "endFrame": 141092,
+      "pcmSHA256": "7eeb527b90dfb3c167a1cba9d277905494264553a3ea67f4b65cd622e2557b69"
+    },
+    {
+      "source": "FULL/male1/long_tones/straight/m1_long_straight_u.wav",
+      "sourceSHA256": "533177fc95db9c7272195d310b20603f7cd7a895bb1d3ca0acd9b27afeb4fc25",
+      "startFrame": 143724,
+      "endFrame": 266492,
+      "pcmSHA256": "33ec27e1c6140ff7c5c9559442518d99da73cb060595772cacb5eccf87ff8670"
+    },
+    {
+      "source": "FULL/male1/long_tones/straight/m1_long_straight_u.wav",
+      "sourceSHA256": "533177fc95db9c7272195d310b20603f7cd7a895bb1d3ca0acd9b27afeb4fc25",
+      "startFrame": 266924,
+      "endFrame": 380012,
+      "pcmSHA256": "c754ec4ed09671141e4c074a9580314611d2b5d30cc1692302df789ae0ca1ae7"
+    },
+    {
+      "source": "FULL/male1/long_tones/straight/m1_long_straight_a.wav",
+      "sourceSHA256": "27abc074bca36086b1abc0093e920bc750e30ac37a52bd22ae9de1e89620dd72",
+      "startFrame": 46484,
+      "endFrame": 153412,
+      "pcmSHA256": "f9dbdd90285788eae0f154a133b79fec902736b1f2eb84eb100566bdf4ff6739"
+    },
+    {
+      "source": "FULL/male1/long_tones/straight/m1_long_straight_a.wav",
+      "sourceSHA256": "27abc074bca36086b1abc0093e920bc750e30ac37a52bd22ae9de1e89620dd72",
+      "startFrame": 169684,
+      "endFrame": 285412,
+      "pcmSHA256": "2c46f29b49798f22825ca48f4c00de27400327cbdb9b97bf575985f03d9b9022"
+    },
+    {
+      "source": "FULL/male1/long_tones/straight/m1_long_straight_a.wav",
+      "sourceSHA256": "27abc074bca36086b1abc0093e920bc750e30ac37a52bd22ae9de1e89620dd72",
+      "startFrame": 285844,
+      "endFrame": 415212,
+      "pcmSHA256": "9b0ad2dd10a34891fb22746de6d46ed717cd340a6d6d84c8673c09503f3a672a"
+    },
+    {
+      "source": "FULL/male1/long_tones/forte/m1_long_forte_a.wav",
+      "sourceSHA256": "96a9677735eae408b03ca0be6d5938f7aefed31a1faa556a52aa617fcc486bb7",
+      "startFrame": 298604,
+      "endFrame": 424892,
+      "pcmSHA256": "e8e1557c552820d1449128ca55d5b88d0bb3e68f58227c5be9f421b9873c2929"
+    },
+    {
+      "source": "FULL/male1/long_tones/forte/m1_long_forte_u.wav",
+      "sourceSHA256": "283ac0ce5de15e022993cdca683bdfc6c276002e6ded95ffce83d12f3e1ede9a",
+      "startFrame": 294204,
+      "endFrame": 392772,
+      "pcmSHA256": "206ed7b917942e8255d11ae59b59f51e5507a1e0244bed4d5ba30695aff1b4b8"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 42312,
+      "endFrame": 54186,
+      "pcmSHA256": "86f8e8dd2300384b5c602bd2a511befe041abc8d61518ab15fadd63a7d5c89e2"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 57272,
+      "endFrame": 72226,
+      "pcmSHA256": "c69321f3035ac81739a6b182f39a3f71ef429e6570040d42027c9f7468c857d5"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 100832,
+      "endFrame": 124146,
+      "pcmSHA256": "91ae171ef6738d825b007476a6a8f1bc0c5a47e4c03562abc7baae98c9b66667"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 152752,
+      "endFrame": 175626,
+      "pcmSHA256": "cee945161f187f0bb5b41db6f6b702293937beb1906b58d2b5166bd5f7efd301"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 186632,
+      "endFrame": 219626,
+      "pcmSHA256": "033469a37df8176ab31bf9e79f289c28e7822e990f50985d01e214b5af9c2d32"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 222712,
+      "endFrame": 253065,
+      "pcmSHA256": "d2c1d99a5d843f17adc3242314875131e026bd064780b123fff5c4650fa0198d"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 256152,
+      "endFrame": 286505,
+      "pcmSHA256": "8765ed04c7a30fbc283b55cdf21f4c2621133f51bc56b6627581e84b7930b635"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 289592,
+      "endFrame": 310706,
+      "pcmSHA256": "fea244a1bb3b970b4a729b781075d6404c7d032c59404655922088385f88cbca"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 313792,
+      "endFrame": 338425,
+      "pcmSHA256": "4f3d724c3fd77229d31faf9e08fb0170ef7e8db71f062bf000c7fa8dfc3f56f8"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 341512,
+      "endFrame": 356466,
+      "pcmSHA256": "f1670144eebb076f8370eab2c18dc7fa6d4328e2bfd572de9c7be3b0185c4eb7"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 376272,
+      "endFrame": 416745,
+      "pcmSHA256": "bf7dcc1b1e8da289bbd0e6dc0b81e1ab98eafc462ea6617e7bb564425b1037af"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 419832,
+      "endFrame": 447985,
+      "pcmSHA256": "7be9b1773432a1e89998afd8a043b2fac6bb0f0e3a42a0287b271e14cd51cca0"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 451071,
+      "endFrame": 491105,
+      "pcmSHA256": "4ddf6b1d19330f2a4847559aeae16cd84a58b01a0dc9c61ec5cb4ed174a65af5"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 217860,
+      "endFrame": 237926,
+      "pcmSHA256": "ef90207ff163bae9d88aa23e8f2ef1692d4ace1e78598e30659295277d35c259"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 354700,
+      "endFrame": 373185,
+      "pcmSHA256": "7022db30139abfc27874f5db603de82040e08638f52a3ffd488bbb639448fc01"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 371420,
+      "endFrame": 391486,
+      "pcmSHA256": "7d4f367f28dbb4f481ea71e3e93ddce654577e6c2ecf3706ab977e394ecec85d"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 414980,
+      "endFrame": 435046,
+      "pcmSHA256": "a783a1a5a33732a8db2b24ad0ed30f5d084ecf6813c0af39e1697f2587067936"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259",
+      "startFrame": 446220,
+      "endFrame": 466286,
+      "pcmSHA256": "b9940a44c7da76223f95561a223213551a74bab17608d01f86160676b418f57f"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 37912,
+      "endFrame": 50226,
+      "pcmSHA256": "2f17732c6a1ca8a8f2b04cc1a0142b6a77e751d63f7258dd771540c208e723da"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 53312,
+      "endFrame": 66506,
+      "pcmSHA256": "faf372189d174a4c3dc4fc617037fa8d5c9ea10eeaac8e0f509b894fd666550c"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 69592,
+      "endFrame": 82786,
+      "pcmSHA256": "9e88bb65d8537ceec33c124db67cacb066f4e5c08e41ce401256d1b5c5389b0c"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 85872,
+      "endFrame": 109626,
+      "pcmSHA256": "b8b85c184f493a1e71f7e54b269747fcea52f1774933f5a448e968b10ac43ffc"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 112712,
+      "endFrame": 143506,
+      "pcmSHA256": "3dfff64c06ac112cd988178bc88a279005969d5b727c2304e61820aa411708ed"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 146592,
+      "endFrame": 165946,
+      "pcmSHA256": "623a2148e0852d3f08b6b62a835cd32c25db982b06bc3d01247c1a9fe9c0fc63"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 186192,
+      "endFrame": 249545,
+      "pcmSHA256": "f9c20ed34a67a394adde2b07bae16101e22a85122ec55d1482833e508c80fb08"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 279032,
+      "endFrame": 301466,
+      "pcmSHA256": "10e2cc17588038e6011e384129a64650900a1e0be7d1fd831f264a68c3b18e38"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 325672,
+      "endFrame": 356906,
+      "pcmSHA256": "ec6e53510f24b7003b08238b7c4edb7dcc1975ad0736785e879a56416e88f9f2"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 359991,
+      "endFrame": 385506,
+      "pcmSHA256": "25a71c11a9dc4a1d7bdbdc1f21a1e28d4781755cfe2127988ab56b8f51c3534d"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 388591,
+      "endFrame": 412785,
+      "pcmSHA256": "d58d001e690ced3cfd19aa619219ca938ee6be282fe78413e53ef95bc5d0c8e7"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 415872,
+      "endFrame": 440945,
+      "pcmSHA256": "9b974c97369d7ab07d853a4902a1b292cc2fb6cab4c9a2722a6e3c04effebc1e"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 444032,
+      "endFrame": 493305,
+      "pcmSHA256": "0af361b0d7476031dbe8936e5d91dd9682778e85cf2927b2bc331316d010b8db"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 107860,
+      "endFrame": 127926,
+      "pcmSHA256": "1145791512219944fea6952ca70893820a7f25197afebfa6e3528cb8dd3e5888"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 141740,
+      "endFrame": 161806,
+      "pcmSHA256": "a6fe1375a7a178ea2a146490050d55e8520804b13ac2ec6c7f9a926bef2cd0bf"
+    },
+    {
+      "source": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f",
+      "startFrame": 170780,
+      "endFrame": 183105,
+      "pcmSHA256": "eda5b17a50a0f0425f3064c5d7f33d64eb75b742d649c0bd82735b4192319306"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 33952,
+      "endFrame": 49346,
+      "pcmSHA256": "7975ac9f6f77e575378892dcb75e11140678bacc97dbbf28efd397983bac5819"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 52432,
+      "endFrame": 74866,
+      "pcmSHA256": "90c29cb0d0a45bd52f790154615b282257673c49150414e10ab7cce5eb4a5fdb"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 77952,
+      "endFrame": 95106,
+      "pcmSHA256": "89db8a20fe4d9e023cd0b0b59cf3dd1b31177a31b855b705b81d94964431ee33"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 98192,
+      "endFrame": 123266,
+      "pcmSHA256": "dd749d9d060beab3278d977fb77ce38604ab0360729b38c774b6cf78ea6d34c2"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 126352,
+      "endFrame": 153186,
+      "pcmSHA256": "73396996677ca749633c4e96f911ab38e6fee2370fa1e43069f94de5060e016d"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 156272,
+      "endFrame": 177825,
+      "pcmSHA256": "26b197530c28d8c52a2c359dd0e23bc30fe4ec26e84f9aa86a57b34bf4d40366"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 180912,
+      "endFrame": 200266,
+      "pcmSHA256": "4bb6e5d15f1f40f20decc2675f8e4705b9870cd898fd374fe8dbcdd978cbd5ee"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 203352,
+      "endFrame": 229305,
+      "pcmSHA256": "eb61560b76353026dd706a3a80396dd1ad380a67f81498e75a268d71ea98b05c"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 232392,
+      "endFrame": 264066,
+      "pcmSHA256": "556a086b2f8d2f3156fa5f6ee66801cb342ffabfe9d651699ed04bebd61d19f0"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 267152,
+      "endFrame": 290906,
+      "pcmSHA256": "c5bdaf03399b553da88ead83e2d9bc9acacd1c060d8bb67adab7e710108ab9dd"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 293992,
+      "endFrame": 332266,
+      "pcmSHA256": "af8a0d858d1e9de4f178fbe7740ad4a174281486447ec7e37111c868446db450"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 335352,
+      "endFrame": 358225,
+      "pcmSHA256": "1fffdc1a93cd765c36155d4b295403a4195a76fb296806dc8cfcfbf340b6def0"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 361311,
+      "endFrame": 388145,
+      "pcmSHA256": "c854541c7ea1847975c8c7c8461714ff2ad0abc0246dbf814f45f3da1fa9a97e"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 391232,
+      "endFrame": 418065,
+      "pcmSHA256": "ba14762beb4cdfc5fc1a4599dbbf6571d265b2dfe84b47a5d54ca8696045a3aa"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 421151,
+      "endFrame": 444025,
+      "pcmSHA256": "1b160305083b34bcb50c439421f8c3758cfcc7261af38ef710c4eed7f98c98a3"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 447111,
+      "endFrame": 475266,
+      "pcmSHA256": "225221507f9d39de6accc5d4d9b0465ac9f19d7abcb626b37c13df2b6a775c52"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 478351,
+      "endFrame": 520585,
+      "pcmSHA256": "5b9100015b3a397190e8d3c6f02b16d99d308fe1c74e5dadc2b2a11eb53698ef"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 47581,
+      "endFrame": 67646,
+      "pcmSHA256": "9d3ff665e1b7e5813fa978874521730f0712f68e24c3f6941bddacde506bddf6"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 73100,
+      "endFrame": 93166,
+      "pcmSHA256": "4a763b3254b39638543a58beb9a3fe9a5bba1d6b20d3798f46ebb5f81a840cd0"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 93340,
+      "endFrame": 113406,
+      "pcmSHA256": "63cdb9deb6d52411a61c0515aa5c5bef304d6baca6664dc3171eb6665f670399"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 121500,
+      "endFrame": 141566,
+      "pcmSHA256": "f889b7b9703a44192aba1bb1aa77b2d6eeecd89f0f710c58b166ddc9aa011c83"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 151420,
+      "endFrame": 171486,
+      "pcmSHA256": "61bdca97e0509e71cfc55d9f67063b7ec6a73487368d6912f7a7a6fb47b96d99"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 176060,
+      "endFrame": 196126,
+      "pcmSHA256": "38238e408da120a7ddc28091cc83b466775d974e0471c49f572a7d5acc429f9f"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 198500,
+      "endFrame": 218566,
+      "pcmSHA256": "953f859ef122007e4cba18c2ae281536f1f4d53e1e94c7a892a29ba6fb98491a"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 227540,
+      "endFrame": 247606,
+      "pcmSHA256": "59885fcb1e3ee9522f254b2dabeb167be65fec58eac93344035b8de6d689d241"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 262300,
+      "endFrame": 282366,
+      "pcmSHA256": "8e8a3aeb8b4bb124e88dbe801527c63864894245e0ccf808714c3612e9c3ea78"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 289140,
+      "endFrame": 309206,
+      "pcmSHA256": "f0bc400dfe960af69f6dafe95861ed17a009f29ac5c9791f7ca9e30ad1d90b24"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 330500,
+      "endFrame": 350566,
+      "pcmSHA256": "5d524530085c1a3ad27d4841ba4a63501f024c54537ff372acab309f13174dd5"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 356460,
+      "endFrame": 376526,
+      "pcmSHA256": "9fbae89c19ccb4ca3248079cbec51eaf2181bef0972f5fb79d0e7cdbf0decabc"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 442260,
+      "endFrame": 462326,
+      "pcmSHA256": "5b8a54d5453b54ff9cda856df7d32cae7ff4b7b7e6176883e3ebe7fb3597c311"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301",
+      "startFrame": 473500,
+      "endFrame": 493566,
+      "pcmSHA256": "046f1070b1265155d0ec64773c6ecd545b832b1153a1c4b82bf5daca58249f37"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 55512,
+      "endFrame": 76186,
+      "pcmSHA256": "450bd672db6b00aa04c023a38b757bcd14e67d21935a14a9164cca69f22684bf"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 79272,
+      "endFrame": 103906,
+      "pcmSHA256": "e56e0d8b6835827eeba6c23f5f409b277c32ee16a4ab1d62b090c1ea95ad3624"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 132952,
+      "endFrame": 158026,
+      "pcmSHA256": "725779e350f38a4f4b24a006f9ecb2c42ab3fabe3ced94877e2557e7144cdce4"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 161112,
+      "endFrame": 174306,
+      "pcmSHA256": "905062f188f670b6dc58a249d2e88499383100c9ec004a7b3f0f3f315f955a8d"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 177392,
+      "endFrame": 202905,
+      "pcmSHA256": "5917bd1a8f1d73879bff4a5138289a070ca6e962aee03a90a140794d1fb69cd5"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 205992,
+      "endFrame": 232386,
+      "pcmSHA256": "138f14f265d287195b82e041a637ae977ad1b40f07de99d1f9d4f5a26fc2cf67"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 235472,
+      "endFrame": 272426,
+      "pcmSHA256": "8e57e1a9243c78dcabf715e927d17851df68b24144bb9ae259e4fb98768f3612"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 275512,
+      "endFrame": 303666,
+      "pcmSHA256": "e1f048ab011575148ec5cee0fe931f2b1ba7e1d951628b5452ce60e754a1cd6c"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 306752,
+      "endFrame": 327866,
+      "pcmSHA256": "eb7ba43a28c99d0a9cbc3f866d46332dbfc623b2a182861c39802a4d18f0a474"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 330952,
+      "endFrame": 356906,
+      "pcmSHA256": "569dfd825a513b52328f72d63bbfa3f27a22c7df0a35bfbb5d1d823db926c09e"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 359991,
+      "endFrame": 382865,
+      "pcmSHA256": "d2e945d48bf403348846c059c10dab0ff5195515fac0f005a070a2a9fcfa7dba"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 385951,
+      "endFrame": 410146,
+      "pcmSHA256": "d8d894583b29a2a1244f1d320134e5a402b6d95c257d7589ec746e1bd3a21825"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 413232,
+      "endFrame": 445785,
+      "pcmSHA256": "3179bb22720e7878b668e44f9dd8ffc45977677a4bab08c50b25f47bd1f9bee4"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 448872,
+      "endFrame": 480985,
+      "pcmSHA256": "89fb74f89f7bdee7b7c33033e0097555b866fb93e7539870d37825f3ae9bac84"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 156260,
+      "endFrame": 174306,
+      "pcmSHA256": "a3aa6608c5c27e2744729eb251dc67bb69e6eaea53b5e64d3aec36f11c4643e8"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 172540,
+      "endFrame": 192606,
+      "pcmSHA256": "e507534c7e166a2fae639bcd94402e3858f1369d4ff0b9b51be6a81afd2f39d6"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 201140,
+      "endFrame": 221206,
+      "pcmSHA256": "35283bb9d5da4a88ed7e7ae79b70d68e8f94564f79c624de1c2da56d7a30ebb3"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 230620,
+      "endFrame": 250686,
+      "pcmSHA256": "851d6bb9e315ace378ecf7f78942b5203496226978ea992bd4b1016c1b905e0b"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 270660,
+      "endFrame": 290726,
+      "pcmSHA256": "afb6c6b196a00ab4e52c83ba6f2b1fd9d3b35efebb1b32158548085cecc0ee22"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 301900,
+      "endFrame": 321966,
+      "pcmSHA256": "533de47b32273ace2110ca047613a53451e46a9340f23219a8d54f394f0868da"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 408380,
+      "endFrame": 428446,
+      "pcmSHA256": "7615fca3dc2b5a9f4e28b5fe53f75c19214e4d6d358fc86ba1f6f3d9e2343be3"
+    },
+    {
+      "source": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d",
+      "startFrame": 444020,
+      "endFrame": 464086,
+      "pcmSHA256": "c9ba409d60b16548e550c3b11dec51f7911aa960354b7c8d3accba1c1b28e169"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 33072,
+      "endFrame": 44946,
+      "pcmSHA256": "359e8ab66a17729291cd4cc85e20a435f98e7ad5d5bb32efbdb4ecf7d7470e4c"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 205552,
+      "endFrame": 238545,
+      "pcmSHA256": "4fcfeb46bc0bcd2833ca21eff2aa99b09a09ac3d8fbb70bfb4431007d1edf932"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 241632,
+      "endFrame": 263626,
+      "pcmSHA256": "2dc16e61a4854b1d4d880ee6b8907624b82bebe94c5d9994f1522c5b4f6ff62a"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 266712,
+      "endFrame": 294866,
+      "pcmSHA256": "79f82ff52c6adffa2936e40ae6d5a436a36854fc895060a0eb71eb9f1cc87d84"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 297952,
+      "endFrame": 319506,
+      "pcmSHA256": "d8e99bc26a10b881641d187f2a928573bcb72bd37aea20bd5e683c59c59982c8"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 322592,
+      "endFrame": 346786,
+      "pcmSHA256": "803490dc270cfbd501d260e8b8f32174ed50085851dd16e976f0406d4de905c5"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 377592,
+      "endFrame": 390785,
+      "pcmSHA256": "abc47b5a04fef2f081f1e95231e24d8616f1f81d296ca3c244096f990edd12a8"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 400471,
+      "endFrame": 463826,
+      "pcmSHA256": "8168cfbef90fdcf48bd196361356340321897bc0da6fc2ee68bbceb1af952d22"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 200700,
+      "endFrame": 220766,
+      "pcmSHA256": "4ff0bf617f92cd012e3dc81fc112088136a3bbc4077f7910b7511fca1967705d"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 236780,
+      "endFrame": 256846,
+      "pcmSHA256": "9e1bf0bd14296d367bbdd02fcfaa9439398d80283a9d71d44a1cec24fe4543a2"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 261860,
+      "endFrame": 281926,
+      "pcmSHA256": "60c5d4b4c9f8eaf475e1f4d3b7abc24115d833bc9389afab2858c62632a05d9d"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 293100,
+      "endFrame": 313166,
+      "pcmSHA256": "1fa155e4c4232c825a109cea9c8c57c0445f7b28fcfec121453cb6064578b8ab"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "sourceSHA256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54",
+      "startFrame": 317740,
+      "endFrame": 337806,
+      "pcmSHA256": "a21c110314476654e08ef5e238110d1bf7dc1c62134c72e9a0f4fb30a696a64a"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "fed9260c0bff7bf45f3f02e91fa3bcd5d7bb60ce57553ea3798341ce169bd44b",
+      "startFrame": 33952,
+      "endFrame": 53746,
+      "pcmSHA256": "657260ed96f222fffe33416ae8d09fe71b4e7f0f795be3ecd604a1639eeb11a0"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "fed9260c0bff7bf45f3f02e91fa3bcd5d7bb60ce57553ea3798341ce169bd44b",
+      "startFrame": 224032,
+      "endFrame": 245585,
+      "pcmSHA256": "2ba07bc427739c62bb32290e6bb99b0697bc98ad11baadd0b144578772af0064"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "fed9260c0bff7bf45f3f02e91fa3bcd5d7bb60ce57553ea3798341ce169bd44b",
+      "startFrame": 29100,
+      "endFrame": 49166,
+      "pcmSHA256": "8351b03093155b2d3a06f424869c1b6884086e764ae4350d801c0c99b7fb1149"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "fed9260c0bff7bf45f3f02e91fa3bcd5d7bb60ce57553ea3798341ce169bd44b",
+      "startFrame": 67381,
+      "endFrame": 87446,
+      "pcmSHA256": "2386b28003bc913eb69914cbe5a14c218bd3c42bdff38e94eb03065cf2c2d637"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "fed9260c0bff7bf45f3f02e91fa3bcd5d7bb60ce57553ea3798341ce169bd44b",
+      "startFrame": 165940,
+      "endFrame": 184425,
+      "pcmSHA256": "1c2f3a35957fc522e313a6a4af47d1b5804f3255ec972226d327aa7aa3fb700c"
+    },
+    {
+      "source": "FULL/male1/scales/slow_forte/m1_scales_c_slow_forte_a.wav",
+      "sourceSHA256": "fed9260c0bff7bf45f3f02e91fa3bcd5d7bb60ce57553ea3798341ce169bd44b",
+      "startFrame": 219180,
+      "endFrame": 239246,
+      "pcmSHA256": "92868e23ad2ecefe841df3bddc133c3f62f3f5a5ef84128afffd8c652abe4e98"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 57272,
+      "endFrame": 99946,
+      "pcmSHA256": "fac1eeca3792fbdd84c8cabbbf766f7ed5843e3c60c7151528174044707865b1"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 103032,
+      "endFrame": 134266,
+      "pcmSHA256": "07b46c8a4a40576a4e3c99f7827761fc2018415a9829d0a258eebde1a737b116"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 137352,
+      "endFrame": 159346,
+      "pcmSHA256": "20a51a58524efdb6f8dd8f9a94790028746827e583892c16cf4204393f15e60a"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 162432,
+      "endFrame": 193226,
+      "pcmSHA256": "b89b203d3c4b378a172f7e7119fc49e8a8b4403d21b3e0efb92d827369338c79"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 196312,
+      "endFrame": 237666,
+      "pcmSHA256": "14678c880323c65b5d973d0daccd3c4254c8cb51922e5e5f43d74ac30d4c29cd"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 240752,
+      "endFrame": 263626,
+      "pcmSHA256": "3fb23822c8a4f8dfb26e2aaa5e270fffb8b67d18ee67539bac463e3b3af516c0"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 266712,
+      "endFrame": 299266,
+      "pcmSHA256": "40c47abbaf3e107ae6c7f2002b0807898f44916ed5ad66bc9ec56ff9c52e3ce4"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 302352,
+      "endFrame": 331826,
+      "pcmSHA256": "5204076e5b9219bec2139d5ea91a1db1c6558242a047e471964b4ee8f55cb890"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 334912,
+      "endFrame": 350306,
+      "pcmSHA256": "48c1e528bf9c9edf3b1cf77fe4b99336bb7414253bb2e41ba3f6b3f1f6fc8f0f"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 353392,
+      "endFrame": 392546,
+      "pcmSHA256": "d01f60993653479cd785b90b131f5dabb284bc54aefbeb004a0d7a5da8fac840"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 472191,
+      "endFrame": 521466,
+      "pcmSHA256": "39cbf37eac330524da8ad0378e4ed3c5eae5d68c765d81d6a42999b30283ebc9"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 524551,
+      "endFrame": 545666,
+      "pcmSHA256": "85784458c80239304935d5ef6bdc3ffdeb4b0f6d54b06c00f22b17943dce5baa"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 548752,
+      "endFrame": 626625,
+      "pcmSHA256": "f3d033c4ad1dfbbba6b2111aa2abe0d50fc7a2fe433653c0db7da12f0a7610fd"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 98180,
+      "endFrame": 118246,
+      "pcmSHA256": "bed754b0b9a23602697b7fed6e132da905fb3c69cb6a07ff2e9fa3c9326b58d1"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 132500,
+      "endFrame": 152566,
+      "pcmSHA256": "1aff724373f8eda8b0f60a34c601b9bbaa94f3b84873e8cc8425e118e10035a8"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 157580,
+      "endFrame": 177646,
+      "pcmSHA256": "cfebd1732aa2765921d284d6eba83960d53f8cf9700f5da510a6c1674786198b"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 191460,
+      "endFrame": 211526,
+      "pcmSHA256": "24380b4dcaf25fd2376bb7577a26dca5b17f08ee9d850b7a13f09b8d1c350372"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 235900,
+      "endFrame": 255966,
+      "pcmSHA256": "eb6699e784d5f9a8799fd501300ffa2e92390cb6b70c285ce0feea63a3647be7"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 261860,
+      "endFrame": 281926,
+      "pcmSHA256": "24454b4617572c925438f73dbbf186b45b74a33ca4b42c58f958a08514a87d01"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 297500,
+      "endFrame": 317566,
+      "pcmSHA256": "855d8037fda75d227e055523f7233955e14087c9e3a99830bde9290ca99051cd"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 330060,
+      "endFrame": 350126,
+      "pcmSHA256": "5a008f6b69aec3af22d3ab22d4957b0848c0dbef5d86736f4552f3dee2980c37"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "sourceSHA256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f",
+      "startFrame": 348540,
+      "endFrame": 368606,
+      "pcmSHA256": "3475c973764f78bc581de9ed5e875b5293451dfd1da4bff32c69803a4fa9efce"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 84112,
+      "endFrame": 144826,
+      "pcmSHA256": "9e43ff2c62bc0b4181212e5bf4b5cf28a6c6d6e0c1ee34783885653f343959ef"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 154512,
+      "endFrame": 187066,
+      "pcmSHA256": "caedff762d488da318a17821a15df83c6b8e595a398635eee1dcb21c0491924d"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 190152,
+      "endFrame": 224465,
+      "pcmSHA256": "aa1b87f8dbcfd6419e6db1db253242b13f7a828aa98bb626da585c004184ba1d"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 227552,
+      "endFrame": 261425,
+      "pcmSHA256": "96c3a6074bc0f9de6cb9a43d405f51e4805fc17a3c13bc239e08c15bac345210"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 264512,
+      "endFrame": 304546,
+      "pcmSHA256": "d5e962e4786ed83c8066c6154f668be5460eba7bb81ee0be9b110e1a4dedd7f0"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 307632,
+      "endFrame": 348546,
+      "pcmSHA256": "e89d26eb040c1cd59464bab72b518e0aac0909fecb0cc62ab152d0a904b68bdf"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 351632,
+      "endFrame": 366585,
+      "pcmSHA256": "ae8091e2c475c3b11422554d74da46451f46fb7b0b006466fc285807f06d5a43"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 369672,
+      "endFrame": 421586,
+      "pcmSHA256": "a8eab8f3091c8b5d44b65f8c80683d69112504ea36ba42625d591428f529a3c9"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 424671,
+      "endFrame": 458985,
+      "pcmSHA256": "b3b5b7f23a51d8f5a965e7a19830ad4338df0599bd733b076d4e21d365f6b807"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 506512,
+      "endFrame": 573385,
+      "pcmSHA256": "5deef746793ebe1f380dbb610a2e13ffbbf5b6cb77e10e952d859c5c7b8e56e2"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 609912,
+      "endFrame": 666225,
+      "pcmSHA256": "794ee053e7a9d67f2eaf83935f9d681e6dc748fedde41b5ab0d2554c5b10e89e"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 222700,
+      "endFrame": 242766,
+      "pcmSHA256": "bbb8bc1e8002ee42c9f1f6966b6c76956a20fc00e2cb276ee9ba4ff585f9ebca"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 259660,
+      "endFrame": 279726,
+      "pcmSHA256": "9a773b9e69bedcf70d748d8d47dfc47cfe484bcdea7abdecdf1141c71d92e207"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 302780,
+      "endFrame": 322846,
+      "pcmSHA256": "356f9b762310298fdf234523fb7508972c37cbb31a587b537e0d02c62e6d5c32"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 346780,
+      "endFrame": 366585,
+      "pcmSHA256": "f8d644a5641c25b4f56025f6cc0c727682975eb87e0ebb1a90387b8c86d17252"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 364820,
+      "endFrame": 384886,
+      "pcmSHA256": "7ae9267f9635a35694aa83507f9fad668729104d7f98b7445e8ca8c24c33a730"
+    },
+    {
+      "source": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "sourceSHA256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d",
+      "startFrame": 501661,
+      "endFrame": 521726,
+      "pcmSHA256": "5552303f15b11d35688b010f87a7a4c3a936abfb8ec4e18cd1b0424764ff5297"
+    }
+  ]
+}
+

@@ -1,0 +1,817 @@
+{
+  "record": "https://zenodo.org/records/1193957",
+  "metadata": {
+    "title": "VocalSet: A Singing Voice Dataset",
+    "doi": "10.5281/zenodo.1193957",
+    "publication_date": "2018-03-08",
+    "description": "<p>We present VocalSet, a singing voice dataset consisting of 10.1 hours of monophonic recorded audio of professional singers demonstrating both standard and extended vocal techniques on all 5 vowels. Existing singing voice datasets aim to capture a focused subset of singing voice characteristics, and generally consist of just a few singers. VocalSet contains recordings from 20 different singers (9 male, 11 female) and a range of voice types. &nbsp;VocalSet aims to improve the state of existing singing voice datasets and singing voice research by capturing not only a range of vowels, but also a diverse set of voices on many different vocal techniques, sung in contexts of scales, arpeggios, long tones, and excerpts.</p>\n\n<p>We have included two .rtf files test_singers and train_singers in which you will find a list of the singers we used to train and test the majority of our deep learning models on.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Wilkins, Julia",
+        "affiliation": "Northwestern University"
+      },
+      {
+        "name": "Prem Seetharaman",
+        "affiliation": "Northwestern University"
+      },
+      {
+        "name": "Alison Wahl",
+        "affiliation": "Northwestern University"
+      },
+      {
+        "name": "Bryan Pardo",
+        "affiliation": "Northwestern University"
+      }
+    ],
+    "keywords": [
+      "singing",
+      "voice",
+      "singing dataset",
+      "music information retrieval",
+      "vocal technique",
+      "vowel classification",
+      "sung voice"
+    ],
+    "version": "1.0",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": false,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "1193956"
+          }
+        }
+      ]
+    }
+  },
+  "files": [
+    {
+      "name": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_a.wav",
+      "method": 8,
+      "crc": 2770694785,
+      "compressed": 886553,
+      "raw": 1062816,
+      "offset": 207519969,
+      "sha256": "e7eb1a92f118fb1f9bfbb4fd20e82aa4e1dad968769bd00eebd81e321f03d259"
+    },
+    {
+      "name": "FULL/female1/scales/slow_forte/f1_scales_f_slow_forte_u.wav",
+      "method": 8,
+      "crc": 2559694754,
+      "compressed": 864166,
+      "raw": 1079686,
+      "offset": 208406643,
+      "sha256": "0d64f3d7bd06da4d51a9f7f2be6800bbd88952fc3ef75773fcecb379e9229593"
+    },
+    {
+      "name": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_u.wav",
+      "method": 8,
+      "crc": 1706213202,
+      "compressed": 819350,
+      "raw": 1080544,
+      "offset": 209270930,
+      "sha256": "ead24297537b3f1831f146acb614284145516480f16526116e5e260c452c74f0"
+    },
+    {
+      "name": "FULL/female1/scales/slow_forte/f1_scales_c_slow_forte_a.wav",
+      "method": 8,
+      "crc": 423483862,
+      "compressed": 847185,
+      "raw": 1072036,
+      "offset": 210090401,
+      "sha256": "b712125f2180d09d762df44cde78f8146a95410a7f7443eefc4578d0f5d61a5f"
+    },
+    {
+      "name": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_u.wav",
+      "method": 8,
+      "crc": 2125427637,
+      "compressed": 769853,
+      "raw": 1101310,
+      "offset": 224440227,
+      "sha256": "9aa91fb04595d8e3c2a34924ead98ec1c44ed2fef57e2f6e0b29bff27eb3f032"
+    },
+    {
+      "name": "FULL/female1/scales/slow_piano/f1_scales_c_slow_piano_a.wav",
+      "method": 8,
+      "crc": 2621341087,
+      "compressed": 833543,
+      "raw": 1177258,
+      "offset": 225210201,
+      "sha256": "ece06f58ccee95288de83a583abed54598d7c67ad41b898d1a24ec53b463f301"
+    },
+    {
+      "name": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_a.wav",
+      "method": 8,
+      "crc": 1372466941,
+      "compressed": 916097,
+      "raw": 1167754,
+      "offset": 226043865,
+      "sha256": "c4eae780913fa18fa9610e44bb3ffc521f578f8da883886eb1b93addb8e40a5d"
+    },
+    {
+      "name": "FULL/female1/scales/slow_piano/f1_scales_f_slow_piano_u.wav",
+      "method": 8,
+      "crc": 1460536938,
+      "compressed": 885706,
+      "raw": 1158770,
+      "offset": 226960083,
+      "sha256": "5bbd9f1a7caed2ccec0293b189ca3fb81f47ef4fedf954777831c8cd93bbd6bc"
+    },
+    {
+      "name": "FULL/female1/long_tones/pp/f1_long_pp_u.wav",
+      "method": 8,
+      "crc": 343671772,
+      "compressed": 662957,
+      "raw": 982366,
+      "offset": 243192451,
+      "sha256": "c3be1ef2d6db8431d848d720640975950297763a072dac7372ad7abf5b4740d1"
+    },
+    {
+      "name": "FULL/female1/long_tones/pp/f1_long_pp_a.wav",
+      "method": 8,
+      "crc": 2486228343,
+      "compressed": 614861,
+      "raw": 940118,
+      "offset": 243855513,
+      "sha256": "3fe2e75c0977b3f08266b6e31f225572e5656522812b045ae63e0c293e311004"
+    },
+    {
+      "name": "FULL/female1/long_tones/straight/f1_long_straight_u.wav",
+      "method": 8,
+      "crc": 3723377305,
+      "compressed": 640214,
+      "raw": 969810,
+      "offset": 257029675,
+      "sha256": "6eb6c64b7c9d9a53a0e6ca192689dde027dde7addef89c97929b3848de730d42"
+    },
+    {
+      "name": "FULL/female1/long_tones/straight/f1_long_straight_a.wav",
+      "method": 8,
+      "crc": 2758722071,
+      "compressed": 716043,
+      "raw": 1042802,
+      "offset": 257670006,
+      "sha256": "e1ff90d89de7e30a4dd717dd642173e57b083832f38e74eb8033d349c02bc340"
+    },
+    {
+      "name": "FULL/female1/long_tones/forte/f1_long_forte_u.wav",
+      "method": 8,
+      "crc": 3570806175,
+      "compressed": 688789,
+      "raw": 976610,
+      "offset": 260470826,
+      "sha256": "c68080268c96f825afdfbc0d7f7125420a8b6e4008a0676843989fbc30bb62af"
+    },
+    {
+      "name": "FULL/female1/long_tones/forte/f1_long_forte_a.wav",
+      "method": 8,
+      "crc": 747628242,
+      "compressed": 723108,
+      "raw": 998072,
+      "offset": 261159726,
+      "sha256": "79c77dbc24f8aba97a878d6896728e559dfc109a2ed23c557c29ae256cdc859c"
+    },
+    {
+      "name": "FULL/male3/scales/slow_forte/m3_scales_c_slow_forte_a.wav",
+      "method": 8,
+      "crc": 3872120854,
+      "compressed": 920603,
+      "raw": 1050192,
+      "offset": 625343542,
+      "sha256": "aefbd36a1ade17864cb842001b106550915614a95e3f2ce5399440137b953a38"
+    },
+    {
+      "name": "FULL/male3/scales/slow_forte/m3_scales_c_slow_forte_u.wav",
+      "method": 8,
+      "crc": 2118214473,
+      "compressed": 1010816,
+      "raw": 1205132,
+      "offset": 626264264,
+      "sha256": "09f6555cd0ced6efba5adc2e51bf43984be2fecf5b901827bbb7f92a48023c10"
+    },
+    {
+      "name": "FULL/male3/scales/slow_forte/m3_scales_f_slow_forte_u.wav",
+      "method": 8,
+      "crc": 953447945,
+      "compressed": 1380056,
+      "raw": 1776982,
+      "offset": 627275199,
+      "sha256": "0d36ad2f2a6e94a299a317534aa8119abf0141f50f0f15fdc5de65a874092246"
+    },
+    {
+      "name": "FULL/male3/scales/slow_forte/m3_scales_f_slow_forte_a.wav",
+      "method": 8,
+      "crc": 762625696,
+      "compressed": 1388754,
+      "raw": 1545900,
+      "offset": 628655374,
+      "sha256": "90922302a55c5eb76545676908335b933de01c0ebfa546b37cde8c6a42e5a82d"
+    },
+    {
+      "name": "FULL/male3/scales/slow_piano/m3_scales_f_slow_piano_u.wav",
+      "method": 8,
+      "crc": 3171945422,
+      "compressed": 1211531,
+      "raw": 1753742,
+      "offset": 650551060,
+      "sha256": "1f452b1ec749b81ac2a1dcbc24770b35c20baa7846b4a669ecf01804f830c8f0"
+    },
+    {
+      "name": "FULL/male3/scales/slow_piano/m3_scales_f_slow_piano_a.wav",
+      "method": 8,
+      "crc": 2341210368,
+      "compressed": 1273893,
+      "raw": 1696110,
+      "offset": 651762710,
+      "sha256": "687822eb518df66419e4e1ec005ff615dad15c186e25c4de5ea6699175041511"
+    },
+    {
+      "name": "FULL/male3/scales/slow_piano/m3_scales_c_slow_piano_a.wav",
+      "method": 8,
+      "crc": 3790819011,
+      "compressed": 974732,
+      "raw": 1284942,
+      "offset": 653036722,
+      "sha256": "49bea64cc6d9f192c652c98a975c08a14c6885a834c7448db40f2ae04f50fb12"
+    },
+    {
+      "name": "FULL/male3/scales/slow_piano/m3_scales_c_slow_piano_u.wav",
+      "method": 8,
+      "crc": 2914613950,
+      "compressed": 1186418,
+      "raw": 1689964,
+      "offset": 654011573,
+      "sha256": "7eb017e873e46ad89ce3915859b59274456fe384a74f07626f1c54db659eabe3"
+    },
+    {
+      "name": "FULL/male3/long_tones/pp/m3_long_pp_a.wav",
+      "method": 8,
+      "crc": 87145256,
+      "compressed": 517078,
+      "raw": 684396,
+      "offset": 674947995,
+      "sha256": "2851666f31ec63da34be03f8571e45ec96b08f3d3634c1fb3d9458f847bd5525"
+    },
+    {
+      "name": "FULL/male3/long_tones/pp/m3_long_pp_u.wav",
+      "method": 8,
+      "crc": 777142577,
+      "compressed": 483740,
+      "raw": 728264,
+      "offset": 675465176,
+      "sha256": "6ceb178df94be0e218a67659b425328e8dfd24c4a34099ba404f63191ea7e3dc"
+    },
+    {
+      "name": "FULL/male3/long_tones/straight/m3_long_straight_a.wav",
+      "method": 8,
+      "crc": 3987427308,
+      "compressed": 776769,
+      "raw": 1037528,
+      "offset": 686202184,
+      "sha256": "0220658c4ac8b96392c2bbcc3348fa757ed6264185610d31daef87ec0399cf4f"
+    },
+    {
+      "name": "FULL/male3/long_tones/straight/m3_long_straight_u.wav",
+      "method": 8,
+      "crc": 2770580943,
+      "compressed": 821683,
+      "raw": 1128442,
+      "offset": 686979068,
+      "sha256": "46ea405124a2763cc1acfa92a00878fc5ee8f1bb9b00f592b1ca2c2e4d053f7f"
+    },
+    {
+      "name": "FULL/male3/long_tones/forte/m3_long_forte_u.wav",
+      "method": 8,
+      "crc": 4082715237,
+      "compressed": 533498,
+      "raw": 641978,
+      "offset": 690119479,
+      "sha256": "884dd95db21a996aa51bcd7dc7f6e9094018f42aa1a9bcda037c501f8f66ee84"
+    },
+    {
+      "name": "FULL/male3/long_tones/forte/m3_long_forte_a.wav",
+      "method": 8,
+      "crc": 618588353,
+      "compressed": 589319,
+      "raw": 664372,
+      "offset": 690653086,
+      "sha256": "7ed3ce85e98c8d905958454dedefbf3b292d5d36a26d2b9d3a67eb7ec95e9586"
+    },
+    {
+      "name": "FULL/male2/scales/slow_forte/m2_scales_f_slow_forte_a.wav",
+      "method": 8,
+      "crc": 4151586868,
+      "compressed": 702260,
+      "raw": 810762,
+      "offset": 746606073,
+      "sha256": "5296ffd2ffe2cb405f675fb1d818ac931fd2f4b6446ed7b5c73f918dcafe1c2a"
+    },
+    {
+      "name": "FULL/male2/scales/slow_forte/m2_scales_f_slow_forte_u.wav",
+      "method": 8,
+      "crc": 2296235796,
+      "compressed": 773034,
+      "raw": 952752,
+      "offset": 747308452,
+      "sha256": "c66d5519c25c1ae5dba29df90905bab93112af006bccea9333e336a5176b4f35"
+    },
+    {
+      "name": "FULL/male2/scales/slow_forte/m2_scales_c_slow_forte_u.wav",
+      "method": 8,
+      "crc": 2307475000,
+      "compressed": 837379,
+      "raw": 1011186,
+      "offset": 748081605,
+      "sha256": "9ef38da7b42effd4f0564d21ee65982686001c024851e90b742f1cb47712982e"
+    },
+    {
+      "name": "FULL/male2/scales/slow_forte/m2_scales_c_slow_forte_a.wav",
+      "method": 8,
+      "crc": 1478558822,
+      "compressed": 838648,
+      "raw": 964758,
+      "offset": 748919103,
+      "sha256": "7a7559914fdd27f0c5af6484beb5cceaa19231f54568128ded049356037657b3"
+    },
+    {
+      "name": "FULL/male2/scales/slow_piano/m2_scales_c_slow_piano_u.wav",
+      "method": 8,
+      "crc": 4139358157,
+      "compressed": 676960,
+      "raw": 1021606,
+      "offset": 768733394,
+      "sha256": "71193dca59af7f2f9c8e6da05ab4e88a61f26d62c323ae58162577b695d9f69b"
+    },
+    {
+      "name": "FULL/male2/scales/slow_piano/m2_scales_c_slow_piano_a.wav",
+      "method": 8,
+      "crc": 1003393663,
+      "compressed": 788855,
+      "raw": 1032192,
+      "offset": 769410473,
+      "sha256": "bf79442751a707d2a314183a8312489c6e7059181a04a7f3317e89f2a13d8c7e"
+    },
+    {
+      "name": "FULL/male2/scales/slow_piano/m2_scales_f_slow_piano_a.wav",
+      "method": 8,
+      "crc": 4124478714,
+      "compressed": 729717,
+      "raw": 985398,
+      "offset": 770199447,
+      "sha256": "9bb742b5c040dfe675027dc856c4eb9c308667eb5c0b0efeb261af343829f200"
+    },
+    {
+      "name": "FULL/male2/scales/slow_piano/m2_scales_f_slow_piano_u.wav",
+      "method": 8,
+      "crc": 110439278,
+      "compressed": 567059,
+      "raw": 894852,
+      "offset": 770929283,
+      "sha256": "5a4691f185980f80dc277b0bb1250186f81191e7b1d65e4b4de0a7cca2899939"
+    },
+    {
+      "name": "FULL/male2/long_tones/pp/m2_long_pp_a.wav",
+      "method": 8,
+      "crc": 263522911,
+      "compressed": 531301,
+      "raw": 807034,
+      "offset": 786816069,
+      "sha256": "2139d1d58b82ee64f569ca907a75f69cf626cb5bcdeeb291c683b334554a961b"
+    },
+    {
+      "name": "FULL/male2/long_tones/pp/m2_long_pp_u.wav",
+      "method": 8,
+      "crc": 69766823,
+      "compressed": 558772,
+      "raw": 900148,
+      "offset": 787347473,
+      "sha256": "c9262583c3928058eabd82c2d79968c4c60f35ec84cf0e6192b6cdb6715635b2"
+    },
+    {
+      "name": "FULL/male2/long_tones/straight/m2_long_straight_a.wav",
+      "method": 8,
+      "crc": 1315641583,
+      "compressed": 587656,
+      "raw": 760274,
+      "offset": 797103772,
+      "sha256": "d82342655730126bfe78d0f351714a0bab8438bb23a4a4dccd6426633eb3610e"
+    },
+    {
+      "name": "FULL/male2/long_tones/straight/m2_long_straight_u.wav",
+      "method": 8,
+      "crc": 2287950940,
+      "compressed": 488512,
+      "raw": 764362,
+      "offset": 797691543,
+      "sha256": "1da7e550015119636d15c09585fb59aae00471145e161e1c0da4b6273c22c3a7"
+    },
+    {
+      "name": "FULL/male2/long_tones/forte/m2_long_forte_u.wav",
+      "method": 8,
+      "crc": 1347630489,
+      "compressed": 715300,
+      "raw": 968584,
+      "offset": 800776287,
+      "sha256": "55906373ea233e94287bfd1742b5865722c0de882da45c5a7f799fdcc10711c6"
+    },
+    {
+      "name": "FULL/male2/long_tones/forte/m2_long_forte_a.wav",
+      "method": 8,
+      "crc": 3582980790,
+      "compressed": 664004,
+      "raw": 899400,
+      "offset": 801491696,
+      "sha256": "1dd686a17a656f5c695b164494721c17ff7a500aefde64aafcc5503fd0c07e3a"
+    },
+    {
+      "name": "FULL/female3/scales/slow_forte/f3_scales_c_slow_forte_u.wav",
+      "method": 8,
+      "crc": 1012522661,
+      "compressed": 831996,
+      "raw": 1044464,
+      "offset": 1148975955,
+      "sha256": "44382250fd4a4a4215b48d15fb12f0ab5c17584e0dc662c748519dd045dd34ff"
+    },
+    {
+      "name": "FULL/female3/scales/slow_forte/f3_scales_c_slow_forte_a.wav",
+      "method": 8,
+      "crc": 3084967308,
+      "compressed": 752793,
+      "raw": 937776,
+      "offset": 1149808072,
+      "sha256": "011f03f3996d108cea6e7efcce4a500afc9cdfb2d4ee430f8558cbf8dce3defe"
+    },
+    {
+      "name": "FULL/female3/scales/slow_forte/f3_scales_f_slow_forte_a.wav",
+      "method": 8,
+      "crc": 2777578940,
+      "compressed": 873864,
+      "raw": 1034830,
+      "offset": 1152208259,
+      "sha256": "9fed659c646bbd2241de7ad2d9ffac4281f243ee19186b5e0ad52cc40f61a5b8"
+    },
+    {
+      "name": "FULL/female3/scales/slow_forte/f3_scales_f_slow_forte_u.wav",
+      "method": 8,
+      "crc": 706950793,
+      "compressed": 840900,
+      "raw": 995032,
+      "offset": 1153082244,
+      "sha256": "393105f584d3a47c5e2c9e251efac2f2b3f6530926c28bc8f2081fe157caf8dc"
+    },
+    {
+      "name": "FULL/female3/scales/slow_piano/f3_scales_f_slow_piano_a.wav",
+      "method": 8,
+      "crc": 1464959243,
+      "compressed": 875062,
+      "raw": 1073134,
+      "offset": 1166318233,
+      "sha256": "1e1f1945b69be49db84b29081abf76c5962a390b7fed21b11b493738edbfefca"
+    },
+    {
+      "name": "FULL/female3/scales/slow_piano/f3_scales_f_slow_piano_u.wav",
+      "method": 8,
+      "crc": 3793882694,
+      "compressed": 850670,
+      "raw": 1067106,
+      "offset": 1167193416,
+      "sha256": "36e5dc4704508b9f6d90530825c04381fb5deb917b719b583522821b65da71de"
+    },
+    {
+      "name": "FULL/female3/scales/slow_piano/f3_scales_c_slow_piano_u.wav",
+      "method": 8,
+      "crc": 1179416675,
+      "compressed": 839816,
+      "raw": 1132690,
+      "offset": 1169820821,
+      "sha256": "e6850e224fe13592438a926826dddea4594fde713224a4f1c8895b22e8751358"
+    },
+    {
+      "name": "FULL/female3/scales/slow_piano/f3_scales_c_slow_piano_a.wav",
+      "method": 8,
+      "crc": 4196037947,
+      "compressed": 809709,
+      "raw": 1070796,
+      "offset": 1170660758,
+      "sha256": "40e80bc3c7a8869ed07fe1c33730b810cdd6c9f623fa134215d97eae2f46e7ee"
+    },
+    {
+      "name": "FULL/female3/long_tones/pp/f3_long_pp_a.wav",
+      "method": 8,
+      "crc": 3065661702,
+      "compressed": 591557,
+      "raw": 793850,
+      "offset": 1187773756,
+      "sha256": "9bb9844e8006a2cb7f15b183873c6bd757ef7a3df00e9f2057a1090d607735bd"
+    },
+    {
+      "name": "FULL/female3/long_tones/pp/f3_long_pp_u.wav",
+      "method": 8,
+      "crc": 2593300812,
+      "compressed": 642221,
+      "raw": 844734,
+      "offset": 1188365418,
+      "sha256": "13ca588eee05b9b6afa24b7ec265c6c0f354df4276099a140228296b234449a1"
+    },
+    {
+      "name": "FULL/female3/long_tones/straight/f3_long_straight_a.wav",
+      "method": 8,
+      "crc": 3708514010,
+      "compressed": 740161,
+      "raw": 981448,
+      "offset": 1201797351,
+      "sha256": "01953e7b2f44625e3ca42452620570d5f2c59158d64e4766c8f03ea80b0f5818"
+    },
+    {
+      "name": "FULL/female3/long_tones/straight/f3_long_straight_u.wav",
+      "method": 8,
+      "crc": 689634768,
+      "compressed": 650248,
+      "raw": 876690,
+      "offset": 1202537629,
+      "sha256": "87f40b6115eac0770d49019a74ee56b2a477dcf09647a30b712f7deb5cdecb5c"
+    },
+    {
+      "name": "FULL/female3/long_tones/forte/f3_long_forte_a.wav",
+      "method": 8,
+      "crc": 777395966,
+      "compressed": 553347,
+      "raw": 691498,
+      "offset": 1203916548,
+      "sha256": "8a73f50676d4ebf015861eecf9ac81855c912fcb7db03039aa58847d4253fc1b"
+    },
+    {
+      "name": "FULL/female3/long_tones/forte/f3_long_forte_u.wav",
+      "method": 8,
+      "crc": 1740023983,
+      "compressed": 607396,
+      "raw": 765748,
+      "offset": 1204470006,
+      "sha256": "7d1c03ccce2c96938962285de2b9bdf4c7cb8e9af533ec0cfb2cdd3a0ea44de3"
+    },
+    {
+      "name": "FULL/female2/scales/slow_forte/f2_scales_f_slow_forte_u.wav",
+      "method": 8,
+      "crc": 3430649259,
+      "compressed": 1025637,
+      "raw": 1153436,
+      "offset": 1443423343,
+      "sha256": "6c0e9210ec109410a609df9f68ecd6fc3e0fa8cd590e54f00799d25fff610d6c"
+    },
+    {
+      "name": "FULL/female2/scales/slow_forte/f2_scales_f_slow_forte_a.wav",
+      "method": 8,
+      "crc": 1772360596,
+      "compressed": 921120,
+      "raw": 1127420,
+      "offset": 1444449101,
+      "sha256": "2d415da470b55b728044e83c842322799631d7873e76580e64762bd11ab34b2f"
+    },
+    {
+      "name": "FULL/female2/scales/slow_forte/f2_scales_c_slow_forte_a.wav",
+      "method": 8,
+      "crc": 1621835509,
+      "compressed": 739235,
+      "raw": 889868,
+      "offset": 1447092614,
+      "sha256": "b215206f9ed6a1c5fb81a49f5190f185883050e912f4c4ddad29d4dcdb5ffa12"
+    },
+    {
+      "name": "FULL/female2/scales/slow_forte/f2_scales_c_slow_forte_u.wav",
+      "method": 8,
+      "crc": 393893566,
+      "compressed": 807110,
+      "raw": 975292,
+      "offset": 1447831970,
+      "sha256": "524fd0bacf430bd8c0e3062d04dfb58be46778105b51a454c59958c7183afd42"
+    },
+    {
+      "name": "FULL/female2/scales/slow_piano/f2_scales_c_slow_piano_a.wav",
+      "method": 8,
+      "crc": 1835248478,
+      "compressed": 718413,
+      "raw": 1013988,
+      "offset": 1468284597,
+      "sha256": "4a96d46716b0bd710b61a92c9999d8157c32ae04db7869be2a9500bcfb214c6e"
+    },
+    {
+      "name": "FULL/female2/scales/slow_piano/f2_scales_c_slow_piano_u.wav",
+      "method": 8,
+      "crc": 1721559688,
+      "compressed": 774490,
+      "raw": 1052106,
+      "offset": 1469003131,
+      "sha256": "26aaa9cbe46d784ce1fdd5f186552acd83b0ac908d6af118363df1c376bc4291"
+    },
+    {
+      "name": "FULL/female2/scales/slow_piano/f2_scales_f_slow_piano_u.wav",
+      "method": 8,
+      "crc": 2026307149,
+      "compressed": 840656,
+      "raw": 1073178,
+      "offset": 1472178619,
+      "sha256": "4554c7002a5be2c1f8e505eb4d5a5636901df67b87de2ee6cf2df6d3f9d13f6f"
+    },
+    {
+      "name": "FULL/female2/scales/slow_piano/f2_scales_f_slow_piano_a.wav",
+      "method": 8,
+      "crc": 2123492012,
+      "compressed": 836756,
+      "raw": 1097568,
+      "offset": 1473019822,
+      "sha256": "73119d335741f990776ecfa4c9bbe5277ab97f7206795461400303417b70f4a4"
+    },
+    {
+      "name": "FULL/female2/long_tones/pp/f2_long_pp_a.wav",
+      "method": 8,
+      "crc": 2484575913,
+      "compressed": 729756,
+      "raw": 978756,
+      "offset": 1486016150,
+      "sha256": "f5c957212303a010a5f25faed545d0ce22eef413bab8592c231ea5e17dbadf96"
+    },
+    {
+      "name": "FULL/female2/long_tones/pp/f2_long_pp_u.wav",
+      "method": 8,
+      "crc": 2625878356,
+      "compressed": 698128,
+      "raw": 928008,
+      "offset": 1486746011,
+      "sha256": "a3029aebf75396adbd8207449100d9eb2482d151527baafabb15ff2ad05ca103"
+    },
+    {
+      "name": "FULL/female2/long_tones/straight/f2_long_straight_a.wav",
+      "method": 8,
+      "crc": 3159864352,
+      "compressed": 833095,
+      "raw": 1055986,
+      "offset": 1498662195,
+      "sha256": "2ec3b7655fc7e9500d74fb21fc9c38c35153fd8bd548bfe654f10f2dd7b0ef2e"
+    },
+    {
+      "name": "FULL/female2/long_tones/straight/f2_long_straight_u.wav",
+      "method": 8,
+      "crc": 48173283,
+      "compressed": 586256,
+      "raw": 782770,
+      "offset": 1499495407,
+      "sha256": "4824d66bfc3e0b618e40fd9fdbad4c3551ad4daec51daba84936a48982da2caa"
+    },
+    {
+      "name": "FULL/female2/long_tones/forte/f2_long_forte_a.wav",
+      "method": 8,
+      "crc": 604154500,
+      "compressed": 777335,
+      "raw": 925912,
+      "offset": 1500839026,
+      "sha256": "5dc3a8050e4846e2a68692722db258d13e0b3880cc69cbb47fe8286190115dc8"
+    },
+    {
+      "name": "FULL/female2/long_tones/forte/f2_long_forte_u.wav",
+      "method": 8,
+      "crc": 3532829949,
+      "compressed": 791554,
+      "raw": 993004,
+      "offset": 1501616472,
+      "sha256": "1db603a7bbe07883994589eeb4604b7f260933f2b909694a453d48c82b3d571f"
+    },
+    {
+      "name": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_u.wav",
+      "method": 8,
+      "crc": 2723315343,
+      "compressed": 894089,
+      "raw": 1200486,
+      "offset": 1979034257,
+      "sha256": "e912cd6ab047125295e42671b8639b3f9106432132031a16ca6a8bd61190fc32"
+    },
+    {
+      "name": "FULL/male1/scales/slow_forte/m1_scales_f_slow_forte_a.wav",
+      "method": 8,
+      "crc": 3417925404,
+      "compressed": 967922,
+      "raw": 1184154,
+      "offset": 1979928465,
+      "sha256": "860305d9db6fa8ec8760a93bad84481268750069b441a72963c4c4682d5e3e54"
+    },
+    {
+      "name": "FULL/male1/scales/slow_forte/m1_scales_c_slow_forte_a.wav",
+      "method": 8,
+      "crc": 1871719139,
+      "compressed": 710234,
+      "raw": 918086,
+      "offset": 1982560652,
+      "sha256": "fed9260c0bff7bf45f3f02e91fa3bcd5d7bb60ce57553ea3798341ce169bd44b"
+    },
+    {
+      "name": "FULL/male1/scales/slow_forte/m1_scales_c_slow_forte_u.wav",
+      "method": 8,
+      "crc": 1071987974,
+      "compressed": 832800,
+      "raw": 1147596,
+      "offset": 1983271005,
+      "sha256": "62b687a00bc121c011ef823c681269e20f432e29b7126373dff7edd791ba265a"
+    },
+    {
+      "name": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_a.wav",
+      "method": 8,
+      "crc": 3306971488,
+      "compressed": 940987,
+      "raw": 1336044,
+      "offset": 1996633558,
+      "sha256": "7aecd6fe2036c714c7ba567392ea07a894f05479bd92dd1424bd48af263d531f"
+    },
+    {
+      "name": "FULL/male1/scales/slow_piano/m1_scales_c_slow_piano_u.wav",
+      "method": 8,
+      "crc": 613333763,
+      "compressed": 980810,
+      "raw": 1479186,
+      "offset": 1997574664,
+      "sha256": "2aa95f9f2ebcde598b6876a493cb25f2818e45c4b73fa309bbd229ed813e57b4"
+    },
+    {
+      "name": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_u.wav",
+      "method": 8,
+      "crc": 2472269524,
+      "compressed": 1065367,
+      "raw": 1574418,
+      "offset": 2000570945,
+      "sha256": "6716d3ffd878c8e57a79ba4d6dee5f28a96d0d61c5675123ad907125d0e97e52"
+    },
+    {
+      "name": "FULL/male1/scales/slow_piano/m1_scales_f_slow_piano_a.wav",
+      "method": 8,
+      "crc": 3032280866,
+      "compressed": 1029553,
+      "raw": 1416980,
+      "offset": 2001636431,
+      "sha256": "2a078ba111fc4c79d41fa57d90f87034582423ade02fdd0d9f1a3d7ec548981d"
+    },
+    {
+      "name": "FULL/male1/long_tones/pp/m1_long_pp_u.wav",
+      "method": 8,
+      "crc": 1226799161,
+      "compressed": 534524,
+      "raw": 848252,
+      "offset": 2018592363,
+      "sha256": "e9f01941b5ff5c987174789618d3d904b79fbafe7f54ebabe58e702cde8ab2d6"
+    },
+    {
+      "name": "FULL/male1/long_tones/pp/m1_long_pp_a.wav",
+      "method": 8,
+      "crc": 3568663319,
+      "compressed": 464146,
+      "raw": 773610,
+      "offset": 2019126990,
+      "sha256": "f49a545dbc67dd0c1318d703d4adf72c0e6a12ce9f245ccd436133de8aabfeff"
+    },
+    {
+      "name": "FULL/male1/long_tones/straight/m1_long_straight_u.wav",
+      "method": 8,
+      "crc": 1313108941,
+      "compressed": 543857,
+      "raw": 834120,
+      "offset": 2029392723,
+      "sha256": "533177fc95db9c7272195d310b20603f7cd7a895bb1d3ca0acd9b27afeb4fc25"
+    },
+    {
+      "name": "FULL/male1/long_tones/straight/m1_long_straight_a.wav",
+      "method": 8,
+      "crc": 2664098753,
+      "compressed": 600306,
+      "raw": 897668,
+      "offset": 2029936695,
+      "sha256": "27abc074bca36086b1abc0093e920bc750e30ac37a52bd22ae9de1e89620dd72"
+    },
+    {
+      "name": "FULL/male1/long_tones/forte/m1_long_forte_a.wav",
+      "method": 8,
+      "crc": 2382401865,
+      "compressed": 695575,
+      "raw": 958006,
+      "offset": 2031792965,
+      "sha256": "96a9677735eae408b03ca0be6d5938f7aefed31a1faa556a52aa617fcc486bb7"
+    },
+    {
+      "name": "FULL/male1/long_tones/forte/m1_long_forte_u.wav",
+      "method": 8,
+      "crc": 716911362,
+      "compressed": 608469,
+      "raw": 866772,
+      "offset": 2032488649,
+      "sha256": "283ac0ce5de15e022993cdca683bdfc6c276002e6ded95ffce83d12f3e1ede9a"
+    }
+  ],
+  "changes": "Contiguous PCM excerpts; static playback tuning, layered solo performances; recorded sung intervals are extracted from continuous scales."
+}
+

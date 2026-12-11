@@ -1,0 +1,1229 @@
+{
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "files": [
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A3_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a0f3517af9d4836f1574514f6aa94c2e9af2587",
+      "size": 169494,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2a0f3517af9d4836f1574514f6aa94c2e9af2587",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A3_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8773c79e9469125ac23c82652314cf136957d709",
+      "size": 274506,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8773c79e9469125ac23c82652314cf136957d709",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A3_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "407b5658d6f53afc6cc4bee0ba6d8227cef2d547",
+      "size": 206022,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/407b5658d6f53afc6cc4bee0ba6d8227cef2d547",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A3_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7811d912a561d82476b05ccf12357b09718c17cc",
+      "size": 188274,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7811d912a561d82476b05ccf12357b09718c17cc",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A3_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6f3702c0ab6f9e8f49e89fbcfb14714c1299dba",
+      "size": 223920,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a6f3702c0ab6f9e8f49e89fbcfb14714c1299dba",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A3_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e1de61cec1374b07093c7f0ba9e4b4917f8aff9",
+      "size": 190524,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1e1de61cec1374b07093c7f0ba9e4b4917f8aff9",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc9bc75e007375269560cff1c5d655bb6dad8025",
+      "size": 208560,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/dc9bc75e007375269560cff1c5d655bb6dad8025",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b435c8c507f7552cf1918867ed76f1e565c22878",
+      "size": 193008,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b435c8c507f7552cf1918867ed76f1e565c22878",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "157ada54c6bcf37349297082a8f5ccb25aeaf15f",
+      "size": 200514,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/157ada54c6bcf37349297082a8f5ccb25aeaf15f",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4bba068a8af95507335db23039f76c5020870076",
+      "size": 189954,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4bba068a8af95507335db23039f76c5020870076",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A4_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8a11712d8d5c9b00c39ba552cad6c04a99886a4",
+      "size": 197358,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f8a11712d8d5c9b00c39ba552cad6c04a99886a4",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A4_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "732d10c72e0e4338b850db5395e2535f9605cf82",
+      "size": 195228,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/732d10c72e0e4338b850db5395e2535f9605cf82",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A5_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83f13ab29896ddf57e1815b1d1096a8382009312",
+      "size": 204132,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/83f13ab29896ddf57e1815b1d1096a8382009312",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A5_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d563733ab363be8c350cada4f14e622f0e92a450",
+      "size": 336732,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d563733ab363be8c350cada4f14e622f0e92a450",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A5_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77e478a0cd26e6c95f65abba86a4b596f5ef3afb",
+      "size": 228906,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/77e478a0cd26e6c95f65abba86a4b596f5ef3afb",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A5_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f60918a36e5e7ffdd1c15bb96b175f375207843",
+      "size": 210618,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5f60918a36e5e7ffdd1c15bb96b175f375207843",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A5_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "978fcc6601c4a22da897daf27478f2a3a87142e2",
+      "size": 271494,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/978fcc6601c4a22da897daf27478f2a3a87142e2",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_A5_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "304cdc1b7b585401196affc64e8c91d5d0d246f7",
+      "size": 214248,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/304cdc1b7b585401196affc64e8c91d5d0d246f7",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc11ab21c37ceee6267a791a9358d5ac9860362a",
+      "size": 209538,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/cc11ab21c37ceee6267a791a9358d5ac9860362a",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a973d51468fd947bef76659027f23cb158d98cb",
+      "size": 179586,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1a973d51468fd947bef76659027f23cb158d98cb",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77cda69826c9ca4cd3e2b9512676b88ee12cc6ec",
+      "size": 159558,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/77cda69826c9ca4cd3e2b9512676b88ee12cc6ec",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c825fb1110cc9bce3d86c9950f098c07faf84f5",
+      "size": 164928,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6c825fb1110cc9bce3d86c9950f098c07faf84f5",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C4_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "681ee8fa3bf49317d8c42f4ae46cbc5d920db08a",
+      "size": 216276,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/681ee8fa3bf49317d8c42f4ae46cbc5d920db08a",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C4_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb05fb2c3bdf95dd5dbce91140bbd05a395689d2",
+      "size": 178608,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/cb05fb2c3bdf95dd5dbce91140bbd05a395689d2",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C4_v4_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ce4efec9fbd90f4c4c10c62e02e75642ff94afc",
+      "size": 222498,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2ce4efec9fbd90f4c4c10c62e02e75642ff94afc",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C4_v4_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8af86c554c183b4ee9af8354a32c7405edf2a03",
+      "size": 240540,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c8af86c554c183b4ee9af8354a32c7405edf2a03",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C5_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ad0bdf7c8f63a27ceba44e55a66f678aec5ac66",
+      "size": 163326,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2ad0bdf7c8f63a27ceba44e55a66f678aec5ac66",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C5_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08a4d87be820f096522e2e7cdd98d15728b97972",
+      "size": 193542,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/08a4d87be820f096522e2e7cdd98d15728b97972",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C5_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8da3b215649aacc8e0590080987034bddbcaac16",
+      "size": 176460,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8da3b215649aacc8e0590080987034bddbcaac16",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C5_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0316fbb6ccd256ec3608a19960088e12d42509ad",
+      "size": 183138,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0316fbb6ccd256ec3608a19960088e12d42509ad",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C5_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0db3fd155b3d492e05fbcbcb6293ce3d1a369d8b",
+      "size": 195378,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0db3fd155b3d492e05fbcbcb6293ce3d1a369d8b",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C5_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7895f93485086509368fddda659a686ea7f36874",
+      "size": 185748,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7895f93485086509368fddda659a686ea7f36874",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C6_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f25219f618d81218fc21ffa0aa6984c4ae792d5",
+      "size": 211494,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5f25219f618d81218fc21ffa0aa6984c4ae792d5",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C6_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e85d1ce95de1e6a44d61278393cf2becaef2dff",
+      "size": 204558,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3e85d1ce95de1e6a44d61278393cf2becaef2dff",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C6_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da1e5de1f88dc57eb5132bc45c891324386498f3",
+      "size": 230808,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/da1e5de1f88dc57eb5132bc45c891324386498f3",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_C6_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2a1a315f83727b56cf8a3ae4e7252ce0785788f",
+      "size": 224082,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d2a1a315f83727b56cf8a3ae4e7252ce0785788f",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5889259f046de2eb164eab673df185fa0c3ac57c",
+      "size": 180558,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5889259f046de2eb164eab673df185fa0c3ac57c",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "708bd49a52938f62eff5f283b9bac864f47931b0",
+      "size": 176736,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/708bd49a52938f62eff5f283b9bac864f47931b0",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dba5a5b646d5229dab45ba98f947459e08aae9f8",
+      "size": 252444,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/dba5a5b646d5229dab45ba98f947459e08aae9f8",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2360dcb699e7ad82cc2e5a2e11bc273b5a6c82a",
+      "size": 247578,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e2360dcb699e7ad82cc2e5a2e11bc273b5a6c82a",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E4_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a22d5efeba91a8852b08e52b8d735e1f3e72f258",
+      "size": 235668,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a22d5efeba91a8852b08e52b8d735e1f3e72f258",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E4_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a8b8dc1f0ba7b5c5e90eb9ecb1d3f58c3dd2dc3",
+      "size": 247992,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9a8b8dc1f0ba7b5c5e90eb9ecb1d3f58c3dd2dc3",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E5_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2b06b1570e41b20609cdc92d03796de1038a749",
+      "size": 208020,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f2b06b1570e41b20609cdc92d03796de1038a749",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E5_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8df869a4c18de9c0c4d67ace8a567c56146c7bc",
+      "size": 287886,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a8df869a4c18de9c0c4d67ace8a567c56146c7bc",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E5_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab73651d5fdd1ab9a807f1087ef2403c8d54d6b2",
+      "size": 231450,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ab73651d5fdd1ab9a807f1087ef2403c8d54d6b2",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E5_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f817cd09481652addcc9b97b7851a61d3069f8e",
+      "size": 199128,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4f817cd09481652addcc9b97b7851a61d3069f8e",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E5_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9cf88368de0a36a26d1ab170ec38c07a785c488b",
+      "size": 220758,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9cf88368de0a36a26d1ab170ec38c07a785c488b",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/stac/LDFlute_stac_E5_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d77b4c5111ce18d4517d200cac675fb92988dd64",
+      "size": 218706,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d77b4c5111ce18d4517d200cac675fb92988dd64",
+      "art": "stac"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e8972d4e28dbf8b48e348b93c7862f29b0edfab",
+      "size": 2117124,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1e8972d4e28dbf8b48e348b93c7862f29b0edfab",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1202232193c565a79618a1696913714e9fe1ad20",
+      "size": 1942296,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1202232193c565a79618a1696913714e9fe1ad20",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_A5_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1114c8bf25896d3ee2f7d257c5d81e426fef2cc5",
+      "size": 1457676,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1114c8bf25896d3ee2f7d257c5d81e426fef2cc5",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "50220315ef8ca85e92b8809f6c0e15a0c4954cce",
+      "size": 2088144,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/50220315ef8ca85e92b8809f6c0e15a0c4954cce",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7be22f8b86e5dc405a10f51dd71d44712d23c9aa",
+      "size": 2009832,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7be22f8b86e5dc405a10f51dd71d44712d23c9aa",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "18bfcccf848cfb4d8d10a005174408ef66fb1cae",
+      "size": 2140530,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/18bfcccf848cfb4d8d10a005174408ef66fb1cae",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dc3e06072700651fe1844aafd304633692c6e97",
+      "size": 1930938,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5dc3e06072700651fe1844aafd304633692c6e97",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_C6_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f98e1ff1bc4d3dd23cb689de548e13bbfd48ebbb",
+      "size": 1260120,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f98e1ff1bc4d3dd23cb689de548e13bbfd48ebbb",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee1008bf0f9dde16d2c584b0cca67fc79889d298",
+      "size": 2802054,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ee1008bf0f9dde16d2c584b0cca67fc79889d298",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19c052eab97d1e823fd7d8344c05d94dc7dd4733",
+      "size": 2144718,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/19c052eab97d1e823fd7d8344c05d94dc7dd4733",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5df7941f73d2de88cfe8890d52031b4e3fa2b8b4",
+      "size": 1828944,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5df7941f73d2de88cfe8890d52031b4e3fa2b8b4",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14e407aa2cfd07b98585ebf7963d3c30be6f85dc",
+      "size": 1586118,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/14e407aa2cfd07b98585ebf7963d3c30be6f85dc",
+      "art": "sus"
+    },
+    {
+      "path": "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45c715c6e1ca72e4535b9723a030024fea16f40a",
+      "size": 1858836,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/45c715c6e1ca72e4535b9723a030024fea16f40a",
+      "art": "sus"
+    }
+  ],
+  "measurements": [
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A3_v1_rr1.wav",
+      "region": "r0",
+      "peak": 0.02762436866760254,
+      "rms": 0.003856848640287333,
+      "bytes": 169494,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A3_v1_rr2.wav",
+      "region": "r1",
+      "peak": 0.029793262481689453,
+      "rms": 0.003690652975869639,
+      "bytes": 274506,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A3_v2_rr1.wav",
+      "region": "r2",
+      "peak": 0.038187265396118164,
+      "rms": 0.005507205133998424,
+      "bytes": 206022,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A3_v2_rr2.wav",
+      "region": "r3",
+      "peak": 0.03840172290802002,
+      "rms": 0.005470311359536819,
+      "bytes": 188274,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A3_v3_rr1.wav",
+      "region": "r4",
+      "peak": 0.055791497230529785,
+      "rms": 0.0074830018013358115,
+      "bytes": 223920,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A3_v3_rr2.wav",
+      "region": "r5",
+      "peak": 0.05589473247528076,
+      "rms": 0.008450585299030398,
+      "bytes": 190524,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A4_v1_rr1.wav",
+      "region": "r6",
+      "peak": 0.036833763122558594,
+      "rms": 0.004420312544417752,
+      "bytes": 208560,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A4_v1_rr2.wav",
+      "region": "r7",
+      "peak": 0.04329538345336914,
+      "rms": 0.006665525916842848,
+      "bytes": 193008,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A4_v2_rr1.wav",
+      "region": "r8",
+      "peak": 0.0818319320678711,
+      "rms": 0.012896725034786578,
+      "bytes": 200514,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A4_v2_rr2.wav",
+      "region": "r9",
+      "peak": 0.08309590816497803,
+      "rms": 0.013324244881368212,
+      "bytes": 189954,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A4_v3_rr1.wav",
+      "region": "r10",
+      "peak": 0.1093055009841919,
+      "rms": 0.01760722197240656,
+      "bytes": 197358,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A4_v3_rr2.wav",
+      "region": "r11",
+      "peak": 0.11500012874603271,
+      "rms": 0.018581980208576244,
+      "bytes": 195228,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A5_v1_rr1.wav",
+      "region": "r12",
+      "peak": 0.09415829181671143,
+      "rms": 0.011556893782035987,
+      "bytes": 204132,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A5_v1_rr2.wav",
+      "region": "r13",
+      "peak": 0.09849369525909424,
+      "rms": 0.010627381610156292,
+      "bytes": 336732,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A5_v2_rr1.wav",
+      "region": "r14",
+      "peak": 0.21659815311431885,
+      "rms": 0.03480822974959595,
+      "bytes": 228906,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A5_v2_rr2.wav",
+      "region": "r15",
+      "peak": 0.27156758308410645,
+      "rms": 0.04214193919606728,
+      "bytes": 210618,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A5_v3_rr1.wav",
+      "region": "r16",
+      "peak": 0.4149315357208252,
+      "rms": 0.05782145704838241,
+      "bytes": 271494,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_A5_v3_rr2.wav",
+      "region": "r17",
+      "peak": 0.5399179458618164,
+      "rms": 0.07657961793883082,
+      "bytes": 214248,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C4_v1_rr1.wav",
+      "region": "r18",
+      "peak": 0.04094433784484863,
+      "rms": 0.006811635133114478,
+      "bytes": 209538,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C4_v1_rr2.wav",
+      "region": "r19",
+      "peak": 0.04274189472198486,
+      "rms": 0.008161813852275018,
+      "bytes": 179586,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C4_v2_rr1.wav",
+      "region": "r20",
+      "peak": 0.05548453330993652,
+      "rms": 0.009650761527831698,
+      "bytes": 159558,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C4_v2_rr2.wav",
+      "region": "r21",
+      "peak": 0.06103980541229248,
+      "rms": 0.010542823762235677,
+      "bytes": 164928,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C4_v3_rr1.wav",
+      "region": "r22",
+      "peak": 0.07090401649475098,
+      "rms": 0.011547271021030033,
+      "bytes": 216276,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C4_v3_rr2.wav",
+      "region": "r23",
+      "peak": 0.07143282890319824,
+      "rms": 0.012610700464414678,
+      "bytes": 178608,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C4_v4_rr1.wav",
+      "region": "r24",
+      "peak": 0.08000648021697998,
+      "rms": 0.012838983960536949,
+      "bytes": 222498,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C4_v4_rr2.wav",
+      "region": "r25",
+      "peak": 0.08759462833404541,
+      "rms": 0.01261477376749047,
+      "bytes": 240540,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C5_v1_rr1.wav",
+      "region": "r26",
+      "peak": 0.08108723163604736,
+      "rms": 0.01421065615600491,
+      "bytes": 163326,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C5_v1_rr2.wav",
+      "region": "r27",
+      "peak": 0.0979151725769043,
+      "rms": 0.016063274242121554,
+      "bytes": 193542,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C5_v2_rr1.wav",
+      "region": "r28",
+      "peak": 0.19474661350250244,
+      "rms": 0.03191762750680328,
+      "bytes": 176460,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C5_v2_rr2.wav",
+      "region": "r29",
+      "peak": 0.19939064979553223,
+      "rms": 0.03088823622651799,
+      "bytes": 183138,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C5_v3_rr1.wav",
+      "region": "r30",
+      "peak": 0.15623271465301514,
+      "rms": 0.024964247673644187,
+      "bytes": 195378,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C5_v3_rr2.wav",
+      "region": "r31",
+      "peak": 0.22484302520751953,
+      "rms": 0.03146955372484205,
+      "bytes": 185748,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C6_v1_rr1.wav",
+      "region": "r32",
+      "peak": 0.09018588066101074,
+      "rms": 0.010338458606066702,
+      "bytes": 211494,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C6_v1_rr2.wav",
+      "region": "r33",
+      "peak": 0.12631583213806152,
+      "rms": 0.015166803393814737,
+      "bytes": 204558,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C6_v2_rr1.wav",
+      "region": "r34",
+      "peak": 0.478900671005249,
+      "rms": 0.0778559742169476,
+      "bytes": 230808,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_C6_v2_rr2.wav",
+      "region": "r35",
+      "peak": 0.4862680435180664,
+      "rms": 0.08343126818559361,
+      "bytes": 224082,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E4_v1_rr1.wav",
+      "region": "r36",
+      "peak": 0.021254658699035645,
+      "rms": 0.003533455048070807,
+      "bytes": 180558,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E4_v1_rr2.wav",
+      "region": "r37",
+      "peak": 0.02452719211578369,
+      "rms": 0.004231615753381013,
+      "bytes": 176736,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E4_v2_rr1.wav",
+      "region": "r38",
+      "peak": 0.05896413326263428,
+      "rms": 0.009823057930925173,
+      "bytes": 252444,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E4_v2_rr2.wav",
+      "region": "r39",
+      "peak": 0.06463193893432617,
+      "rms": 0.011928412771278004,
+      "bytes": 247578,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E4_v3_rr1.wav",
+      "region": "r40",
+      "peak": 0.0809558629989624,
+      "rms": 0.014174140705319253,
+      "bytes": 235668,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E4_v3_rr2.wav",
+      "region": "r41",
+      "peak": 0.0812300443649292,
+      "rms": 0.013325743212455677,
+      "bytes": 247992,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E5_v1_rr1.wav",
+      "region": "r42",
+      "peak": 0.09888386726379395,
+      "rms": 0.014164054570549572,
+      "bytes": 208020,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E5_v1_rr2.wav",
+      "region": "r43",
+      "peak": 0.1199347972869873,
+      "rms": 0.01733184828902267,
+      "bytes": 287886,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E5_v2_rr1.wav",
+      "region": "r44",
+      "peak": 0.17784404754638672,
+      "rms": 0.03059960823462535,
+      "bytes": 231450,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E5_v2_rr2.wav",
+      "region": "r45",
+      "peak": 0.22720026969909668,
+      "rms": 0.033120983258590954,
+      "bytes": 199128,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E5_v3_rr1.wav",
+      "region": "r46",
+      "peak": 0.2496250867843628,
+      "rms": 0.03724574053653289,
+      "bytes": 220758,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/stac/LDFlute_stac_E5_v3_rr2.wav",
+      "region": "r47",
+      "peak": 0.2504715919494629,
+      "rms": 0.049835000840211294,
+      "bytes": 218706,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+      "region": "r48",
+      "peak": 0.12532413005828857,
+      "rms": 0.027288802156209473,
+      "bytes": 2117124,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+      "region": "r49",
+      "peak": 0.17263448238372803,
+      "rms": 0.05376375472580787,
+      "bytes": 1942296,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_A5_v1_1.wav",
+      "region": "r50",
+      "peak": 0.5685912370681763,
+      "rms": 0.15982609279796897,
+      "bytes": 1457676,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav",
+      "region": "r51",
+      "peak": 0.06075692176818848,
+      "rms": 0.016057527065942285,
+      "bytes": 2088144,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+      "region": "r52",
+      "peak": 0.1137770414352417,
+      "rms": 0.030601885417965432,
+      "bytes": 2009832,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_2.wav",
+      "region": "r53",
+      "peak": 0.1275026798248291,
+      "rms": 0.03402714707182779,
+      "bytes": 2140530,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav",
+      "region": "r54",
+      "peak": 0.3052978515625,
+      "rms": 0.11632273080896155,
+      "bytes": 1930938,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_C6_v1_1.wav",
+      "region": "r55",
+      "peak": 0.7061316967010498,
+      "rms": 0.22672776924824423,
+      "bytes": 1260120,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav",
+      "region": "r56",
+      "peak": 0.08704042434692383,
+      "rms": 0.0224519467746089,
+      "bytes": 2802054,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+      "region": "r57",
+      "peak": 0.16790950298309326,
+      "rms": 0.04995339732843316,
+      "bytes": 2144718,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_2.wav",
+      "region": "r58",
+      "peak": 0.18450641632080078,
+      "rms": 0.053917338485546376,
+      "bytes": 1828944,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav",
+      "region": "r59",
+      "peak": 0.35642826557159424,
+      "rms": 0.11800323227726978,
+      "bytes": 1586118,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_2.wav",
+      "region": "r60",
+      "peak": 0.3587026596069336,
+      "rms": 0.1288862516233756,
+      "bytes": 1858836,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    }
+  ]
+}
+

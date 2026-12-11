@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- geste du chef -->
+    <path android:pathData="M28,58 C30,36 56,24 80,34" android:strokeColor="#E3B25E" android:strokeAlpha="0.35" android:strokeWidth="2.4" android:strokeLineCap="round" android:fillColor="#00000000"/>
+    <path android:pathData="M34,66 C38,48 58,38 76,42" android:strokeColor="#E3B25E" android:strokeAlpha="0.18" android:strokeWidth="2.4" android:strokeLineCap="round" android:fillColor="#00000000"/>
+    <!-- baguette effilée -->
+    <path android:pathData="M37.2,72.4 L39.8,75 L77,35 Z" android:fillColor="#F3ECE2"/>
+    <!-- poignée -->
+    <group android:pivotX="35" android:pivotY="77" android:rotation="-45">
+        <path android:pathData="M29,77 a6,4.2 0 1,0 12,0 a6,4.2 0 1,0 -12,0" android:fillColor="#E3B25E"/>
+    </group>
+</vector>
+
+

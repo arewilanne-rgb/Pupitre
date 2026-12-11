@@ -1,0 +1,21 @@
+{
+  "version": "3.29.41",
+  "versionCode": 181,
+  "baseSHA256": "d233bb48870604ec12c2c7ba2f0b570585d127040163959f1e66b5b187ed897f",
+  "apkSHA256": "375afa8c1f0e74a7de7c6aaca62f5a1c33c862f0422ed9563c7206f67fdc3ac9",
+  "certificateSHA256": "74c6e91a80cf86097a1ceee8f7c81fd9a740cff792d9e9e713881cb804a88a54",
+  "signature": "v2+v3 (tools/cinematic/apksign.py), apksigtool verify OK",
+  "nativeLibrarySHA256": "66d243aa268b8351cd8e24d0655b7f140d6786e51fa587621810e256f564bba8",
+  "dexSHA256": "985d40a1ffde8738530fa2ae01e245c74e285e93af5bfcefe7581682c8c9efa8",
+  "baseDexSHA256": "fc29c3d56d48b48c6a35363f5a610ba228e627bca903ec82212ad170474d4941",
+  "keptFromBase": {
+    "resources.arsc": "2e0f4019dc4a72e4434eec887270a62f6e24422a270724519b1fb84aa9d935fb",
+    "lib/arm64-v8a/liboboe.so": "979d14353e7e95de1047fbe7321da6c07bc47e30ee2b2cb8b57a1a58ef026587",
+    "lib/arm64-v8a/libc++_shared.so": "cd61762848882a16c8244c964a6f396c0caa0b440588a210ce9cc4ab0e6d9f0c"
+  },
+  "assetsFromBase": 0,
+  "assetsFromSources": 3116,
+  "soundFilesChanged": 1,
+  "apkBytes": 333699310
+}
+

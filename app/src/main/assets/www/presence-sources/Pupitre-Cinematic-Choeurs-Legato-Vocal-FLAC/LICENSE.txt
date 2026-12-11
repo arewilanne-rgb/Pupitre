@@ -1,0 +1,4 @@
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/legalcode
+VocalSet: A Singing Voice Dataset — Julia Wilkins, Prem Seetharaman, Alison Wahl, Bryan Pardo (2018). https://doi.org/10.5281/zenodo.1193957 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Adaptation Pupitre : extraits PCM contigus, cartographie, accordage fixe à la lecture et assemblage de voix solistes. Aucun soutien des auteurs n’est revendiqué.
+

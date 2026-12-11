@@ -1,0 +1,3 @@
+Les corrections de l’audit sont déjà appliquées au code. Ne pas appliquer de nouveau les scripts de transformation de la session de travail. Voir reports/AUDIT-FINAL-3.10.3.md et tests/scanner-browser.cjs.
+
+

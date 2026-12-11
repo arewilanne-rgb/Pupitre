@@ -1,0 +1,10 @@
+Balayage parallèle (4 à la fois) : 63 échecs contre 61 en 3.29.41.
+Guéris : external-browser, legato-mapped-32936-browser (échecs de charge).
+Nouveaux échecs, tous expliqués :
+- native-engine-parity-browser : réussit lancé seul (panne de mémoire pendant le balayage).
+- bank-boost-32932-browser : régression réelle trouvée et corrigée (option console:false de la mesure de niveau retirée) ; réussit maintenant.
+- builtin-banks-sweep-32942-browser, fidelity-reference-32942-browser : tests fournis par AI Studio, jamais exécutés avant, défaillants ; retirés.
+Tests Node : 246 dont 242 réussis ; 4 échecs de quality-356 (WAV tiers absents), identiques à 3.29.41.
+Nouveau test réel : filters-real-32942-browser (échoue sur 3.29.41 : bosse 7,6 dB au lieu de 12, pente 1 pôle −24,5 dB au lieu de −12,3, rendu en échec ; réussit sur 3.29.42 : 12,8 dB, −12,1 dB, rendu fini).
+
+

@@ -1,0 +1,1128 @@
+{
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "files": [
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24a6d6718b90b44360317e1704debc7c0734b7ae",
+      "size": 3470376,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/24a6d6718b90b44360317e1704debc7c0734b7ae",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a584d574d094d6f5b5628c4bcb71bdaef900d6c",
+      "size": 3557396,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/7a584d574d094d6f5b5628c4bcb71bdaef900d6c",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06c5d8dabecb7a02fac3cda02d3b124ae8318fb2",
+      "size": 3986272,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/06c5d8dabecb7a02fac3cda02d3b124ae8318fb2",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "999cf570d6010abee9107582302821a4127aba17",
+      "size": 5268656,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/999cf570d6010abee9107582302821a4127aba17",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c90aac46c48bf5439917a0b5647f47afb154bae",
+      "size": 2601956,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/8c90aac46c48bf5439917a0b5647f47afb154bae",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0378679e31a709f2192862fe6f0c05d9e5e93586",
+      "size": 5268340,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/0378679e31a709f2192862fe6f0c05d9e5e93586",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70beefba61b67f83a78d3850abb0c8279a549a40",
+      "size": 6370124,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/70beefba61b67f83a78d3850abb0c8279a549a40",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffc89cd087d55a9ac819968f6afd7c728b77d91c",
+      "size": 6853560,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/ffc89cd087d55a9ac819968f6afd7c728b77d91c",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9a3a86ade95ae1015e6847728c209b67a829710",
+      "size": 2939740,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/d9a3a86ade95ae1015e6847728c209b67a829710",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e64901412fe7935e3a1152b0b7a2d93645e53ef",
+      "size": 4116252,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/3e64901412fe7935e3a1152b0b7a2d93645e53ef",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ed4702b3c8c668a58acc27e2a87db7730032fcc",
+      "size": 5398316,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/0ed4702b3c8c668a58acc27e2a87db7730032fcc",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d15ff7123cce99bb25cc2e683d631b4bb02dc99a",
+      "size": 6257936,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/d15ff7123cce99bb25cc2e683d631b4bb02dc99a",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f1aad3b5a4eea04cfe4cd05ef85691eeaeedd435",
+      "size": 2374332,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/f1aad3b5a4eea04cfe4cd05ef85691eeaeedd435",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2449d26c97873705e234ad85b94e0c651018d4a5",
+      "size": 4283328,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/2449d26c97873705e234ad85b94e0c651018d4a5",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6235c862be7bd3bb1dce47822ef0bcdfb3a299b5",
+      "size": 3579752,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/6235c862be7bd3bb1dce47822ef0bcdfb3a299b5",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9f239850310a1a127817ba4f6f3667356fdd3bb",
+      "size": 4367844,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/f9f239850310a1a127817ba4f6f3667356fdd3bb",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f44173e0c32ca3caab64725d980b51a3c7faad0",
+      "size": 1768284,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/3f44173e0c32ca3caab64725d980b51a3c7faad0",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09dfd90293a537066bd825dac73f823bf46d0aa9",
+      "size": 2613976,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/09dfd90293a537066bd825dac73f823bf46d0aa9",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8a644c488609ba0dbccc1eef9c1548c97fba4a3",
+      "size": 2600852,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/a8a644c488609ba0dbccc1eef9c1548c97fba4a3",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1def2db16759ee587927834f7ab85e811910b7ab",
+      "size": 3196992,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/1def2db16759ee587927834f7ab85e811910b7ab",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bd041f897a0bbb593db9e93676a91476b9777df",
+      "size": 1284188,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/1bd041f897a0bbb593db9e93676a91476b9777df",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "197b04e4b6bbaf93ecb4bf436b5c4831a5afdec3",
+      "size": 1706624,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/197b04e4b6bbaf93ecb4bf436b5c4831a5afdec3",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2c2002492e4bf9e2d58f6107a38b4ee1905b902",
+      "size": 1422884,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/b2c2002492e4bf9e2d58f6107a38b4ee1905b902",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23fc747874ce5a127ff71cae9533b40114c78622",
+      "size": 1618380,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/23fc747874ce5a127ff71cae9533b40114c78622",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a11853be806cc7353384746e7e554961b2d21ccf",
+      "size": 527624,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/a11853be806cc7353384746e7e554961b2d21ccf",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38e2ea4d854e7ccb211981e664337d9ed551e95e",
+      "size": 666520,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/38e2ea4d854e7ccb211981e664337d9ed551e95e",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8faa2f2bc7b21702b6863db9843eff015969fc6c",
+      "size": 993184,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/8faa2f2bc7b21702b6863db9843eff015969fc6c",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fa2d86714c24d1cc7ce11343457fbf7a82ca7c0",
+      "size": 766432,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/4fa2d86714c24d1cc7ce11343457fbf7a82ca7c0",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f90aa410dae9b328c10c2a6932f248019cc8956",
+      "size": 187724,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/0f90aa410dae9b328c10c2a6932f248019cc8956",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dc6aefcd8b4341338a905b82854a34ef861cb07",
+      "size": 428708,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/7dc6aefcd8b4341338a905b82854a34ef861cb07",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "82d32828720181419eaba4ae361f54e574f4ba63",
+      "size": 736724,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/82d32828720181419eaba4ae361f54e574f4ba63",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0383ec69c3491c40726cb647f8e240b7e051733e",
+      "size": 476796,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/0383ec69c3491c40726cb647f8e240b7e051733e",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f851e4fbe415d4fc2e9abba9721a289d75c15e4",
+      "size": 3284080,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/9f851e4fbe415d4fc2e9abba9721a289d75c15e4",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0ff0593494a3a66b47ec83380b127d65d578065",
+      "size": 3875488,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/c0ff0593494a3a66b47ec83380b127d65d578065",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e69ed025585359463a5bce9062a2321375b4bd3",
+      "size": 5643696,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/0e69ed025585359463a5bce9062a2321375b4bd3",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a106688ce19f3d8dca25257c75f119e5ed7ce265",
+      "size": 6298676,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/a106688ce19f3d8dca25257c75f119e5ed7ce265",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca7e6be66103bb3bd979b8d1ae8d0741cc15cc95",
+      "size": 1680460,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/ca7e6be66103bb3bd979b8d1ae8d0741cc15cc95",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "169ffb7b4ff65de84f17d4a366270c7fb1c647d6",
+      "size": 2694956,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/169ffb7b4ff65de84f17d4a366270c7fb1c647d6",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7adeace836b1cfc68fec820e335c8eeb486d5ae",
+      "size": 3832220,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/f7adeace836b1cfc68fec820e335c8eeb486d5ae",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14eaa5c9b43c476df69de291d232dc3a92c03fac",
+      "size": 4533136,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/14eaa5c9b43c476df69de291d232dc3a92c03fac",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9792f61419d73cf6f7a49e00fc611a1b82975617",
+      "size": 1608616,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/9792f61419d73cf6f7a49e00fc611a1b82975617",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0727f2fc450bdf059038fbd39ee4e8e194f574ad",
+      "size": 2139416,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/0727f2fc450bdf059038fbd39ee4e8e194f574ad",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d77f5692461d875fdbfd018c6bb31efbf208d845",
+      "size": 2012112,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/d77f5692461d875fdbfd018c6bb31efbf208d845",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6b18d491a94f0cf4e244564e11cf01915e08df4",
+      "size": 3602488,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/a6b18d491a94f0cf4e244564e11cf01915e08df4",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4877419343a30c043d676ac53630691d546a2056",
+      "size": 2431284,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/4877419343a30c043d676ac53630691d546a2056",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffab430d9b09f8b235ada01c3007a810c386435c",
+      "size": 3987640,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/ffab430d9b09f8b235ada01c3007a810c386435c",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ba2fd2fa75a08a4d4e37d0139b498b59a9f9f28",
+      "size": 4242120,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/2ba2fd2fa75a08a4d4e37d0139b498b59a9f9f28",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4cad816e31a55802b741b59a27dcf9548cadae2",
+      "size": 4549592,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/a4cad816e31a55802b741b59a27dcf9548cadae2",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85d2aad154563f2a6875e7dcd094bcf904c11d5c",
+      "size": 2157608,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/85d2aad154563f2a6875e7dcd094bcf904c11d5c",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5031d170f49d26db6f5e01dd0d74108816631454",
+      "size": 3272344,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/5031d170f49d26db6f5e01dd0d74108816631454",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6c6dc31a0ca8184779319874abaecdbab2e15d9f",
+      "size": 4446256,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/6c6dc31a0ca8184779319874abaecdbab2e15d9f",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df5b8b7ae558f29dc1d6b689710a52f4e0378a5e",
+      "size": 5485956,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/df5b8b7ae558f29dc1d6b689710a52f4e0378a5e",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v1_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4b8bd147a5af7046789b5a5cec0312af6d85c1a8",
+      "size": 1381584,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/4b8bd147a5af7046789b5a5cec0312af6d85c1a8",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v2_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eba43cc3dd52a4f30945711e425c020b5efc1b8d",
+      "size": 1910796,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/eba43cc3dd52a4f30945711e425c020b5efc1b8d",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v3_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e65bd557f2436d051910c5d194192036070cbe7e",
+      "size": 2313244,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/e65bd557f2436d051910c5d194192036070cbe7e",
+      "art": "sus"
+    },
+    {
+      "path": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v4_rr1_Player.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c97479a4675c3c14dac165e3c58e2acfc11d5390",
+      "size": 1929644,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/c97479a4675c3c14dac165e3c58e2acfc11d5390",
+      "art": "sus"
+    }
+  ],
+  "measurements": [
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v1_rr1_Player.wav",
+      "region": "r0",
+      "peak": 0.00628662109375,
+      "rms": 0.00038626822855392605,
+      "bytes": 3470376,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v2_rr1_Player.wav",
+      "region": "r1",
+      "peak": 0.0347900390625,
+      "rms": 0.0022346655366170874,
+      "bytes": 3557396,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v3_rr1_Player.wav",
+      "region": "r2",
+      "peak": 0.145538330078125,
+      "rms": 0.007903884030868051,
+      "bytes": 3986272,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C0_v4_rr1_Player.wav",
+      "region": "r3",
+      "peak": 0.35162353515625,
+      "rms": 0.015670305456592544,
+      "bytes": 5268656,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v1_rr1_Player.wav",
+      "region": "r4",
+      "peak": 0.0042724609375,
+      "rms": 0.0002910417359634269,
+      "bytes": 2601956,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v2_rr1_Player.wav",
+      "region": "r5",
+      "peak": 0.0203857421875,
+      "rms": 0.0010030625447496552,
+      "bytes": 5268340,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v3_rr1_Player.wav",
+      "region": "r6",
+      "peak": 0.173004150390625,
+      "rms": 0.005475814536296506,
+      "bytes": 6370124,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v4_rr1_Player.wav",
+      "region": "r7",
+      "peak": 0.286468505859375,
+      "rms": 0.007598706042710128,
+      "bytes": 6853560,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v1_rr1_Player.wav",
+      "region": "r8",
+      "peak": 0.009246826171875,
+      "rms": 0.0005854600174004347,
+      "bytes": 2939740,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v2_rr1_Player.wav",
+      "region": "r9",
+      "peak": 0.039154052734375,
+      "rms": 0.0019374870666894342,
+      "bytes": 4116252,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v3_rr1_Player.wav",
+      "region": "r10",
+      "peak": 0.181427001953125,
+      "rms": 0.006449405828858733,
+      "bytes": 5398316,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C2_v4_rr1_Player.wav",
+      "region": "r11",
+      "peak": 0.237548828125,
+      "rms": 0.00725393947033467,
+      "bytes": 6257936,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v1_rr1_Player.wav",
+      "region": "r12",
+      "peak": 0.006195068359375,
+      "rms": 0.0002923234660683317,
+      "bytes": 2374332,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v2_rr1_Player.wav",
+      "region": "r13",
+      "peak": 0.037750244140625,
+      "rms": 0.0013672368169902254,
+      "bytes": 4283328,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v3_rr1_Player.wav",
+      "region": "r14",
+      "peak": 0.172698974609375,
+      "rms": 0.006303696308635649,
+      "bytes": 3579752,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C3_v4_rr1_Player.wav",
+      "region": "r15",
+      "peak": 0.2904052734375,
+      "rms": 0.009261397330638261,
+      "bytes": 4367844,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v1_rr1_Player.wav",
+      "region": "r16",
+      "peak": 0.007080078125,
+      "rms": 0.0004469568056368122,
+      "bytes": 1768284,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v2_rr1_Player.wav",
+      "region": "r17",
+      "peak": 0.0487060546875,
+      "rms": 0.002387541135500079,
+      "bytes": 2613976,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v3_rr1_Player.wav",
+      "region": "r18",
+      "peak": 0.205169677734375,
+      "rms": 0.009635255344001697,
+      "bytes": 2600852,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C4_v4_rr1_Player.wav",
+      "region": "r19",
+      "peak": 0.5130615234375,
+      "rms": 0.020276347915861945,
+      "bytes": 3196992,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v1_rr1_Player.wav",
+      "region": "r20",
+      "peak": 0.008087158203125,
+      "rms": 0.0004103676753148528,
+      "bytes": 1284188,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v2_rr1_Player.wav",
+      "region": "r21",
+      "peak": 0.04656982421875,
+      "rms": 0.0023820509987361248,
+      "bytes": 1706624,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v3_rr1_Player.wav",
+      "region": "r22",
+      "peak": 0.239501953125,
+      "rms": 0.01175877949969598,
+      "bytes": 1422884,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C5_v4_rr1_Player.wav",
+      "region": "r23",
+      "peak": 0.466217041015625,
+      "rms": 0.018984389730715312,
+      "bytes": 1618380,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v1_rr1_Player.wav",
+      "region": "r24",
+      "peak": 0.0069580078125,
+      "rms": 0.00027880438973924674,
+      "bytes": 527624,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v2_rr1_Player.wav",
+      "region": "r25",
+      "peak": 0.059051513671875,
+      "rms": 0.0029536506872535105,
+      "bytes": 666520,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v3_rr1_Player.wav",
+      "region": "r26",
+      "peak": 0.240814208984375,
+      "rms": 0.009586655006456586,
+      "bytes": 993184,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C6_v4_rr1_Player.wav",
+      "region": "r27",
+      "peak": 0.487701416015625,
+      "rms": 0.019417774241921173,
+      "bytes": 766432,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v1_rr1_Player.wav",
+      "region": "r28",
+      "peak": 0.014495849609375,
+      "rms": 0.0006425004711692562,
+      "bytes": 187724,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v2_rr1_Player.wav",
+      "region": "r29",
+      "peak": 0.024505615234375,
+      "rms": 0.000766229740856663,
+      "bytes": 428708,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v3_rr1_Player.wav",
+      "region": "r30",
+      "peak": 0.136138916015625,
+      "rms": 0.0033822168006182427,
+      "bytes": 736724,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C7_v4_rr1_Player.wav",
+      "region": "r31",
+      "peak": 0.2642822265625,
+      "rms": 0.00792850404192041,
+      "bytes": 476796,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v1_rr1_Player.wav",
+      "region": "r32",
+      "peak": 0.01153564453125,
+      "rms": 0.0006479393997243047,
+      "bytes": 3284080,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v2_rr1_Player.wav",
+      "region": "r33",
+      "peak": 0.03765869140625,
+      "rms": 0.0018684141299090578,
+      "bytes": 3875488,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v3_rr1_Player.wav",
+      "region": "r34",
+      "peak": 0.228729248046875,
+      "rms": 0.008323902829630409,
+      "bytes": 5643696,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E2_v4_rr1_Player.wav",
+      "region": "r35",
+      "peak": 0.317840576171875,
+      "rms": 0.010829706848228081,
+      "bytes": 6298676,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v1_rr1_Player.wav",
+      "region": "r36",
+      "peak": 0.00311279296875,
+      "rms": 0.00024848507365371513,
+      "bytes": 1680460,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v2_rr1_Player.wav",
+      "region": "r37",
+      "peak": 0.0279541015625,
+      "rms": 0.001407538342500715,
+      "bytes": 2694956,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v3_rr1_Player.wav",
+      "region": "r38",
+      "peak": 0.260894775390625,
+      "rms": 0.007786972163894381,
+      "bytes": 3832220,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E3_v4_rr1_Player.wav",
+      "region": "r39",
+      "peak": 0.321319580078125,
+      "rms": 0.009336660675526817,
+      "bytes": 4533136,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v1_rr1_Player.wav",
+      "region": "r40",
+      "peak": 0.00701904296875,
+      "rms": 0.0002933736934088094,
+      "bytes": 1608616,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v2_rr1_Player.wav",
+      "region": "r41",
+      "peak": 0.0301513671875,
+      "rms": 0.0011264061801098625,
+      "bytes": 2139416,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v3_rr1_Player.wav",
+      "region": "r42",
+      "peak": 0.213775634765625,
+      "rms": 0.008318755275209838,
+      "bytes": 2012112,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_E4_v4_rr1_Player.wav",
+      "region": "r43",
+      "peak": 0.466949462890625,
+      "rms": 0.013470197939163967,
+      "bytes": 3602488,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v1_rr1_Player.wav",
+      "region": "r44",
+      "peak": 0.00323486328125,
+      "rms": 0.0001703889903025359,
+      "bytes": 2431284,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v2_rr1_Player.wav",
+      "region": "r45",
+      "peak": 0.01007080078125,
+      "rms": 0.0004604009597806499,
+      "bytes": 3987640,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v3_rr1_Player.wav",
+      "region": "r46",
+      "peak": 0.162078857421875,
+      "rms": 0.005099213752757277,
+      "bytes": 4242120,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#2_v4_rr1_Player.wav",
+      "region": "r47",
+      "peak": 0.201263427734375,
+      "rms": 0.007107074507353837,
+      "bytes": 4549592,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v1_rr1_Player.wav",
+      "region": "r48",
+      "peak": 0.008209228515625,
+      "rms": 0.00047292516305209013,
+      "bytes": 2157608,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v2_rr1_Player.wav",
+      "region": "r49",
+      "peak": 0.027069091796875,
+      "rms": 0.0012055863686024984,
+      "bytes": 3272344,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v3_rr1_Player.wav",
+      "region": "r50",
+      "peak": 0.228607177734375,
+      "rms": 0.006186245894160955,
+      "bytes": 4446256,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#3_v4_rr1_Player.wav",
+      "region": "r51",
+      "peak": 0.395050048828125,
+      "rms": 0.009939003044887349,
+      "bytes": 5485956,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v1_rr1_Player.wav",
+      "region": "r52",
+      "peak": 0.00390625,
+      "rms": 0.0001529391385153824,
+      "bytes": 1381584,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v2_rr1_Player.wav",
+      "region": "r53",
+      "peak": 0.00927734375,
+      "rms": 0.00029687031408413573,
+      "bytes": 1910796,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v3_rr1_Player.wav",
+      "region": "r54",
+      "peak": 0.16015625,
+      "rms": 0.004905879865137111,
+      "bytes": 2313244,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_G#4_v4_rr1_Player.wav",
+      "region": "r55",
+      "peak": 0.37054443359375,
+      "rms": 0.010817355953995356,
+      "bytes": 1929644,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    }
+  ]
+}

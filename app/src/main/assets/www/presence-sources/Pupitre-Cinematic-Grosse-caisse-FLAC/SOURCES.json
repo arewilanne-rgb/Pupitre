@@ -1,0 +1,169 @@
+{
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "files": [
+    {
+      "path": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr1_Sum.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90e36064984ad741962e2f033e286bc16758b46c",
+      "size": 281616,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/90e36064984ad741962e2f033e286bc16758b46c",
+      "art": "sus"
+    },
+    {
+      "path": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr2_Sum.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb9b718cd1b75df824f30ae07405ba0a111f1be7",
+      "size": 302396,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/eb9b718cd1b75df824f30ae07405ba0a111f1be7",
+      "art": "sus"
+    },
+    {
+      "path": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v3_rr1_Sum.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f068b40b13f887c170d574b916dd21927f545ca",
+      "size": 367124,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/5f068b40b13f887c170d574b916dd21927f545ca",
+      "art": "sus"
+    },
+    {
+      "path": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v3_rr2_Sum.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92756223015f024e235dc8a0543118cf048b7e82",
+      "size": 354580,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/92756223015f024e235dc8a0543118cf048b7e82",
+      "art": "sus"
+    },
+    {
+      "path": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr1_Sum.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a3b5a0fdc56be45b6188c026b2221c31ba8ecb4",
+      "size": 588092,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/6a3b5a0fdc56be45b6188c026b2221c31ba8ecb4",
+      "art": "sus"
+    },
+    {
+      "path": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr2_Sum.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cb6a7fc6201c4466ab5ea2a0bc62359a04d2ca37",
+      "size": 614388,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/cb6a7fc6201c4466ab5ea2a0bc62359a04d2ca37",
+      "art": "sus"
+    },
+    {
+      "path": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v7_rr1_Sum.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93ebf3571cef69c65ba1acba1d746e5bfa6c7db8",
+      "size": 1105152,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/93ebf3571cef69c65ba1acba1d746e5bfa6c7db8",
+      "art": "sus"
+    },
+    {
+      "path": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v7_rr2_Sum.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b76f283f9fffd4ad4d32689424e8562292021791",
+      "size": 993988,
+      "url": "https://api.github.com/repos/sgossner/VCSL/git/blobs/b76f283f9fffd4ad4d32689424e8562292021791",
+      "art": "sus"
+    }
+  ],
+  "measurements": [
+    {
+      "source": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr1_Sum.wav",
+      "region": "r0",
+      "peak": 0.077728271484375,
+      "rms": 0.007071463359867994,
+      "bytes": 281616,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v2_rr2_Sum.wav",
+      "region": "r1",
+      "peak": 0.064697265625,
+      "rms": 0.00547120757184892,
+      "bytes": 302396,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v3_rr1_Sum.wav",
+      "region": "r2",
+      "peak": 0.1412353515625,
+      "rms": 0.011652102425410526,
+      "bytes": 367124,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v3_rr2_Sum.wav",
+      "region": "r3",
+      "peak": 0.118194580078125,
+      "rms": 0.009858817745312727,
+      "bytes": 354580,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr1_Sum.wav",
+      "region": "r4",
+      "peak": 0.329803466796875,
+      "rms": 0.020138803721513672,
+      "bytes": 588092,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v5_rr2_Sum.wav",
+      "region": "r5",
+      "peak": 0.302978515625,
+      "rms": 0.01786707369958423,
+      "bytes": 614388,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v7_rr1_Sum.wav",
+      "region": "r6",
+      "peak": 0.596771240234375,
+      "rms": 0.026590804175698306,
+      "bytes": 1105152,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Membranophones/Struck Membranophones/Bass Drum 1/BDrumNew_hit_v7_rr2_Sum.wav",
+      "region": "r7",
+      "peak": 0.627716064453125,
+      "rms": 0.029211654816268393,
+      "bytes": 993988,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    }
+  ]
+}
+

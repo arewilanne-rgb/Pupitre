@@ -1,0 +1,20 @@
+const hz=v=>v<1?'non':v>=1000?(v/1000).toFixed(1)+' kHz':Math.round(v)+' Hz';
+const n=(nom,min,max,step,def,extra={})=>({nom,min,max,step,def,...extra});
+const choice=(nom,options,def)=>({nom,options,def});
+const pct=v=>Math.round(v*100)+' %',db=v=>v.toFixed(1)+' dB';
+export const STUDIO_EFFECTS={
+ spaceverb:{nom:'Réverbération Studio',aide:'Pièce, salle, plaque ou chambre : décroissance par registre, diffusion, modulation et réverbération qui se retire pendant le jeu.',params:{
+ model:choice('Espace',['pièce','salle','plaque','chambre','ambiante'],'salle'),decay:n('Décroissance',.2,10,.1,2.4,{fmt:v=>v.toFixed(1)+' s'}),pre:n('Pré-délai',0,250,1,25,{fmt:v=>v+' ms'}),mix:n('Dosage',0,1,.01,.25,{fmt:pct}),duck:n('Retrait pendant les notes',0,18,.5,0,{fmt:db}),width:n('Largeur',0,1.5,.01,1,{fmt:pct}),
+ early:n('Premières réflexions',0,1,.01,.4,{advanced:true,fmt:pct}),diffusion:n('Diffusion',0,1,.01,.8,{advanced:true,fmt:pct}),lowDecay:n('Durée des graves',.3,1.8,.05,.8,{advanced:true,fmt:v=>v.toFixed(2)+' ×'}),highDecay:n('Durée des aigus',.2,1.5,.05,.6,{advanced:true,fmt:v=>v.toFixed(2)+' ×'}),lowcut:n('Coupe-bas',20,800,5,120,{advanced:true,fmt:hz}),highcut:n('Coupe-haut',1500,20000,100,11000,{advanced:true,fmt:hz}),mod:n('Mouvement',0,1,.01,.12,{advanced:true,fmt:pct}),duckRelease:n('Retour de la réverbération',50,1500,10,350,{advanced:true,fmt:v=>v+' ms'})}},
+ peq:{nom:'EQ paramétrique dynamique',aide:'Quatre bandes déplaçables : fréquence, gain et largeur. Atténuation dynamique optionnelle pour les résonances.',params:{}},
+ studiocomp:{nom:'Compresseur Studio',aide:'Détection crête ou RMS, attaque et relâchement réglables, compression parallèle et déclenchement par une autre piste.',params:{threshold:n('Seuil',-50,0,.5,-22,{fmt:db}),ratio:n('Taux',1,20,.1,3,{fmt:v=>v.toFixed(1)+':1'}),attack:n('Attaque',.5,100,.5,15,{fmt:v=>v+' ms'}),release:n('Relâchement',20,1500,10,180,{fmt:v=>v+' ms'}),makeup:n('Gain de sortie',-12,18,.5,0,{fmt:db}),mix:n('Dosage parallèle',0,1,.01,1,{fmt:pct}),source:choice('Déclenchement',['interne'],'interne'),scHP:n('Filtre du détecteur',20,1000,10,80,{advanced:true,fmt:hz}),knee:n('Progressivité',0,18,.5,6,{advanced:true,fmt:db}),detect:choice('Détection',['RMS','crête'],'RMS')}},
+ studiodelay:{nom:'Delay Studio',aide:'Répétitions filtrées, ping-pong ou plusieurs têtes, diffusion et retrait pendant les notes.',params:{div:choice('Rythme',['1/1','1/2.','1/2','1/4','1/4.','1/8','1/8.','1/8T','1/16'],'1/8.'),pattern:choice('Répétitions',['simple','ping-pong','trois têtes'],'ping-pong'),fb:n('Réinjection',0,.82,.01,.35,{fmt:pct}),mix:n('Dosage',0,1,.01,.25,{fmt:pct}),duck:n('Retrait pendant les notes',0,18,.5,5,{fmt:db}),lowcut:n('Coupe-bas',20,1500,10,180,{advanced:true,fmt:hz}),highcut:n('Coupe-haut',800,18000,100,5500,{advanced:true,fmt:hz}),diffusion:n('Diffusion',0,1,.01,0,{advanced:true,fmt:pct}),duckRelease:n('Retour des répétitions',50,1500,10,250,{advanced:true,fmt:v=>v+' ms'}),mod:n('Ondulation des répétitions',0,1,.01,0,{advanced:true,fmt:pct})}},
+ studiolimit:{nom:'Limiteur Studio',master:true,aide:'Anticipation et détection des crêtes avec interpolation 4× optionnelle. Marge conservatrice pour les pics entre échantillons.',params:{gain:n('Gain d’entrée',-12,18,.5,0,{fmt:db}),ceiling:n('Plafond',-12,0,.1,-1,{fmt:db}),release:n('Relâchement',30,1000,10,200,{fmt:v=>v+' ms'}),quality:choice('Détection',['4×','échantillons'],'4×')}}
+};
+for(let i=1;i<=4;i++)Object.assign(STUDIO_EFFECTS.peq.params,{
+ ['f'+i]:n('Fréquence '+i,20,20000,1,[80,350,2500,10000][i-1],{band:i,log:true,fmt:hz}),
+ ['g'+i]:n('Gain '+i,-18,18,.1,0,{band:i,fmt:db}),['q'+i]:n('Largeur Q '+i,.2,12,.05,1,{band:i,fmt:v=>v.toFixed(2)}),['r'+i]:n('Atténuation dynamique '+i,0,12,.5,0,{band:i,fmt:db})
+});
+Object.assign(STUDIO_EFFECTS.peq.params,{threshold:n('Seuil dynamique',-50,0,.5,-24,{advanced:true,fmt:db}),attack:n('Réactivité',1,100,1,12,{advanced:true,fmt:v=>v+' ms'}),release:n('Retour',30,1000,10,220,{advanced:true,fmt:v=>v+' ms'}),lowcut:n('Coupe-bas',0,500,5,0,{fmt:hz}),output:n('Gain de sortie',-12,12,.1,0,{fmt:db})});
+
+

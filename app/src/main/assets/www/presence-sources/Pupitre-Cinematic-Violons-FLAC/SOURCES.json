@@ -1,0 +1,2629 @@
+{
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "files": [
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93b98c5260e23178abca15764e43b2d61f0ee86a",
+      "size": 220926,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/93b98c5260e23178abca15764e43b2d61f0ee86a",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dbdb03af973cfbadefe9c6493dd37d3affaba346",
+      "size": 247290,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/dbdb03af973cfbadefe9c6493dd37d3affaba346",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67424af2bfc19cbac72eee6a8fdba6acebbf735e",
+      "size": 187354,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/67424af2bfc19cbac72eee6a8fdba6acebbf735e",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "537e430bb5d41680acb11848e489708bd6070b82",
+      "size": 315758,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/537e430bb5d41680acb11848e489708bd6070b82",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06793268b9279f7cac16e997732515851e619173",
+      "size": 163490,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/06793268b9279f7cac16e997732515851e619173",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9e5a1ce6277be3cee527230e50923ec043d1bdc",
+      "size": 180382,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e9e5a1ce6277be3cee527230e50923ec043d1bdc",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "251db5f874e4d431601a5f76b7a780cc1e5ef489",
+      "size": 194010,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/251db5f874e4d431601a5f76b7a780cc1e5ef489",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e489802b42cd46908eb4244fa8383c287a29bc0",
+      "size": 205482,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9e489802b42cd46908eb4244fa8383c287a29bc0",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c5e8e9cc23e4832f7cd6e3b467e05edc8375761",
+      "size": 124886,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3c5e8e9cc23e4832f7cd6e3b467e05edc8375761",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aafef0e36416a366a75565897e7355b842814194",
+      "size": 116098,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/aafef0e36416a366a75565897e7355b842814194",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13603a872baf1c825d6f1adea446033872b3995e",
+      "size": 180134,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/13603a872baf1c825d6f1adea446033872b3995e",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d3f09cec45d4ca9ffe3cde92a7122e05a805faa",
+      "size": 292378,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1d3f09cec45d4ca9ffe3cde92a7122e05a805faa",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a05d57ce0a3cf310aed9d9349c122a89e5394a0f",
+      "size": 88054,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a05d57ce0a3cf310aed9d9349c122a89e5394a0f",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fd7442a37efe97c44185386554bd03a9a980b03",
+      "size": 92066,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0fd7442a37efe97c44185386554bd03a9a980b03",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "521e295e499f4b578c6f31f5a26968b03beb77d5",
+      "size": 106362,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/521e295e499f4b578c6f31f5a26968b03beb77d5",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "27fcda44d85a84c72ceb69e29260457b6c19bee0",
+      "size": 126302,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/27fcda44d85a84c72ceb69e29260457b6c19bee0",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "435b07a8821b1ce9bc2c3347faa2304e0075b4c7",
+      "size": 105914,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/435b07a8821b1ce9bc2c3347faa2304e0075b4c7",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c30ba07f8c7f032ffe9b385fa4f6c15a2f9338a",
+      "size": 122922,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9c30ba07f8c7f032ffe9b385fa4f6c15a2f9338a",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2321eac4b4d5b26823a89e56a98e232fc143e121",
+      "size": 184590,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2321eac4b4d5b26823a89e56a98e232fc143e121",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f5123c18b79f336e52489f57edf792768598d70d",
+      "size": 197238,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f5123c18b79f336e52489f57edf792768598d70d",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81edb847a315aaab80bcb96b0531554e5dcd7683",
+      "size": 280306,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/81edb847a315aaab80bcb96b0531554e5dcd7683",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "823cdc568bb895512620b025abd456f33e720e21",
+      "size": 375514,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/823cdc568bb895512620b025abd456f33e720e21",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72d0589858c7bcd1e8c616c9ae5e384dd53851be",
+      "size": 391226,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/72d0589858c7bcd1e8c616c9ae5e384dd53851be",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4af565c80bcc9b5946eef87efc94040c3e2922d",
+      "size": 410238,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d4af565c80bcc9b5946eef87efc94040c3e2922d",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5757bfbc85366ee0fb73137a51f36bedbdb3503",
+      "size": 122870,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c5757bfbc85366ee0fb73137a51f36bedbdb3503",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd683dfdf89fb6ba82366ebf7758a8164b9bd8fe",
+      "size": 77634,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fd683dfdf89fb6ba82366ebf7758a8164b9bd8fe",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85833b67611f3bb3e1c082721d62269f305e0afa",
+      "size": 113286,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/85833b67611f3bb3e1c082721d62269f305e0afa",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e39ebc0f6a7a69115a1ebd1e123766ae1addb2d7",
+      "size": 125806,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e39ebc0f6a7a69115a1ebd1e123766ae1addb2d7",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c365d0d634fe675af05e97a90f427c8ed2152d26",
+      "size": 109318,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c365d0d634fe675af05e97a90f427c8ed2152d26",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "158eb24a6e312d10ba81a15de1b8c5e71277aa72",
+      "size": 150326,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/158eb24a6e312d10ba81a15de1b8c5e71277aa72",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "34adeb666686974d1a7c2eab5ff6109014b96908",
+      "size": 146742,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/34adeb666686974d1a7c2eab5ff6109014b96908",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "466e0a071c8a3e00baabda9db655447b30dab2aa",
+      "size": 167882,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/466e0a071c8a3e00baabda9db655447b30dab2aa",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8da392b5c5b778897eb9bc4e1e3ccb9cef06941",
+      "size": 197422,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d8da392b5c5b778897eb9bc4e1e3ccb9cef06941",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b8876db06c7edbbbb828247458e79cb3e659e870",
+      "size": 135562,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b8876db06c7edbbbb828247458e79cb3e659e870",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db2ec270d423f9c4ef156bb11ad96c9d23a36883",
+      "size": 157066,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/db2ec270d423f9c4ef156bb11ad96c9d23a36883",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13050c58147c0ade173a32e1167d5c85cef1e082",
+      "size": 176738,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/13050c58147c0ade173a32e1167d5c85cef1e082",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4078199c3a83b088af2374801bf02a69a34e2692",
+      "size": 409242,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4078199c3a83b088af2374801bf02a69a34e2692",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ecdd5249b71aaf4147e9ee80f9f3e1221c6c46e1",
+      "size": 459646,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ecdd5249b71aaf4147e9ee80f9f3e1221c6c46e1",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ec99d0f2abd24e4fc18cf5ce5db320d7974b0ba",
+      "size": 532010,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3ec99d0f2abd24e4fc18cf5ce5db320d7974b0ba",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8787f3fd98f15b518fd21fb9a0d51e0ac0c397d",
+      "size": 437694,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a8787f3fd98f15b518fd21fb9a0d51e0ac0c397d",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6854ee3feb04c2ad33290768f4704dee8d73edc1",
+      "size": 148766,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6854ee3feb04c2ad33290768f4704dee8d73edc1",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99ac3b68d02d9fec1d569132977d5954bca20b5c",
+      "size": 82618,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/99ac3b68d02d9fec1d569132977d5954bca20b5c",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a723d81746d3241c1adcea38fc925fed558c735",
+      "size": 184102,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9a723d81746d3241c1adcea38fc925fed558c735",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb9a2169ec4e0aae4645ca6009f94d16503ba1a0",
+      "size": 170178,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/bb9a2169ec4e0aae4645ca6009f94d16503ba1a0",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a794cbe840ac88a90b2b23faee573f71e9ef1d91",
+      "size": 327090,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a794cbe840ac88a90b2b23faee573f71e9ef1d91",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ac8c4f4a4b596ff63600781a9356a94505391577",
+      "size": 339302,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ac8c4f4a4b596ff63600781a9356a94505391577",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1cfa82aa2b930acbacb8b1cbffc3a1158a3a0ad",
+      "size": 347066,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c1cfa82aa2b930acbacb8b1cbffc3a1158a3a0ad",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2f9297553bb58fdbc99b8119935d6fa215397d9",
+      "size": 272346,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b2f9297553bb58fdbc99b8119935d6fa215397d9",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "073f359ff4708b93240798353c79b98c7ba92833",
+      "size": 167582,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/073f359ff4708b93240798353c79b98c7ba92833",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cd283726571e71438974e88361f6b0bc3c05746",
+      "size": 158622,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4cd283726571e71438974e88361f6b0bc3c05746",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb4ac5e085c3d9e4a0623247a74004cbd8881f9b",
+      "size": 213126,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fb4ac5e085c3d9e4a0623247a74004cbd8881f9b",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c93c24bab8ebc7573a91f8763a665876f81febe0",
+      "size": 246210,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c93c24bab8ebc7573a91f8763a665876f81febe0",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21f5bd5721f3e9aa124ad55164127ef80d0caddb",
+      "size": 115554,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/21f5bd5721f3e9aa124ad55164127ef80d0caddb",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "367ddae427eb9a12a3a09a432cf6e09ecf941d11",
+      "size": 131774,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/367ddae427eb9a12a3a09a432cf6e09ecf941d11",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11b255c4b3c717ce345ecf3eb0d98638d75e1b1d",
+      "size": 160826,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/11b255c4b3c717ce345ecf3eb0d98638d75e1b1d",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1aab1c6b72d88849f17c5ad5372f090f33ff8b9",
+      "size": 172390,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a1aab1c6b72d88849f17c5ad5372f090f33ff8b9",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47b96870f42bcba7ce40bf38d330f5a9a04ca580",
+      "size": 182342,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/47b96870f42bcba7ce40bf38d330f5a9a04ca580",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7d7acb3ee6c33acd24cf0712507a14cc33beecb",
+      "size": 153682,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f7d7acb3ee6c33acd24cf0712507a14cc33beecb",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d91c54ffcecbef31708a0a9439907945f9843a08",
+      "size": 199926,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d91c54ffcecbef31708a0a9439907945f9843a08",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e8898b02d05583d87fdd634266f034ddb583acd",
+      "size": 168810,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3e8898b02d05583d87fdd634266f034ddb583acd",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70a464d3dd61d21e36b209573475345f4e36b46b",
+      "size": 130390,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/70a464d3dd61d21e36b209573475345f4e36b46b",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b6d5f9f694f94f6023e85d295d6fff6837373a7",
+      "size": 110434,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6b6d5f9f694f94f6023e85d295d6fff6837373a7",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae3b8629fbbdb12ca1c6627ecdc5c0228ecb9ed0",
+      "size": 167454,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ae3b8629fbbdb12ca1c6627ecdc5c0228ecb9ed0",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ce6ba371c35d70704829e8923a0aab4621b1aa1",
+      "size": 124626,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8ce6ba371c35d70704829e8923a0aab4621b1aa1",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f23740af6543f553cf2e4483d6177f600bc6730d",
+      "size": 212730,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f23740af6543f553cf2e4483d6177f600bc6730d",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a487a679c85544f696c2bec7e1915dbfb0503913",
+      "size": 251726,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a487a679c85544f696c2bec7e1915dbfb0503913",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4894f893f93143180d5234212d0440110dac0b8f",
+      "size": 311850,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4894f893f93143180d5234212d0440110dac0b8f",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec4376833eaffafb05c1895ed2f31b0f22552f57",
+      "size": 290746,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ec4376833eaffafb05c1895ed2f31b0f22552f57",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c54eb32ceef868f25e37af20d9c22c2ee9017443",
+      "size": 107654,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c54eb32ceef868f25e37af20d9c22c2ee9017443",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f186358c67a144532926b5c3c44ca559436b14dd",
+      "size": 124034,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f186358c67a144532926b5c3c44ca559436b14dd",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8eb20bdd3d40ecfc18e2e9c3e59a299710e86d60",
+      "size": 136734,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8eb20bdd3d40ecfc18e2e9c3e59a299710e86d60",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "828f82b17a84757411474bcd781897b2d42353a9",
+      "size": 124686,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/828f82b17a84757411474bcd781897b2d42353a9",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2449f9d5cd6337530ae52c06b92c0f99b5f81a7d",
+      "size": 87666,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2449f9d5cd6337530ae52c06b92c0f99b5f81a7d",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31306b62cd518bbe0d4e793c2c9eb598c06e9e73",
+      "size": 183402,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/31306b62cd518bbe0d4e793c2c9eb598c06e9e73",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f95512f43f61703daa2c436071627ef6b7bb6a9d",
+      "size": 106314,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f95512f43f61703daa2c436071627ef6b7bb6a9d",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c9b02904df2283cf50b765e9b16c6ccfb4c78042",
+      "size": 134190,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c9b02904df2283cf50b765e9b16c6ccfb4c78042",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a1440411347da6c7ea3e2ea5e23d4ed5c65b5b98",
+      "size": 126294,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a1440411347da6c7ea3e2ea5e23d4ed5c65b5b98",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48ae2a53909309538a65e40184f4d0885b3dbe53",
+      "size": 112254,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/48ae2a53909309538a65e40184f4d0885b3dbe53",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f08c57a675190d1f562d4055b8fda58064f69cdc",
+      "size": 166870,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f08c57a675190d1f562d4055b8fda58064f69cdc",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e51e90cf6031974c73c1045a7c97f1e6587140b",
+      "size": 192442,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2e51e90cf6031974c73c1045a7c97f1e6587140b",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df1b9212691c50ed94ad3b04c6c06d4c3d72bbd9",
+      "size": 544838,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/df1b9212691c50ed94ad3b04c6c06d4c3d72bbd9",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f58d27e4b2f99a20170a580412eb0199c08aea9",
+      "size": 565874,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3f58d27e4b2f99a20170a580412eb0199c08aea9",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "617e0e35885885eced13fb75f1d25603e52852ea",
+      "size": 435542,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/617e0e35885885eced13fb75f1d25603e52852ea",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f35c6ad7e74d6f48fb8d2fab89490f080b7b8c9",
+      "size": 428774,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8f35c6ad7e74d6f48fb8d2fab89490f080b7b8c9",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6756b5aed1346ee2a4e775906977ef684e8a3627",
+      "size": 193166,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6756b5aed1346ee2a4e775906977ef684e8a3627",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3bcc89bc715de8f6f17feccfb98cc5bb024e142e",
+      "size": 221382,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3bcc89bc715de8f6f17feccfb98cc5bb024e142e",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "59f932de2ed91cb8148b600a2a1a4fd0e0914421",
+      "size": 162898,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/59f932de2ed91cb8148b600a2a1a4fd0e0914421",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56f44b7808cbb5570dbdc90487f1dc1a5b398326",
+      "size": 154078,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/56f44b7808cbb5570dbdc90487f1dc1a5b398326",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_A2_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b28d43995483f64a32dfaddbdd8769f8fd35ad89",
+      "size": 2002132,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b28d43995483f64a32dfaddbdd8769f8fd35ad89",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_A2_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a6c4a738e82fe0c29715a1ad23c4605b0bd13f6",
+      "size": 1543864,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2a6c4a738e82fe0c29715a1ad23c4605b0bd13f6",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_A3_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ca230c6b393661456b0bd423171698ed0e6961e",
+      "size": 1702732,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6ca230c6b393661456b0bd423171698ed0e6961e",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_A3_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66d1023bfd02f10777084846c854141139e7db6d",
+      "size": 1469244,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/66d1023bfd02f10777084846c854141139e7db6d",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_B2_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79681a92f03713cd267d3960e9523b42fb3525bd",
+      "size": 1777112,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/79681a92f03713cd267d3960e9523b42fb3525bd",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_B2_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "636136978b92eb10217260588dfd7e70f1c7334c",
+      "size": 1682428,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/636136978b92eb10217260588dfd7e70f1c7334c",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_B4_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e65a4bd927527566921ab8bf848dd2d93823c8e3",
+      "size": 1661532,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e65a4bd927527566921ab8bf848dd2d93823c8e3",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_B4_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ef3f2574e116829c9a76ddfb8969a63971052f0",
+      "size": 1334516,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2ef3f2574e116829c9a76ddfb8969a63971052f0",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_C4_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09557ef0aacba149134d4d2a002810521040645d",
+      "size": 1633776,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/09557ef0aacba149134d4d2a002810521040645d",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_C4_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e3ff9d3bfbada89c199fed5ec2ce59f00161d9c",
+      "size": 1432052,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1e3ff9d3bfbada89c199fed5ec2ce59f00161d9c",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_D3_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2e8354f7829d070b6a974c36c56bcc3544678ee4",
+      "size": 2316212,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2e8354f7829d070b6a974c36c56bcc3544678ee4",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_D3_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49809c75b1bc8a2aaf2ff41a258676a43de1ee20",
+      "size": 1802456,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/49809c75b1bc8a2aaf2ff41a258676a43de1ee20",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_D5_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f0242daabc16c55a28ff270861583a2b7318fc0",
+      "size": 1404632,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3f0242daabc16c55a28ff270861583a2b7318fc0",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_D5_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2cc6241c28707d5b7628347f0d49bd5d2311acec",
+      "size": 1650800,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2cc6241c28707d5b7628347f0d49bd5d2311acec",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_E4_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79a43accef11a57dde4a39b6b7aef0d291834661",
+      "size": 1555896,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/79a43accef11a57dde4a39b6b7aef0d291834661",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_E4_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5c2c00f2317e4bab5b30052f0e0090371ffae93",
+      "size": 1400056,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d5c2c00f2317e4bab5b30052f0e0090371ffae93",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_F#3_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1384eeefa5ddd8423f47f492cdef76d3b0197e48",
+      "size": 1829444,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1384eeefa5ddd8423f47f492cdef76d3b0197e48",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_G2_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45da6cab10e5cc2581319f99f64f18cfbe6f35ed",
+      "size": 1937288,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/45da6cab10e5cc2581319f99f64f18cfbe6f35ed",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_G2_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c33077784fb76dc501a7957af7f0d5e387de368c",
+      "size": 1850860,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c33077784fb76dc501a7957af7f0d5e387de368c",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_G4_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7383ee7406104a63393ea279a73305b60b2e88fa",
+      "size": 1717532,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7383ee7406104a63393ea279a73305b60b2e88fa",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/Trem/VlnEns_Trem_G4_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "773928f8f54d93b099250e1c70901928b8681f83",
+      "size": 1487868,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/773928f8f54d93b099250e1c70901928b8681f83",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b86c2e7000da2a80466196acca2ddbdf6cf83fe8",
+      "size": 1979216,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b86c2e7000da2a80466196acca2ddbdf6cf83fe8",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_A2_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5960b46c4678a146834594031d0bba1048855102",
+      "size": 2231504,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5960b46c4678a146834594031d0bba1048855102",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec84b89a4b93ecdc7e23d0c023b897b6f151bca7",
+      "size": 1890316,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ec84b89a4b93ecdc7e23d0c023b897b6f151bca7",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "401653718e521b65712da594a53d22184f4a207a",
+      "size": 1671704,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/401653718e521b65712da594a53d22184f4a207a",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2bdf89eed02c0e7fbb11b52799ac62276787ff8",
+      "size": 2314360,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c2bdf89eed02c0e7fbb11b52799ac62276787ff8",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_B2_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f54ea9180f4c11ec3d0e92f556003be59cb0f0c",
+      "size": 2373380,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4f54ea9180f4c11ec3d0e92f556003be59cb0f0c",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e22cb66ba5bccb4df68decf98139b3008733e8a",
+      "size": 2056964,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8e22cb66ba5bccb4df68decf98139b3008733e8a",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "598c11bd6fb25e33c599836428e03336ad5a5031",
+      "size": 1923744,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/598c11bd6fb25e33c599836428e03336ad5a5031",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d81fcafba04ca992a8b85665a56e60337929ce0",
+      "size": 2063320,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6d81fcafba04ca992a8b85665a56e60337929ce0",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c8e05059b270f870342a03e19b93882d6dd1e1b",
+      "size": 2017512,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1c8e05059b270f870342a03e19b93882d6dd1e1b",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e47f9a53d487475fb049039ca7846e11c1ff830a",
+      "size": 2061808,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e47f9a53d487475fb049039ca7846e11c1ff830a",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31143ae1a31ddd57baa38b3e79a4415b108a0007",
+      "size": 2457908,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/31143ae1a31ddd57baa38b3e79a4415b108a0007",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa455a7f8fe8c5c00b36c8e131bbc340204ae1c8",
+      "size": 2116352,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fa455a7f8fe8c5c00b36c8e131bbc340204ae1c8",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "804a72a49c07eed754e377b354f8e54a4805476d",
+      "size": 1976276,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/804a72a49c07eed754e377b354f8e54a4805476d",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "838b43d3c9e763898817869d411ab26463b7464f",
+      "size": 2315540,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/838b43d3c9e763898817869d411ab26463b7464f",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c33cc296b9b3654fd08fc9e9887042eabee738d",
+      "size": 1702620,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2c33cc296b9b3654fd08fc9e9887042eabee738d",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "996ca7e6b1d9541d2f2fd7f53ba88294693893e7",
+      "size": 1585612,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/996ca7e6b1d9541d2f2fd7f53ba88294693893e7",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33a19df9d89a5dbb174b9f72e6ae79a07327b2b6",
+      "size": 1720800,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/33a19df9d89a5dbb174b9f72e6ae79a07327b2b6",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e2de84e8b912dbfb8df3efe7b8ee241e2bcfa027",
+      "size": 2341712,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e2de84e8b912dbfb8df3efe7b8ee241e2bcfa027",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7693eb5c9d104fc01e130ee2552dac546ee85f7",
+      "size": 2681324,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b7693eb5c9d104fc01e130ee2552dac546ee85f7",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04",
+      "size": 2330236,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c36674326c6d0b6ae8bf5d20b52b6ddd005719bb",
+      "size": 2150136,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c36674326c6d0b6ae8bf5d20b52b6ddd005719bb",
+      "art": "sus"
+    }
+  ],
+  "measurements": [
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr1.wav",
+      "region": "r0",
+      "peak": 0.029876708984375,
+      "rms": 0.002592503354387552,
+      "bytes": 220926,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v1_rr2.wav",
+      "region": "r1",
+      "peak": 0.04132080078125,
+      "rms": 0.0036314833491799692,
+      "bytes": 247290,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr1.wav",
+      "region": "r2",
+      "peak": 0.133819580078125,
+      "rms": 0.0178773978456497,
+      "bytes": 187354,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_A2_v2_rr2.wav",
+      "region": "r3",
+      "peak": 0.17218017578125,
+      "rms": 0.012709508356522646,
+      "bytes": 315758,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr1.wav",
+      "region": "r4",
+      "peak": 0.050140380859375,
+      "rms": 0.006247075966551328,
+      "bytes": 163490,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v1_rr2.wav",
+      "region": "r5",
+      "peak": 0.0543212890625,
+      "rms": 0.0063128159549760395,
+      "bytes": 180382,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr1.wav",
+      "region": "r6",
+      "peak": 0.320953369140625,
+      "rms": 0.041239274098602535,
+      "bytes": 194010,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_A3_v2_rr2.wav",
+      "region": "r7",
+      "peak": 0.2879638671875,
+      "rms": 0.022047783817565253,
+      "bytes": 205482,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr1.wav",
+      "region": "r8",
+      "peak": 0.02691650390625,
+      "rms": 0.003213755871818003,
+      "bytes": 124886,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v1_rr2.wav",
+      "region": "r9",
+      "peak": 0.06597900390625,
+      "rms": 0.006819124135379851,
+      "bytes": 116098,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr1.wav",
+      "region": "r10",
+      "peak": 0.19720458984375,
+      "rms": 0.020601211103962437,
+      "bytes": 180134,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_B2_v2_rr2.wav",
+      "region": "r11",
+      "peak": 0.213043212890625,
+      "rms": 0.014168024657473036,
+      "bytes": 292378,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr1.wav",
+      "region": "r12",
+      "peak": 0.051666259765625,
+      "rms": 0.005322439169869521,
+      "bytes": 88054,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v1_rr2.wav",
+      "region": "r13",
+      "peak": 0.043548583984375,
+      "rms": 0.004031906754410185,
+      "bytes": 92066,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr1.wav",
+      "region": "r14",
+      "peak": 0.476104736328125,
+      "rms": 0.03606393424712021,
+      "bytes": 106362,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_B4_v2_rr2.wav",
+      "region": "r15",
+      "peak": 0.303924560546875,
+      "rms": 0.030519324315923194,
+      "bytes": 126302,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav",
+      "region": "r16",
+      "peak": 0.29248046875,
+      "rms": 0.03337090805231698,
+      "bytes": 105914,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr2.wav",
+      "region": "r17",
+      "peak": 0.20977783203125,
+      "rms": 0.02311789251019452,
+      "bytes": 122922,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr1.wav",
+      "region": "r18",
+      "peak": 0.537109375,
+      "rms": 0.054248525715523854,
+      "bytes": 184590,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v2_rr2.wav",
+      "region": "r19",
+      "peak": 0.52667236328125,
+      "rms": 0.058236478878283024,
+      "bytes": 197238,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav",
+      "region": "r20",
+      "peak": 0.02899169921875,
+      "rms": 0.0034583896583748807,
+      "bytes": 280306,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr2.wav",
+      "region": "r21",
+      "peak": 0.03619384765625,
+      "rms": 0.003504044879013491,
+      "bytes": 375514,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr1.wav",
+      "region": "r22",
+      "peak": 0.197235107421875,
+      "rms": 0.015085899169043555,
+      "bytes": 391226,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v2_rr2.wav",
+      "region": "r23",
+      "peak": 0.1209716796875,
+      "rms": 0.011519292886280726,
+      "bytes": 410238,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr1.wav",
+      "region": "r24",
+      "peak": 0.0771484375,
+      "rms": 0.007127324999064897,
+      "bytes": 122870,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr2.wav",
+      "region": "r25",
+      "peak": 0.1107177734375,
+      "rms": 0.013478942366335421,
+      "bytes": 77634,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr1.wav",
+      "region": "r26",
+      "peak": 0.33990478515625,
+      "rms": 0.03071821138615094,
+      "bytes": 113286,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v2_rr2.wav",
+      "region": "r27",
+      "peak": 0.391265869140625,
+      "rms": 0.03300221230558896,
+      "bytes": 125806,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr1.wav",
+      "region": "r28",
+      "peak": 0.0953369140625,
+      "rms": 0.013291882828818682,
+      "bytes": 109318,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v1_rr2.wav",
+      "region": "r29",
+      "peak": 0.1163330078125,
+      "rms": 0.016601024272410402,
+      "bytes": 150326,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr1.wav",
+      "region": "r30",
+      "peak": 0.348480224609375,
+      "rms": 0.0330478369042291,
+      "bytes": 146742,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_E4_v2_rr2.wav",
+      "region": "r31",
+      "peak": 0.2823486328125,
+      "rms": 0.032065255908530925,
+      "bytes": 167882,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr1.wav",
+      "region": "r32",
+      "peak": 0.107940673828125,
+      "rms": 0.009988332426775435,
+      "bytes": 197422,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v1_rr2.wav",
+      "region": "r33",
+      "peak": 0.071746826171875,
+      "rms": 0.008877206777413623,
+      "bytes": 135562,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr1.wav",
+      "region": "r34",
+      "peak": 0.208404541015625,
+      "rms": 0.029283061910127802,
+      "bytes": 157066,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_F#3_v2_rr2.wav",
+      "region": "r35",
+      "peak": 0.169097900390625,
+      "rms": 0.020869494050249494,
+      "bytes": 176738,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav",
+      "region": "r36",
+      "peak": 0.021575927734375,
+      "rms": 0.001943662832694156,
+      "bytes": 409242,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr2.wav",
+      "region": "r37",
+      "peak": 0.023773193359375,
+      "rms": 0.0018207956680047887,
+      "bytes": 459646,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr1.wav",
+      "region": "r38",
+      "peak": 0.113677978515625,
+      "rms": 0.009347964616402332,
+      "bytes": 532010,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v2_rr2.wav",
+      "region": "r39",
+      "peak": 0.13897705078125,
+      "rms": 0.013281548667510405,
+      "bytes": 437694,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav",
+      "region": "r40",
+      "peak": 0.026123046875,
+      "rms": 0.003276950819973428,
+      "bytes": 148766,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr2.wav",
+      "region": "r41",
+      "peak": 0.047027587890625,
+      "rms": 0.0071023915972427245,
+      "bytes": 82618,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr1.wav",
+      "region": "r42",
+      "peak": 0.408721923828125,
+      "rms": 0.024441427454717828,
+      "bytes": 184102,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v2_rr2.wav",
+      "region": "r43",
+      "peak": 0.333038330078125,
+      "rms": 0.02784958956803265,
+      "bytes": 170178,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr1.wav",
+      "region": "r44",
+      "peak": 0.120635986328125,
+      "rms": 0.012416993303518328,
+      "bytes": 327090,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v1_rr2.wav",
+      "region": "r45",
+      "peak": 0.0814208984375,
+      "rms": 0.009567748288482555,
+      "bytes": 339302,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr1.wav",
+      "region": "r46",
+      "peak": 0.18841552734375,
+      "rms": 0.017830455480998483,
+      "bytes": 347066,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_A2_v2_rr2.wav",
+      "region": "r47",
+      "peak": 0.281982421875,
+      "rms": 0.03008916297805785,
+      "bytes": 272346,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr1.wav",
+      "region": "r48",
+      "peak": 0.060150146484375,
+      "rms": 0.009088697619152687,
+      "bytes": 167582,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v1_rr2.wav",
+      "region": "r49",
+      "peak": 0.0557861328125,
+      "rms": 0.009157752409415746,
+      "bytes": 158622,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr1.wav",
+      "region": "r50",
+      "peak": 0.22662353515625,
+      "rms": 0.02355373735119632,
+      "bytes": 213126,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr2.wav",
+      "region": "r51",
+      "peak": 0.1964111328125,
+      "rms": 0.02403472879390333,
+      "bytes": 246210,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr1.wav",
+      "region": "r52",
+      "peak": 0.186798095703125,
+      "rms": 0.02423078144432429,
+      "bytes": 115554,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v1_rr2.wav",
+      "region": "r53",
+      "peak": 0.178558349609375,
+      "rms": 0.026396042693902645,
+      "bytes": 131774,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v2_rr1.wav",
+      "region": "r54",
+      "peak": 0.34210205078125,
+      "rms": 0.0440533879534871,
+      "bytes": 160826,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_B2_v2_rr2.wav",
+      "region": "r55",
+      "peak": 0.44769287109375,
+      "rms": 0.05218930809999347,
+      "bytes": 172390,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr1.wav",
+      "region": "r56",
+      "peak": 0.14190673828125,
+      "rms": 0.015505971394552858,
+      "bytes": 182342,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v1_rr2.wav",
+      "region": "r57",
+      "peak": 0.1607666015625,
+      "rms": 0.018005530712229136,
+      "bytes": 153682,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr1.wav",
+      "region": "r58",
+      "peak": 0.4852294921875,
+      "rms": 0.04356712969657085,
+      "bytes": 199926,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr2.wav",
+      "region": "r59",
+      "peak": 0.318359375,
+      "rms": 0.042011345608304655,
+      "bytes": 168810,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr1.wav",
+      "region": "r60",
+      "peak": 0.11590576171875,
+      "rms": 0.022051318152599003,
+      "bytes": 130390,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v1_rr2.wav",
+      "region": "r61",
+      "peak": 0.100921630859375,
+      "rms": 0.01657393811815084,
+      "bytes": 110434,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr1.wav",
+      "region": "r62",
+      "peak": 0.362060546875,
+      "rms": 0.058283130066512166,
+      "bytes": 167454,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_C4_v2_rr2.wav",
+      "region": "r63",
+      "peak": 0.298797607421875,
+      "rms": 0.055791113406452424,
+      "bytes": 124626,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr1.wav",
+      "region": "r64",
+      "peak": 0.046630859375,
+      "rms": 0.0061548250993260605,
+      "bytes": 212730,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v1_rr2.wav",
+      "region": "r65",
+      "peak": 0.083526611328125,
+      "rms": 0.010644035532097513,
+      "bytes": 251726,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr1.wav",
+      "region": "r66",
+      "peak": 0.27215576171875,
+      "rms": 0.025846154442666348,
+      "bytes": 311850,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr2.wav",
+      "region": "r67",
+      "peak": 0.21875,
+      "rms": 0.023978483622474057,
+      "bytes": 290746,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr1.wav",
+      "region": "r68",
+      "peak": 0.112030029296875,
+      "rms": 0.013252214472091395,
+      "bytes": 107654,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v1_rr2.wav",
+      "region": "r69",
+      "peak": 0.163909912109375,
+      "rms": 0.019630845764124705,
+      "bytes": 124034,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr1.wav",
+      "region": "r70",
+      "peak": 0.358612060546875,
+      "rms": 0.04799373302062977,
+      "bytes": 136734,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_D5_v2_rr2.wav",
+      "region": "r71",
+      "peak": 0.365325927734375,
+      "rms": 0.05703538933091595,
+      "bytes": 124686,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr1.wav",
+      "region": "r72",
+      "peak": 0.083282470703125,
+      "rms": 0.012793272434579688,
+      "bytes": 87666,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v1_rr2.wav",
+      "region": "r73",
+      "peak": 0.151458740234375,
+      "rms": 0.013355294404310032,
+      "bytes": 183402,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr1.wav",
+      "region": "r74",
+      "peak": 0.22308349609375,
+      "rms": 0.031806063283101385,
+      "bytes": 106314,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr2.wav",
+      "region": "r75",
+      "peak": 0.180267333984375,
+      "rms": 0.02429049896854525,
+      "bytes": 134190,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr1.wav",
+      "region": "r76",
+      "peak": 0.054534912109375,
+      "rms": 0.010377600771912745,
+      "bytes": 126294,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v1_rr2.wav",
+      "region": "r77",
+      "peak": 0.087188720703125,
+      "rms": 0.012243034810017877,
+      "bytes": 112254,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr1.wav",
+      "region": "r78",
+      "peak": 0.2113037109375,
+      "rms": 0.03588016863564441,
+      "bytes": 166870,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_F#3_v2_rr2.wav",
+      "region": "r79",
+      "peak": 0.205810546875,
+      "rms": 0.031276522089977096,
+      "bytes": 192442,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr1.wav",
+      "region": "r80",
+      "peak": 0.11285400390625,
+      "rms": 0.008781108736456836,
+      "bytes": 544838,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v1_rr2.wav",
+      "region": "r81",
+      "peak": 0.10772705078125,
+      "rms": 0.009079772090997544,
+      "bytes": 565874,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr1.wav",
+      "region": "r82",
+      "peak": 0.072418212890625,
+      "rms": 0.006848100903747291,
+      "bytes": 435542,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr2.wav",
+      "region": "r83",
+      "peak": 0.099578857421875,
+      "rms": 0.009917804892294423,
+      "bytes": 428774,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr1.wav",
+      "region": "r84",
+      "peak": 0.15924072265625,
+      "rms": 0.013790868628359654,
+      "bytes": 193166,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v1_rr2.wav",
+      "region": "r85",
+      "peak": 0.106781005859375,
+      "rms": 0.013669779609163884,
+      "bytes": 221382,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr1.wav",
+      "region": "r86",
+      "peak": 0.34674072265625,
+      "rms": 0.05252632135720846,
+      "bytes": 162898,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Spic/VlnEns_Spic_G4_v2_rr2.wav",
+      "region": "r87",
+      "peak": 0.451080322265625,
+      "rms": 0.044101974973503794,
+      "bytes": 154078,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_A2_v1.wav",
+      "region": "r88",
+      "peak": 0.026153564453125,
+      "rms": 0.004731968777679269,
+      "bytes": 2002132,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_A2_v2.wav",
+      "region": "r89",
+      "peak": 0.30010986328125,
+      "rms": 0.04716353276084317,
+      "bytes": 1543864,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_A3_v1.wav",
+      "region": "r90",
+      "peak": 0.065582275390625,
+      "rms": 0.013030258720571522,
+      "bytes": 1702732,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_A3_v2.wav",
+      "region": "r91",
+      "peak": 0.575653076171875,
+      "rms": 0.08269873799448328,
+      "bytes": 1469244,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_B2_v1.wav",
+      "region": "r92",
+      "peak": 0.0523681640625,
+      "rms": 0.008708101382541987,
+      "bytes": 1777112,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_B2_v2.wav",
+      "region": "r93",
+      "peak": 0.355712890625,
+      "rms": 0.05576291975130532,
+      "bytes": 1682428,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_B4_v1.wav",
+      "region": "r94",
+      "peak": 0.073638916015625,
+      "rms": 0.013096002359549549,
+      "bytes": 1661532,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_B4_v2.wav",
+      "region": "r95",
+      "peak": 0.8958740234375,
+      "rms": 0.09900994223749002,
+      "bytes": 1334516,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_C4_v1.wav",
+      "region": "r96",
+      "peak": 0.0732421875,
+      "rms": 0.011846145812285483,
+      "bytes": 1633776,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_C4_v2.wav",
+      "region": "r97",
+      "peak": 0.634368896484375,
+      "rms": 0.0797142160497988,
+      "bytes": 1432052,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_D3_v1.wav",
+      "region": "r98",
+      "peak": 0.050994873046875,
+      "rms": 0.008831374796548611,
+      "bytes": 2316212,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_D3_v2.wav",
+      "region": "r99",
+      "peak": 0.4698486328125,
+      "rms": 0.0590077380562362,
+      "bytes": 1802456,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_D5_v1.wav",
+      "region": "r100",
+      "peak": 0.078033447265625,
+      "rms": 0.015701149626098622,
+      "bytes": 1404632,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_D5_v2.wav",
+      "region": "r101",
+      "peak": 0.44110107421875,
+      "rms": 0.0764058295610401,
+      "bytes": 1650800,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_E4_v1.wav",
+      "region": "r102",
+      "peak": 0.05377197265625,
+      "rms": 0.010009257031660435,
+      "bytes": 1555896,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_E4_v2.wav",
+      "region": "r103",
+      "peak": 0.342926025390625,
+      "rms": 0.05193252845663432,
+      "bytes": 1400056,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_F#3_v1.wav",
+      "region": "r104",
+      "peak": 0.060821533203125,
+      "rms": 0.01070532240056659,
+      "bytes": 1829444,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_G2_v1.wav",
+      "region": "r105",
+      "peak": 0.0504150390625,
+      "rms": 0.006432149992937256,
+      "bytes": 1937288,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_G2_v2.wav",
+      "region": "r106",
+      "peak": 0.413116455078125,
+      "rms": 0.042834261865824064,
+      "bytes": 1850860,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_G4_v1.wav",
+      "region": "r107",
+      "peak": 0.09942626953125,
+      "rms": 0.015361246758782053,
+      "bytes": 1717532,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/Trem/VlnEns_Trem_G4_v2.wav",
+      "region": "r108",
+      "peak": 0.722076416015625,
+      "rms": 0.08168835185191965,
+      "bytes": 1487868,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_A2_v1.wav",
+      "region": "r109",
+      "peak": 0.0721435546875,
+      "rms": 0.015364992481854535,
+      "bytes": 1979216,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_A2_v2.wav",
+      "region": "r110",
+      "peak": 0.132354736328125,
+      "rms": 0.026165151180047395,
+      "bytes": 2231504,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav",
+      "region": "r111",
+      "peak": 0.107574462890625,
+      "rms": 0.018572173375759067,
+      "bytes": 1890316,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav",
+      "region": "r112",
+      "peak": 0.170379638671875,
+      "rms": 0.03587821962330798,
+      "bytes": 1671704,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_B2_v1.wav",
+      "region": "r113",
+      "peak": 0.065826416015625,
+      "rms": 0.01361270583417087,
+      "bytes": 2314360,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_B2_v2.wav",
+      "region": "r114",
+      "peak": 0.166748046875,
+      "rms": 0.03579978597746936,
+      "bytes": 2373380,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_B4_v1.wav",
+      "region": "r115",
+      "peak": 0.05413818359375,
+      "rms": 0.011575587010928064,
+      "bytes": 2056964,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav",
+      "region": "r116",
+      "peak": 0.230316162109375,
+      "rms": 0.04514933930031485,
+      "bytes": 1923744,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav",
+      "region": "r117",
+      "peak": 0.123138427734375,
+      "rms": 0.025950205659376308,
+      "bytes": 2063320,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_C4_v2.wav",
+      "region": "r118",
+      "peak": 0.2657470703125,
+      "rms": 0.06419796405889402,
+      "bytes": 2017512,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav",
+      "region": "r119",
+      "peak": 0.081817626953125,
+      "rms": 0.014192123847438265,
+      "bytes": 2061808,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav",
+      "region": "r120",
+      "peak": 0.129669189453125,
+      "rms": 0.030013508802165148,
+      "bytes": 2457908,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav",
+      "region": "r121",
+      "peak": 0.10455322265625,
+      "rms": 0.01852266806523636,
+      "bytes": 2116352,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_D5_v2.wav",
+      "region": "r122",
+      "peak": 0.2459716796875,
+      "rms": 0.0431991046639811,
+      "bytes": 1976276,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v1.wav",
+      "region": "r123",
+      "peak": 0.08282470703125,
+      "rms": 0.013537966091334752,
+      "bytes": 2315540,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav",
+      "region": "r124",
+      "peak": 0.147064208984375,
+      "rms": 0.029924718484771927,
+      "bytes": 1702620,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v1.wav",
+      "region": "r125",
+      "peak": 0.066436767578125,
+      "rms": 0.014092379908180614,
+      "bytes": 1585612,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_F#3_v2.wav",
+      "region": "r126",
+      "peak": 0.169677734375,
+      "rms": 0.031150692840028263,
+      "bytes": 1720800,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav",
+      "region": "r127",
+      "peak": 0.0521240234375,
+      "rms": 0.011014397444187387,
+      "bytes": 2341712,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav",
+      "region": "r128",
+      "peak": 0.12884521484375,
+      "rms": 0.02735886043712582,
+      "bytes": 2681324,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav",
+      "region": "r129",
+      "peak": 0.1214599609375,
+      "rms": 0.016810073697969746,
+      "bytes": 2330236,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Violin Section/susVib/VlnEns_susVib_G4_v2.wav",
+      "region": "r130",
+      "peak": 0.22662353515625,
+      "rms": 0.04920683629838479,
+      "bytes": 2150136,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    }
+  ]
+}
+

@@ -1,0 +1,1991 @@
+{
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "files": [
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_A#1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15bf6eaf150f8c82cceb900bf6d5c0620739f55c",
+      "size": 990284,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/15bf6eaf150f8c82cceb900bf6d5c0620739f55c",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_A#1_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9bed2009ef1ad61bb047ffff007e9674e5bb5c2b",
+      "size": 831072,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9bed2009ef1ad61bb047ffff007e9674e5bb5c2b",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_A#3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f16addd8f3895c1253c8032f8f2e21f70370b23",
+      "size": 1709220,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9f16addd8f3895c1253c8032f8f2e21f70370b23",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_A#3_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9902d63efe083c06a8ad85ca7b95eba9ddca138",
+      "size": 808200,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b9902d63efe083c06a8ad85ca7b95eba9ddca138",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_C3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d1099482cc16eeb718861c5c16a1af4ac549164",
+      "size": 1820248,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9d1099482cc16eeb718861c5c16a1af4ac549164",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_C3_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1f101c95251d1ee49d406b42f1fcbbf135be5e9",
+      "size": 820440,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b1f101c95251d1ee49d406b42f1fcbbf135be5e9",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_C3_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "984a9d3b61715344d1118d2a9866f548c7aaad14",
+      "size": 809116,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/984a9d3b61715344d1118d2a9866f548c7aaad14",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_D#2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "adc23b39fcaa0e3c14ce0a72dc0aac0d698bf717",
+      "size": 1346584,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/adc23b39fcaa0e3c14ce0a72dc0aac0d698bf717",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_D#2_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "180bcb12dd3a0a91ba48f4debedac07ffa8337c4",
+      "size": 840692,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/180bcb12dd3a0a91ba48f4debedac07ffa8337c4",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_D#3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00e567776c4d4c10ca14283c6df3e9296db1a284",
+      "size": 2962804,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/00e567776c4d4c10ca14283c6df3e9296db1a284",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_D#3_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4bd7adecfe74e1661970832258d5c5b057c9d26",
+      "size": 908184,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a4bd7adecfe74e1661970832258d5c5b057c9d26",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_D4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30214f0dc1d1e8577b05fd6161de79cd448657b2",
+      "size": 707860,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/30214f0dc1d1e8577b05fd6161de79cd448657b2",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_F2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a99603eb8d6dd98dc46621d860268522c733a5af",
+      "size": 1460260,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a99603eb8d6dd98dc46621d860268522c733a5af",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_F2_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98069bd0f4e11c92fcf60111a5241bec80ea15a5",
+      "size": 965224,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/98069bd0f4e11c92fcf60111a5241bec80ea15a5",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_F4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0266dd22c5d6bc387ac2c736f4747cb341e1a01",
+      "size": 752628,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e0266dd22c5d6bc387ac2c736f4747cb341e1a01",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_G#3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2402993d5b6164b06f6b7867efc44664bd270d5c",
+      "size": 1581168,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2402993d5b6164b06f6b7867efc44664bd270d5c",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/mute/MOHorn_mute_G#3_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db7e653fe45dff1de4c95a6e6775254d616a61ee",
+      "size": 966276,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/db7e653fe45dff1de4c95a6e6775254d616a61ee",
+      "art": "mute"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A#1_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ad23ac3fb888d58998c243366d8bc6a6a6ab945",
+      "size": 224480,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0ad23ac3fb888d58998c243366d8bc6a6a6ab945",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A#1_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4695bb104ac11fe68c4a104860496977394eb64a",
+      "size": 170144,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4695bb104ac11fe68c4a104860496977394eb64a",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A#1_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5505a18af7635f4e77f5f884dc39f90177cb9b6a",
+      "size": 200052,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5505a18af7635f4e77f5f884dc39f90177cb9b6a",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A#1_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4eecb34737af98b755d811073800cdc2d3f5e614",
+      "size": 259404,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4eecb34737af98b755d811073800cdc2d3f5e614",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A#1_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a870bfb0261f586982d44676c47126bfb98b883d",
+      "size": 203944,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a870bfb0261f586982d44676c47126bfb98b883d",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A0_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "21cdbc65e41581f2f056d7843a9051046454c2b9",
+      "size": 243804,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/21cdbc65e41581f2f056d7843a9051046454c2b9",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A0_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aae88ff21fcb891fed3ffce10c327042b3ebe09d",
+      "size": 295924,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/aae88ff21fcb891fed3ffce10c327042b3ebe09d",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A2_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d38b7c363d9e738c102ea45b6fe17467331578e",
+      "size": 318380,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0d38b7c363d9e738c102ea45b6fe17467331578e",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A2_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13138976e958f01bf919bcd31208116775beeda0",
+      "size": 295352,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/13138976e958f01bf919bcd31208116775beeda0",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A2_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a8e9210be8110d882d8802b6220a5fabc700f14",
+      "size": 258348,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6a8e9210be8110d882d8802b6220a5fabc700f14",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A2_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b23c4741a106b8d7316516b2db6c4c976e44374b",
+      "size": 397316,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b23c4741a106b8d7316516b2db6c4c976e44374b",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A2_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81272129a1b36a49bf14cb044944cba081923699",
+      "size": 275300,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/81272129a1b36a49bf14cb044944cba081923699",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_A2_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8dc8428dc7a7e3da2ab0dfbd0579140275561504",
+      "size": 333348,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8dc8428dc7a7e3da2ab0dfbd0579140275561504",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_C1_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8be34036567895ad596631913b481a044afe5228",
+      "size": 217668,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8be34036567895ad596631913b481a044afe5228",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_C1_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74754adfb070dc97b81237cf2df725cca8eee845",
+      "size": 236328,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/74754adfb070dc97b81237cf2df725cca8eee845",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_C1_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "67abd61db24af51a4d9e662f1377098b7be16d20",
+      "size": 217880,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/67abd61db24af51a4d9e662f1377098b7be16d20",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_C1_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea9f7e517d0adcb0160c3a7fe1dd1a999ea23e6d",
+      "size": 226988,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ea9f7e517d0adcb0160c3a7fe1dd1a999ea23e6d",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_C3_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9852c8758d48a52867de600c0e7575bb09c5d50",
+      "size": 311768,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e9852c8758d48a52867de600c0e7575bb09c5d50",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_C3_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8423035c775845a17bb2d191c7c52e39ec53458",
+      "size": 270908,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d8423035c775845a17bb2d191c7c52e39ec53458",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_C3_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "674eb871334956e97c2fbbe0954bb412f9fac62b",
+      "size": 116584,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/674eb871334956e97c2fbbe0954bb412f9fac62b",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_C3_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e4915198b7c7fa377c7a53b730ca16ef9d6a07ea",
+      "size": 185020,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e4915198b7c7fa377c7a53b730ca16ef9d6a07ea",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_C3_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7974939bf27e3b7c6bc7b79340f1a251d8ad869",
+      "size": 280932,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e7974939bf27e3b7c6bc7b79340f1a251d8ad869",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_C3_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f7c9a73161cf5096507c550f87f04afd491bee98",
+      "size": 293568,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f7c9a73161cf5096507c550f87f04afd491bee98",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D#1_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fabbe689f05387f0862de2f2db1c3d9f7929e2dc",
+      "size": 224960,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fabbe689f05387f0862de2f2db1c3d9f7929e2dc",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D#1_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70e9bc1c6aea8894e48564823f248f25f2053bf2",
+      "size": 200716,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/70e9bc1c6aea8894e48564823f248f25f2053bf2",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D#1_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "80f44b6df8dbf2eb92e9ee88f3f1173a3f3dafd6",
+      "size": 231760,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/80f44b6df8dbf2eb92e9ee88f3f1173a3f3dafd6",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D#1_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69d02d36f92ed2ffb2938561c1066f57041ee41f",
+      "size": 262668,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/69d02d36f92ed2ffb2938561c1066f57041ee41f",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D2_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05a4dc149ca7f958a98caed1343f2bce2dbcefa9",
+      "size": 198688,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/05a4dc149ca7f958a98caed1343f2bce2dbcefa9",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D2_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eaed62522cec5b188bee039b4fa2b18c7b636297",
+      "size": 214420,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/eaed62522cec5b188bee039b4fa2b18c7b636297",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D2_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6a5165f419819413bf907b65c2bec795ba864db",
+      "size": 227660,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d6a5165f419819413bf907b65c2bec795ba864db",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D2_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebb78e98cacebf05e2016b9a244ce0f4481a9621",
+      "size": 284172,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ebb78e98cacebf05e2016b9a244ce0f4481a9621",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D2_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f86313efe12277b893333660a562a1f3d4ef0afc",
+      "size": 141252,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f86313efe12277b893333660a562a1f3d4ef0afc",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D2_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c713805a6c02679c4f141de8971dfce8afa51d74",
+      "size": 294828,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c713805a6c02679c4f141de8971dfce8afa51d74",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e6104e3514a59841d25c519a22305f021d750e64",
+      "size": 261348,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e6104e3514a59841d25c519a22305f021d750e64",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70d735e5b6dbff7ff8217e16e89402a5f325d43d",
+      "size": 254328,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/70d735e5b6dbff7ff8217e16e89402a5f325d43d",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a06da55ae32393863f62ec4e26c2703f210a1017",
+      "size": 258364,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a06da55ae32393863f62ec4e26c2703f210a1017",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28bf3a642d65cd12246f0745f3415092ede96a09",
+      "size": 299504,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/28bf3a642d65cd12246f0745f3415092ede96a09",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D4_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7d84979e0f58e5a6ebcf0f6620e50064aef232c",
+      "size": 206752,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a7d84979e0f58e5a6ebcf0f6620e50064aef232c",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_D4_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e86bad3c152fbe75bebcf52d82f54f482292da6",
+      "size": 256428,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5e86bad3c152fbe75bebcf52d82f54f482292da6",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F2_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3a28ef5bbf2f6698e28b9f264c37a7f7852e876",
+      "size": 301428,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a3a28ef5bbf2f6698e28b9f264c37a7f7852e876",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F2_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "36ea670efec820a74036244c830dd6a1717e6dbc",
+      "size": 185692,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/36ea670efec820a74036244c830dd6a1717e6dbc",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F2_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d312fa649c6bb8bed53fd9d5b5d8f4d0e7c03b1",
+      "size": 203892,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6d312fa649c6bb8bed53fd9d5b5d8f4d0e7c03b1",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F2_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0cbed0b3f735964ccd62352e0329d280d095c1e3",
+      "size": 271464,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0cbed0b3f735964ccd62352e0329d280d095c1e3",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F2_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be315404c5fafc92dd9a064607db00c488f369e4",
+      "size": 302936,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/be315404c5fafc92dd9a064607db00c488f369e4",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F2_v3_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1fe4faa5848826fd908cadf9aad81bad090a5e18",
+      "size": 220860,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1fe4faa5848826fd908cadf9aad81bad090a5e18",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F4_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0dbd4dd983ad393e1b8870eef3db68edde128c41",
+      "size": 258680,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0dbd4dd983ad393e1b8870eef3db68edde128c41",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F4_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58139112fa3ce20a7e5d872048f329ccbc4c74a6",
+      "size": 275956,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/58139112fa3ce20a7e5d872048f329ccbc4c74a6",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F4_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dddbe9bbccc37615ad633ffb0d0bbf51275b2c0b",
+      "size": 155352,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/dddbe9bbccc37615ad633ffb0d0bbf51275b2c0b",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F4_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c6534363ae031ddca9fee5d01cf989d2b8ec1b2",
+      "size": 285776,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0c6534363ae031ddca9fee5d01cf989d2b8ec1b2",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_F4_v3_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79ef903028b1ace619f9ae03153428ad5da841b2",
+      "size": 176088,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/79ef903028b1ace619f9ae03153428ad5da841b2",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_G1_v1_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5133c5597d11973de6c740360166d03002c5228b",
+      "size": 248164,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5133c5597d11973de6c740360166d03002c5228b",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_G1_v1_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d376c4bc9fb36d008b14011dbce69580aff1887",
+      "size": 266484,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4d376c4bc9fb36d008b14011dbce69580aff1887",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_G1_v2_rr1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9056fbcb1723f83a646e2686027d64190928b06",
+      "size": 203244,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d9056fbcb1723f83a646e2686027d64190928b06",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/stac/MOHorn_stac_G1_v2_rr2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f69b52371a079189e097644b839e295b5b860b1",
+      "size": 185444,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5f69b52371a079189e097644b839e295b5b860b1",
+      "art": "stac"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_A#1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "573db456092f7eff6af7245819f162828f749e10",
+      "size": 2417592,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/573db456092f7eff6af7245819f162828f749e10",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_A#1_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62c15504278f9c2dfaa0006530d34a5a3d92ecb0",
+      "size": 2740036,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/62c15504278f9c2dfaa0006530d34a5a3d92ecb0",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_A#1_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8fe919bf02a81284083f9a356db56591ffbb5e31",
+      "size": 1829064,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8fe919bf02a81284083f9a356db56591ffbb5e31",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_A0_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bec79afe2bde69ed445c52da977b83e31cc81ed7",
+      "size": 947196,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/bec79afe2bde69ed445c52da977b83e31cc81ed7",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d358aadfb3bb1e0f28ab742d96f5418dc750057b",
+      "size": 2672192,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d358aadfb3bb1e0f28ab742d96f5418dc750057b",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ea35c7b0bf50d85195ba726380e611817f4ba9a",
+      "size": 2542000,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5ea35c7b0bf50d85195ba726380e611817f4ba9a",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_A2_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d4088d29905d60944c524d443f66c55035301e47",
+      "size": 1305440,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d4088d29905d60944c524d443f66c55035301e47",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_C1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eed8f32ab91afd3381e42d0a5d0ad1d2beccbd11",
+      "size": 1093856,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/eed8f32ab91afd3381e42d0a5d0ad1d2beccbd11",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_C1_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48ea1921e88607d0aea8aece16be6bc2456f6a4e",
+      "size": 807756,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/48ea1921e88607d0aea8aece16be6bc2456f6a4e",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_C1_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3503c90afff58abd64db51f24e7f0ffc02954e3d",
+      "size": 704216,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3503c90afff58abd64db51f24e7f0ffc02954e3d",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e53d2d03f0902c9f3a6add7c6bf51122bcc7d573",
+      "size": 2519448,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e53d2d03f0902c9f3a6add7c6bf51122bcc7d573",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f89dc248404a1a1e0240035ac5fa55c89e9c9cd",
+      "size": 2240888,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9f89dc248404a1a1e0240035ac5fa55c89e9c9cd",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_C3_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69e3187ccc4d4338931d412a9f50978ca576db5c",
+      "size": 2114316,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/69e3187ccc4d4338931d412a9f50978ca576db5c",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_C3_v4_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98bc7d3d4709c8d7a240a1f39c615bef3af7e5b0",
+      "size": 1761688,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/98bc7d3d4709c8d7a240a1f39c615bef3af7e5b0",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_D#1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "238de6f129810744e89a22c414daf926e1b55a37",
+      "size": 1425196,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/238de6f129810744e89a22c414daf926e1b55a37",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_D#1_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20c33d3ffb3bf369e30359e3eb8b8ac7548adda3",
+      "size": 970468,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/20c33d3ffb3bf369e30359e3eb8b8ac7548adda3",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_D#1_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db97debcf24dfa898ce069d9b21b5bbea371e552",
+      "size": 927292,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/db97debcf24dfa898ce069d9b21b5bbea371e552",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_D2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e63cadc76d2b3e56ee26ad558e52fd633cc8c4b1",
+      "size": 2500360,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e63cadc76d2b3e56ee26ad558e52fd633cc8c4b1",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "665f09cf0fe70efdcec1d93b064d5a5a32d6ebe0",
+      "size": 2583372,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/665f09cf0fe70efdcec1d93b064d5a5a32d6ebe0",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_D2_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aec5cfdb8e2532338f69f6726c77c1d8e5044f0d",
+      "size": 1746204,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/aec5cfdb8e2532338f69f6726c77c1d8e5044f0d",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_D2_v4_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e61e2d828400580fd267e5af934eee65e62d21b7",
+      "size": 1166236,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e61e2d828400580fd267e5af934eee65e62d21b7",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_D4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d13acd769ecdfc234c416fe859a4eda9aac2f22",
+      "size": 1445100,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0d13acd769ecdfc234c416fe859a4eda9aac2f22",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90c68f7833a7aa2325dea7159aad8af4c9b13a76",
+      "size": 2163124,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/90c68f7833a7aa2325dea7159aad8af4c9b13a76",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37655b24ac23b96a47a6bb75c091bedef6913632",
+      "size": 2558276,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/37655b24ac23b96a47a6bb75c091bedef6913632",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_F2_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af9345753c5b31083a3e344dd7bbf6c978de59c3",
+      "size": 1692688,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/af9345753c5b31083a3e344dd7bbf6c978de59c3",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_F4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3061198e82995900230e9ddde1138a076d8dca9f",
+      "size": 1477536,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3061198e82995900230e9ddde1138a076d8dca9f",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_G1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "587133d2ed466473bd29438555973d9e75c3285a",
+      "size": 2038728,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/587133d2ed466473bd29438555973d9e75c3285a",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_G1_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e09ff9550c6ed4b660baeaba5497040ca7add35e",
+      "size": 1300556,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e09ff9550c6ed4b660baeaba5497040ca7add35e",
+      "art": "sus"
+    },
+    {
+      "path": "Brass/F Horn/sus/MOHorn_sus_G1_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e824ccfe9f9b0a33e31151cec90e838dc769d949",
+      "size": 941656,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e824ccfe9f9b0a33e31151cec90e838dc769d949",
+      "art": "sus"
+    }
+  ],
+  "measurements": [
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_A#1_v1_1.wav",
+      "region": "r0",
+      "peak": 0.029815673828125,
+      "rms": 0.007945611068830837,
+      "bytes": 990284,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_A#1_v2_1.wav",
+      "region": "r1",
+      "peak": 0.049896240234375,
+      "rms": 0.012107358213637372,
+      "bytes": 831072,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_A#3_v1_1.wav",
+      "region": "r2",
+      "peak": 0.073211669921875,
+      "rms": 0.020340420800430584,
+      "bytes": 1709220,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_A#3_v2_1.wav",
+      "region": "r3",
+      "peak": 0.203765869140625,
+      "rms": 0.053478809385294625,
+      "bytes": 808200,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_C3_v1_1.wav",
+      "region": "r4",
+      "peak": 0.0323486328125,
+      "rms": 0.01063648393275084,
+      "bytes": 1820248,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_C3_v2_1.wav",
+      "region": "r5",
+      "peak": 0.20318603515625,
+      "rms": 0.05858095475085811,
+      "bytes": 820440,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_C3_v3_1.wav",
+      "region": "r6",
+      "peak": 0.268463134765625,
+      "rms": 0.06552210696323699,
+      "bytes": 809116,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_D#2_v1_1.wav",
+      "region": "r7",
+      "peak": 0.01605224609375,
+      "rms": 0.005894222103000055,
+      "bytes": 1346584,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_D#2_v2_1.wav",
+      "region": "r8",
+      "peak": 0.0589599609375,
+      "rms": 0.015273234582601752,
+      "bytes": 840692,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_D#3_v1_1.wav",
+      "region": "r9",
+      "peak": 0.029327392578125,
+      "rms": 0.01326147615531274,
+      "bytes": 2962804,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_D#3_v2_1.wav",
+      "region": "r10",
+      "peak": 0.219329833984375,
+      "rms": 0.06832530490205882,
+      "bytes": 908184,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_D4_v1_1.wav",
+      "region": "r11",
+      "peak": 0.223785400390625,
+      "rms": 0.055626631542530044,
+      "bytes": 707860,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_F2_v1_1.wav",
+      "region": "r12",
+      "peak": 0.029449462890625,
+      "rms": 0.00767065175901054,
+      "bytes": 1460260,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_F2_v2_1.wav",
+      "region": "r13",
+      "peak": 0.10675048828125,
+      "rms": 0.03449698789726776,
+      "bytes": 965224,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_F4_v1_1.wav",
+      "region": "r14",
+      "peak": 0.25616455078125,
+      "rms": 0.07962876338406333,
+      "bytes": 752628,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_G#3_v1_1.wav",
+      "region": "r15",
+      "peak": 0.0379638671875,
+      "rms": 0.012063948021146909,
+      "bytes": 1581168,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/mute/MOHorn_mute_G#3_v2_1.wav",
+      "region": "r16",
+      "peak": 0.190338134765625,
+      "rms": 0.04123511336399701,
+      "bytes": 966276,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A#1_v1_rr1.wav",
+      "region": "r17",
+      "peak": 0.02178955078125,
+      "rms": 0.0030547877868988484,
+      "bytes": 224480,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A#1_v2_rr1.wav",
+      "region": "r18",
+      "peak": 0.03363037109375,
+      "rms": 0.004587259015367964,
+      "bytes": 170144,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A#1_v2_rr2.wav",
+      "region": "r19",
+      "peak": 0.034942626953125,
+      "rms": 0.004896751849286113,
+      "bytes": 200052,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A#1_v3_rr1.wav",
+      "region": "r20",
+      "peak": 0.07568359375,
+      "rms": 0.008265601455941535,
+      "bytes": 259404,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A#1_v3_rr2.wav",
+      "region": "r21",
+      "peak": 0.0899658203125,
+      "rms": 0.01220705451869571,
+      "bytes": 203944,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A0_v1_rr1.wav",
+      "region": "r22",
+      "peak": 0.04718017578125,
+      "rms": 0.005215325911692908,
+      "bytes": 243804,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A0_v1_rr2.wav",
+      "region": "r23",
+      "peak": 0.050140380859375,
+      "rms": 0.004611529740879959,
+      "bytes": 295924,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A2_v1_rr1.wav",
+      "region": "r24",
+      "peak": 0.091522216796875,
+      "rms": 0.01008397742808022,
+      "bytes": 318380,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A2_v1_rr2.wav",
+      "region": "r25",
+      "peak": 0.11114501953125,
+      "rms": 0.008202776985906367,
+      "bytes": 295352,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A2_v2_rr1.wav",
+      "region": "r26",
+      "peak": 0.224700927734375,
+      "rms": 0.02475422898012248,
+      "bytes": 258348,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A2_v2_rr2.wav",
+      "region": "r27",
+      "peak": 0.24609375,
+      "rms": 0.02005190090180645,
+      "bytes": 397316,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A2_v3_rr1.wav",
+      "region": "r28",
+      "peak": 0.473907470703125,
+      "rms": 0.05475538774075599,
+      "bytes": 275300,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_A2_v3_rr2.wav",
+      "region": "r29",
+      "peak": 0.481414794921875,
+      "rms": 0.050693631630427026,
+      "bytes": 333348,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_C1_v1_rr1.wav",
+      "region": "r30",
+      "peak": 0.043609619140625,
+      "rms": 0.004326765673663078,
+      "bytes": 217668,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_C1_v1_rr2.wav",
+      "region": "r31",
+      "peak": 0.04571533203125,
+      "rms": 0.0046223682230386465,
+      "bytes": 236328,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_C1_v2_rr1.wav",
+      "region": "r32",
+      "peak": 0.077728271484375,
+      "rms": 0.0077396949455368295,
+      "bytes": 217880,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_C1_v2_rr2.wav",
+      "region": "r33",
+      "peak": 0.080047607421875,
+      "rms": 0.007061337690912459,
+      "bytes": 226988,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_C3_v1_rr1.wav",
+      "region": "r34",
+      "peak": 0.07635498046875,
+      "rms": 0.009750430333884064,
+      "bytes": 311768,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_C3_v1_rr2.wav",
+      "region": "r35",
+      "peak": 0.09869384765625,
+      "rms": 0.01232837496045236,
+      "bytes": 270908,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_C3_v2_rr1.wav",
+      "region": "r36",
+      "peak": 0.2022705078125,
+      "rms": 0.039684364814362334,
+      "bytes": 116584,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_C3_v2_rr2.wav",
+      "region": "r37",
+      "peak": 0.210693359375,
+      "rms": 0.035866259359442425,
+      "bytes": 185020,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_C3_v3_rr1.wav",
+      "region": "r38",
+      "peak": 0.43438720703125,
+      "rms": 0.07206902853863652,
+      "bytes": 280932,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_C3_v3_rr2.wav",
+      "region": "r39",
+      "peak": 0.438812255859375,
+      "rms": 0.059115860454427564,
+      "bytes": 293568,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D#1_v1_rr1.wav",
+      "region": "r40",
+      "peak": 0.105438232421875,
+      "rms": 0.012770345800233339,
+      "bytes": 224960,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D#1_v1_rr2.wav",
+      "region": "r41",
+      "peak": 0.124053955078125,
+      "rms": 0.01634836745471927,
+      "bytes": 200716,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D#1_v2_rr1.wav",
+      "region": "r42",
+      "peak": 0.146728515625,
+      "rms": 0.018366725546574186,
+      "bytes": 231760,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D#1_v2_rr2.wav",
+      "region": "r43",
+      "peak": 0.154998779296875,
+      "rms": 0.018490141414904293,
+      "bytes": 262668,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D2_v1_rr1.wav",
+      "region": "r44",
+      "peak": 0.038238525390625,
+      "rms": 0.004591294726429793,
+      "bytes": 198688,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D2_v1_rr2.wav",
+      "region": "r45",
+      "peak": 0.044097900390625,
+      "rms": 0.004581377127178348,
+      "bytes": 214420,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D2_v2_rr1.wav",
+      "region": "r46",
+      "peak": 0.087310791015625,
+      "rms": 0.012217447589537392,
+      "bytes": 227660,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D2_v2_rr2.wav",
+      "region": "r47",
+      "peak": 0.110107421875,
+      "rms": 0.011701505000918174,
+      "bytes": 284172,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D2_v3_rr1.wav",
+      "region": "r48",
+      "peak": 0.17010498046875,
+      "rms": 0.026068779569497342,
+      "bytes": 141252,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D2_v3_rr2.wav",
+      "region": "r49",
+      "peak": 0.204620361328125,
+      "rms": 0.02244317326601618,
+      "bytes": 294828,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D4_v1_rr1.wav",
+      "region": "r50",
+      "peak": 0.44732666015625,
+      "rms": 0.05118092209619999,
+      "bytes": 261348,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D4_v1_rr2.wav",
+      "region": "r51",
+      "peak": 0.599212646484375,
+      "rms": 0.07343548313961028,
+      "bytes": 254328,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D4_v2_rr1.wav",
+      "region": "r52",
+      "peak": 0.89849853515625,
+      "rms": 0.10601264643011939,
+      "bytes": 258364,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D4_v2_rr2.wav",
+      "region": "r53",
+      "peak": 0.924346923828125,
+      "rms": 0.10256652973026929,
+      "bytes": 299504,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D4_v3_rr1.wav",
+      "region": "r54",
+      "peak": 0.856964111328125,
+      "rms": 0.12415847776540313,
+      "bytes": 206752,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_D4_v3_rr2.wav",
+      "excluded": "source reaches full scale",
+      "count": 3
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F2_v1_rr1.wav",
+      "region": "r56",
+      "peak": 0.0626220703125,
+      "rms": 0.00711041917673544,
+      "bytes": 301428,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F2_v1_rr2.wav",
+      "region": "r57",
+      "peak": 0.065521240234375,
+      "rms": 0.008322712260840474,
+      "bytes": 185692,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F2_v2_rr1.wav",
+      "region": "r58",
+      "peak": 0.13037109375,
+      "rms": 0.020109499324431544,
+      "bytes": 203892,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F2_v2_rr2.wav",
+      "region": "r59",
+      "peak": 0.1600341796875,
+      "rms": 0.022249837487364563,
+      "bytes": 271464,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F2_v3_rr1.wav",
+      "region": "r60",
+      "peak": 0.325347900390625,
+      "rms": 0.040613428270511974,
+      "bytes": 302936,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F2_v3_rr2.wav",
+      "region": "r61",
+      "peak": 0.33001708984375,
+      "rms": 0.04761740776758943,
+      "bytes": 220860,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F4_v1_rr1.wav",
+      "region": "r62",
+      "peak": 0.6475830078125,
+      "rms": 0.09538403034907113,
+      "bytes": 258680,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F4_v1_rr2.wav",
+      "region": "r63",
+      "peak": 0.65679931640625,
+      "rms": 0.0738256052779815,
+      "bytes": 275956,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F4_v2_rr1.wav",
+      "region": "r64",
+      "peak": 0.938018798828125,
+      "rms": 0.1750997369260983,
+      "bytes": 155352,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F4_v2_rr2.wav",
+      "excluded": "source reaches full scale",
+      "count": 4
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_F4_v3_rr1.wav",
+      "excluded": "source reaches full scale",
+      "count": 226
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_G1_v1_rr1.wav",
+      "region": "r67",
+      "peak": 0.077239990234375,
+      "rms": 0.00660861493866122,
+      "bytes": 248164,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_G1_v1_rr2.wav",
+      "region": "r68",
+      "peak": 0.088104248046875,
+      "rms": 0.008244727977094652,
+      "bytes": 266484,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_G1_v2_rr1.wav",
+      "region": "r69",
+      "peak": 0.1553955078125,
+      "rms": 0.01676205803362111,
+      "bytes": 203244,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/stac/MOHorn_stac_G1_v2_rr2.wav",
+      "region": "r70",
+      "peak": 0.18939208984375,
+      "rms": 0.024329853149379695,
+      "bytes": 185444,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_A#1_v1_1.wav",
+      "region": "r71",
+      "peak": 0.0369873046875,
+      "rms": 0.003758231749751636,
+      "bytes": 2417592,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_A#1_v2_1.wav",
+      "region": "r72",
+      "peak": 0.0352783203125,
+      "rms": 0.00601222935164969,
+      "bytes": 2740036,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_A#1_v3_1.wav",
+      "region": "r73",
+      "peak": 0.084075927734375,
+      "rms": 0.019669514023239975,
+      "bytes": 1829064,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_A0_v1_1.wav",
+      "region": "r74",
+      "peak": 0.092620849609375,
+      "rms": 0.024577148608497846,
+      "bytes": 947196,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_A2_v1_1.wav",
+      "region": "r75",
+      "peak": 0.073822021484375,
+      "rms": 0.015384063329144196,
+      "bytes": 2672192,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_A2_v2_1.wav",
+      "region": "r76",
+      "peak": 0.126708984375,
+      "rms": 0.04826623141745771,
+      "bytes": 2542000,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_A2_v3_1.wav",
+      "region": "r77",
+      "peak": 0.284515380859375,
+      "rms": 0.06968219156253938,
+      "bytes": 1305440,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_C1_v1_1.wav",
+      "region": "r78",
+      "peak": 0.080963134765625,
+      "rms": 0.019725566759193736,
+      "bytes": 1093856,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_C1_v2_1.wav",
+      "region": "r79",
+      "peak": 0.13031005859375,
+      "rms": 0.03062838484088755,
+      "bytes": 807756,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_C1_v3_1.wav",
+      "region": "r80",
+      "peak": 0.166351318359375,
+      "rms": 0.038525600259235813,
+      "bytes": 704216,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_C3_v1_1.wav",
+      "region": "r81",
+      "peak": 0.075103759765625,
+      "rms": 0.014499348930697124,
+      "bytes": 2519448,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_C3_v2_1.wav",
+      "region": "r82",
+      "peak": 0.110565185546875,
+      "rms": 0.03867135482878014,
+      "bytes": 2240888,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_C3_v3_1.wav",
+      "region": "r83",
+      "peak": 0.1490478515625,
+      "rms": 0.05771830149636402,
+      "bytes": 2114316,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_C3_v4_1.wav",
+      "region": "r84",
+      "peak": 0.271636962890625,
+      "rms": 0.11362128670958634,
+      "bytes": 1761688,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_D#1_v1_1.wav",
+      "region": "r85",
+      "peak": 0.0738525390625,
+      "rms": 0.01668024883791562,
+      "bytes": 1425196,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_D#1_v2_1.wav",
+      "region": "r86",
+      "peak": 0.17059326171875,
+      "rms": 0.043520894854469534,
+      "bytes": 970468,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_D#1_v3_1.wav",
+      "region": "r87",
+      "peak": 0.23968505859375,
+      "rms": 0.05949152068523723,
+      "bytes": 927292,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_D2_v1_1.wav",
+      "region": "r88",
+      "peak": 0.014312744140625,
+      "rms": 0.0029803672578319683,
+      "bytes": 2500360,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_D2_v2_1.wav",
+      "region": "r89",
+      "peak": 0.03826904296875,
+      "rms": 0.012732154004046689,
+      "bytes": 2583372,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_D2_v3_1.wav",
+      "region": "r90",
+      "peak": 0.13800048828125,
+      "rms": 0.04411378252625514,
+      "bytes": 1746204,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_D2_v4_1.wav",
+      "region": "r91",
+      "peak": 0.293121337890625,
+      "rms": 0.07206024210005925,
+      "bytes": 1166236,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_D4_v1_1.wav",
+      "region": "r92",
+      "peak": 0.380523681640625,
+      "rms": 0.11708981176812915,
+      "bytes": 1445100,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_F2_v1_1.wav",
+      "region": "r93",
+      "peak": 0.035125732421875,
+      "rms": 0.006080735735866065,
+      "bytes": 2163124,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_F2_v2_1.wav",
+      "region": "r94",
+      "peak": 0.065521240234375,
+      "rms": 0.014436834362402094,
+      "bytes": 2558276,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_F2_v3_1.wav",
+      "region": "r95",
+      "peak": 0.1690673828125,
+      "rms": 0.05418197798619745,
+      "bytes": 1692688,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_F4_v1_1.wav",
+      "region": "r96",
+      "peak": 0.28009033203125,
+      "rms": 0.12084154692060382,
+      "bytes": 1477536,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_G1_v1_1.wav",
+      "region": "r97",
+      "peak": 0.063385009765625,
+      "rms": 0.005568620829238842,
+      "bytes": 2038728,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_G1_v2_1.wav",
+      "region": "r98",
+      "peak": 0.12579345703125,
+      "rms": 0.020210397295229984,
+      "bytes": 1300556,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Brass/F Horn/sus/MOHorn_sus_G1_v3_1.wav",
+      "region": "r99",
+      "peak": 0.20404052734375,
+      "rms": 0.04408894648624292,
+      "bytes": 941656,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 2,
+      "conversion": "none"
+    }
+  ]
+}
+

@@ -1,0 +1,9 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {INSTRUMENTS,inst} from '../app/src/main/assets/www/js/instruments.js';
+import {presetsFor,TONE_KEYS} from '../app/src/main/assets/www/js/daw/ambiances.js';
+import {EFFECTS} from '../app/src/main/assets/www/js/fxrack.js';
+test('rock presets contain valid tone/effect parameters on every built-in instrument',()=>{for(const I of INSTRUMENTS){const list=presetsFor(I.id),rock=list.filter(p=>p.amb==='rock');assert.equal(rock.length,8,I.id);assert.equal(new Set(rock.map(p=>p.id)).size,8,I.id);assert.ok(rock.every(p=>!list.some(q=>q.amb!=='rock'&&q.id===p.id)),I.id);for(const p of rock){for(const [k,v]of Object.entries(p.tone)){const m=TONE_KEYS[k];assert.ok(m&&Number.isFinite(v)&&v>=m.min&&v<=m.max,I.id+' '+p.id+' '+k);}for(const f of p.ax.fx){assert.ok(EFFECTS[f.type]);for(const [k,v]of Object.entries(f.params)){const m=EFFECTS[f.type].params[k];assert.ok(m,f.type+' '+k);if(m.options)assert.ok(m.options.includes(v));else assert.ok(Number.isFinite(v)&&v>=m.min&&v<=m.max,f.type+' '+k);}}}}});
+test('guitars receive amplification while bass and drums preserve their low end and dry rhythm',()=>{for(const p of presetsFor('guitelec').filter(p=>p.amb==='rock'))assert.ok(p.ax.fx.some(f=>f.type==='amp'));for(const id of ['basselec','batterie'])for(const p of presetsFor(id).filter(p=>p.amb==='rock'))assert.ok(p.ax.fx.every(f=>!['amp','echo','chorus'].includes(f.type)));});
+test('editing a returned preset never mutates another instrument or later selection',()=>{const first=presetsFor('guitelec').find(p=>p.id==='rock_classic');first.ax.fx[0].params.gain=99;first.tone.high=99;const next=presetsFor('guitelec').find(p=>p.id==='rock_classic');assert.notEqual(next.ax.fx[0].params.gain,99);assert.notEqual(next.tone.high,99);});
+
+

@@ -1,0 +1,5 @@
+import {liveMacros,liveTargets,liveState} from './live-model.js';
+// Routing only: source positions and effects remain untouched.
+export function readyToPlay(I,m,track){const ts=liveTargets(I,m),macros=liveMacros(I,ts),source=ts.filter(c=>c.id[0]!=='$'),expression=macros.expression,cc1=source.filter(c=>c.cc===1),cc11=source.filter(c=>c.cc===11),routes={};if(!cc1.length&&!I.unsupportedCC?.includes(1))routes[1]=macros.nuance||expression;if(!cc11.length&&!I.unsupportedCC?.includes(11))routes[11]=expression;const axes={x:macros.x||macros.nuance||macros.timbre||'$velocity',y:macros.y||expression};if(axes.x===axes.y)axes.x='$velocity';return{expression,routes,axes,description:[cc1.length?'CC1 → '+cc1.map(c=>c.label).join(' + '):routes[1]?'CC1 → '+ts.find(c=>c.id===routes[1]).label:'CC1 auteur non traduit : aucune substitution',cc11.length?'CC11 → '+cc11.map(c=>c.label).join(' + '):routes[11]?'CC11 → '+ts.find(c=>c.id===routes[11]).label:'CC11 auteur non traduit : aucune substitution'],sourceValuesChanged:false,plainGain:expression==='$gain',custom:!!Object.keys(liveState(track||{inst:I.id}).routes||{}).length};}
+
+

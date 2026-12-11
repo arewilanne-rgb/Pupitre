@@ -1,0 +1,11 @@
+{"holes":{},"rendered":[{"id":"pr_horn","lo":63,"hi":71,"art":null,"silent":[],"level":-28.033335853738603},{"id":"pr_horn","lo":63,"hi":71,"art":"stac","silent":[],"level":-30.57517520334567},{"id":"pr_piano","lo":27,"hi":45,"art":null,"silent":[],"level":-38.641055296084026},{"id":"pr_piano","lo":87,"hi":105,"art":null,"silent":[],"level":-56.36793593994396},{"id":"pr_flute","lo":58,"hi":66,"art":"stac","silent":[],"level":-42.351469345544544}],"lv":{"vln1":-24.548431098052575,"pr_violins":-27.302376673381016,"cor":-27.895812861407414,"pr_horn":-29.166947702393248,"vc":-23.746759076941974,"pr_cellos":-24.493233423104385}}
+PASS sélection Présence : une prise pour chaque note de chaque tessiture — {}
+PASS pr_horn tenu 63–71 : aucune note muette au rendu
+PASS pr_horn stac 63–71 : aucune note muette au rendu
+PASS pr_piano tenu 27–45 : aucune note muette au rendu
+PASS pr_piano tenu 87–105 : aucune note muette au rendu
+PASS pr_flute stac 58–66 : aucune note muette au rendu
+PASS violons natifs au niveau des violons intégrés (-2.8 dB ; cor -1.3, violoncelles -0.7)
+OK
+
+

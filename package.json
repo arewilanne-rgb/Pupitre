@@ -1,0 +1,9 @@
+{
+  "name": "pupitre-cinematic",
+  "version": "3.29.42",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  }
+}

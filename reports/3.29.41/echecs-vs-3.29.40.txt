@@ -1,0 +1,7 @@
+Balayage parallèle (4 à la fois) : 61 échecs contre 63 en 3.29.40.
+Réussissent désormais : author-32924-browser, autoprep-32630-browser, bank-manager-3280-browser, fidelity-32916-browser, live-real-32920-browser.
+Nouveaux échecs sous charge : external-browser, fidelity-ui-32916, speaker-32922-browser — tous trois réussissent lancés seuls (code 0), donc échecs de minutage liés à la charge, sans rapport avec les changements (sélection des prises, niveau des violons natifs).
+Nouveau test : silent-notes-32941-browser réussi ; avec le www de 3.29.40, ses 7 contrôles échouent.
+Tests Node : 241 réussis ; 4 échecs de quality-356 dus aux WAV tiers absents de tests/fixtures/mark (identiques avant).
+
+

@@ -1,0 +1,148 @@
+[
+  {
+    "source": "429671",
+    "originalWavSHA256": "5a903893b48e419b499f7ea36ef3195c4d73b97ba66029fcf971cdcc9ea2e4b7",
+    "pcmSHA256": "96f5c41fcabbbecd076364c0f9391dca0d7ce045204f9abd0e7f781bbc0b52a3",
+    "frames": 208896,
+    "sampleRate": 44100,
+    "bitDepth": 16,
+    "channels": 1,
+    "peak": 0.891204833984375,
+    "rms": 0.24086628610144553,
+    "conversion": {
+      "region": "r0",
+      "originalBytes": 417870,
+      "containerBytes": 225629,
+      "frames": 208896,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 1,
+      "pcmSHA256": "96f5c41fcabbbecd076364c0f9391dca0d7ce045204f9abd0e7f781bbc0b52a3",
+      "originalSHA256": "5a903893b48e419b499f7ea36ef3195c4d73b97ba66029fcf971cdcc9ea2e4b7",
+      "blocks": 5,
+      "decodedPCMBinaryEqual": true
+    },
+    "noteZones": [
+      [
+        69,
+        0.08,
+        0.68
+      ],
+      [
+        71,
+        0.83,
+        1.76
+      ],
+      [
+        74,
+        2.52,
+        2.85
+      ],
+      [
+        76,
+        3.04,
+        4.45
+      ]
+    ],
+    "pairs": [
+      [
+        69,
+        71,
+        0.775,
+        0.83,
+        1.76
+      ],
+      [
+        74,
+        76,
+        2.99,
+        3.04,
+        4.45
+      ]
+    ],
+    "changes": "No destructive edits: original PCM encoded losslessly once; offset/end and tuning are playback parameters. Original recording format matches published source specifications; exact equality with Freesound original not independently verified."
+  },
+  {
+    "source": "242160",
+    "originalWavSHA256": "bb599d2e408717473bba3a7dcb11391fdadc6ca0352c3ade1327507fd49dc5c3",
+    "pcmSHA256": "abbabd6c0a7f9de2c85722bfdf40861fd70f88e3cf9a53e455840aa77a9ec44b",
+    "frames": 374079,
+    "sampleRate": 44100,
+    "bitDepth": 16,
+    "channels": 1,
+    "peak": 0.413482666015625,
+    "rms": 0.07557749519985,
+    "conversion": {
+      "region": "r0",
+      "originalBytes": 748236,
+      "containerBytes": 410400,
+      "frames": 374079,
+      "sampleRate": 44100,
+      "bitDepth": 16,
+      "channels": 1,
+      "pcmSHA256": "abbabd6c0a7f9de2c85722bfdf40861fd70f88e3cf9a53e455840aa77a9ec44b",
+      "originalSHA256": "bb599d2e408717473bba3a7dcb11391fdadc6ca0352c3ade1327507fd49dc5c3",
+      "blocks": 9,
+      "decodedPCMBinaryEqual": true
+    },
+    "noteZones": [
+      [
+        64,
+        6.04,
+        8.02
+      ],
+      [
+        65,
+        0.17,
+        0.55
+      ],
+      [
+        67,
+        0.73,
+        1.05
+      ],
+      [
+        68,
+        3.72,
+        4.48
+      ],
+      [
+        69,
+        1.86,
+        2.82
+      ]
+    ],
+    "pairs": [
+      [
+        65,
+        67,
+        0.655,
+        0.73,
+        1.05
+      ],
+      [
+        67,
+        65,
+        1.155,
+        1.23,
+        1.59
+      ],
+      [
+        69,
+        68,
+        3.59,
+        3.72,
+        4.48
+      ],
+      [
+        65,
+        64,
+        5.91,
+        6.04,
+        8.02
+      ]
+    ],
+    "changes": "No destructive edits: original PCM encoded losslessly once; offset/end and tuning are playback parameters. Original recording format matches published source specifications; exact equality with Freesound original not independently verified."
+  }
+]
+

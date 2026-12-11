@@ -1,0 +1,5 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {readFile} from 'node:fs/promises';import {parseSf2} from '../app/src/main/assets/www/js/sf2.js';import {mergeControllerTake} from '../app/src/main/assets/www/js/daw/controller-recording.js';
+test('SF2 sm24 lower bits survive extraction',async()=>{const b=await readFile(new URL('./fixtures/sine24.sf2',import.meta.url)),ab=b.buffer.slice(b.byteOffset,b.byteOffset+b.byteLength),sf=parseSf2(ab),r=sf.regions(0)[0],wav=new Uint8Array(sf.wave(r));assert.equal(r.bitDepth,24);for(let i=0;i<r.endSample-r.startSample;i++)assert.equal(wav[44+i*3],(i+r.startSample)%251);});
+test('controller take preserves previous level until first touch and removes repeated timestamps',()=>{const t={id:'t'};mergeControllerTake(t,[{trackId:'t',param:'expr',b:8,v:.4},{trackId:'t',param:'expr',b:8.001,v:.6}]);assert.equal(t.auto.expr.length,2);assert.equal(t.auto.expr[0].v,1);assert.equal(t.auto.expr[1].v,.6);assert.ok(t.auto.expr[0].b>7.9);});
+
+

@@ -1,0 +1,3123 @@
+{
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "files": [
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e1fec71b531697030215d70a51889260324a225",
+      "size": 763418,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3e1fec71b531697030215d70a51889260324a225",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_A2_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f0d3adf6cad8227f6c340d71a9b5597dfa6f319",
+      "size": 714926,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2f0d3adf6cad8227f6c340d71a9b5597dfa6f319",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_A2_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72e0f0d5d328ff59c7b0227a451c1a226b892265",
+      "size": 748484,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/72e0f0d5d328ff59c7b0227a451c1a226b892265",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_A2_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa1956ce30140cf95d335c16a5d8986b53751c8e",
+      "size": 757718,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fa1956ce30140cf95d335c16a5d8986b53751c8e",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a77d940699042d211e6e329d2331d95ca76842c8",
+      "size": 890366,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a77d940699042d211e6e329d2331d95ca76842c8",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_B1_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ac3786f8de7fa92086cf2620d4acf0be60c0ae9",
+      "size": 1005728,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2ac3786f8de7fa92086cf2620d4acf0be60c0ae9",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_B1_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a241c20bb2cb76be13837019363537e85851f40",
+      "size": 1058144,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4a241c20bb2cb76be13837019363537e85851f40",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_B1_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7792131afbc5bdc2e2e85ca070954a72239ef523",
+      "size": 851390,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7792131afbc5bdc2e2e85ca070954a72239ef523",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_B3_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9beeb61bac3f90a6031fc44df73203dca0128518",
+      "size": 637034,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9beeb61bac3f90a6031fc44df73203dca0128518",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_B3_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2336fd8d3a7f7d9267b0ec5124d6b7c2295522f",
+      "size": 462368,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c2336fd8d3a7f7d9267b0ec5124d6b7c2295522f",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_B3_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37e30848e2c86eeb1a7fd6f704fc33b23c4afa4b",
+      "size": 528038,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/37e30848e2c86eeb1a7fd6f704fc33b23c4afa4b",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_B3_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "344e9c73227fb784fa182a14ad266c4ba9bf5398",
+      "size": 498176,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/344e9c73227fb784fa182a14ad266c4ba9bf5398",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c075a85b166054bbb9d1f900393a76f05f10a8b1",
+      "size": 829634,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c075a85b166054bbb9d1f900393a76f05f10a8b1",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_C1_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab41bf7563e84434f5babc50dda270e92fdb89d2",
+      "size": 858296,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ab41bf7563e84434f5babc50dda270e92fdb89d2",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_C1_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e863415fcc1daf43bb56c7ad2990774f66c1cb98",
+      "size": 981176,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e863415fcc1daf43bb56c7ad2990774f66c1cb98",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_C1_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6030389c8d46bdbfdcb9954de2db56972743873",
+      "size": 886544,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a6030389c8d46bdbfdcb9954de2db56972743873",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_C3_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e8a8a7eadd8ea2b5f009f70fd4b1c2e325ec137",
+      "size": 704396,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0e8a8a7eadd8ea2b5f009f70fd4b1c2e325ec137",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_C3_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5f02b7ab2afbf1825bfef67c4b24516fa2136c0c",
+      "size": 668192,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5f02b7ab2afbf1825bfef67c4b24516fa2136c0c",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_C3_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0a21bf7abdff541715f3c49df50ca0a3b5ef0f7",
+      "size": 762122,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a0a21bf7abdff541715f3c49df50ca0a3b5ef0f7",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_C3_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f4fb38d9ece8c7ce5f2176b184c7695ff715540",
+      "size": 717008,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0f4fb38d9ece8c7ce5f2176b184c7695ff715540",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "602ef076ef3e60774a7a9d99450fbceaa7f4d24b",
+      "size": 723014,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/602ef076ef3e60774a7a9d99450fbceaa7f4d24b",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_D2_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "896b65e4cff10b895f49ecf50d3eb12bde14f341",
+      "size": 769676,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/896b65e4cff10b895f49ecf50d3eb12bde14f341",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_D2_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55891f1ec98c1742b27e0b7565c0ef2f027e9bbc",
+      "size": 770222,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/55891f1ec98c1742b27e0b7565c0ef2f027e9bbc",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_D2_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15d9901c6962456d98fa7e435e485df07bd39e3e",
+      "size": 686930,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/15d9901c6962456d98fa7e435e485df07bd39e3e",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_D4_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d431933dfc477cab274a7ba5e17bbad5ab68f768",
+      "size": 246806,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d431933dfc477cab274a7ba5e17bbad5ab68f768",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_D4_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f45b6a4eff699b0104c9ad0461f1cb493f93926",
+      "size": 443942,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1f45b6a4eff699b0104c9ad0461f1cb493f93926",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_D4_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8b97e0669415235b2d28ed65f247430264cc847",
+      "size": 345608,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d8b97e0669415235b2d28ed65f247430264cc847",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_D4_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4e580cdb994d107d7cc292e0c69e4cc7d7556b4",
+      "size": 264272,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c4e580cdb994d107d7cc292e0c69e4cc7d7556b4",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_E1_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9678586affff8ef2973ef9da03259ba0132d1b67",
+      "size": 842720,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9678586affff8ef2973ef9da03259ba0132d1b67",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_E1_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a4a5b9bd741c22fbd2646eed0bf48f839c8445d",
+      "size": 688292,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9a4a5b9bd741c22fbd2646eed0bf48f839c8445d",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_E1_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e8f2ebee318b74e00763e877c7da474511e3341",
+      "size": 826130,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7e8f2ebee318b74e00763e877c7da474511e3341",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_E1_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0031262b33fb7a612eab5f7e42b7737600275eca",
+      "size": 1005260,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0031262b33fb7a612eab5f7e42b7737600275eca",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_E3_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e25e4b7b69df776d59a8e66ce3c3203f02ca3b59",
+      "size": 512792,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e25e4b7b69df776d59a8e66ce3c3203f02ca3b59",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_E3_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a24e7e2f05f7aa3073c8ef0f641eadf33a1f7fed",
+      "size": 550814,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a24e7e2f05f7aa3073c8ef0f641eadf33a1f7fed",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_E3_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81e7e715c82c068767246b948aa5720bdacd61ba",
+      "size": 613436,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/81e7e715c82c068767246b948aa5720bdacd61ba",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_E3_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3079bc3db63fa205a7e7beef171611877d1abc8b",
+      "size": 642656,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3079bc3db63fa205a7e7beef171611877d1abc8b",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65b06f53a4d2c449f38b30a22aeea6bf1ce814af",
+      "size": 662600,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/65b06f53a4d2c449f38b30a22aeea6bf1ce814af",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_F2_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69b5bd25c32e439c69df8ce0623d767bcc98fd08",
+      "size": 446198,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/69b5bd25c32e439c69df8ce0623d767bcc98fd08",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_F2_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20c6e50e4f6e6d4e677a66989de22ebe44af9707",
+      "size": 479312,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/20c6e50e4f6e6d4e677a66989de22ebe44af9707",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_F2_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d172b1efd4ed288c0be128c1360583756a5d04bd",
+      "size": 537716,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d172b1efd4ed288c0be128c1360583756a5d04bd",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_F4_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "24895de3e0d59db4ba2f2905777d1d4cb1f3242f",
+      "size": 231038,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/24895de3e0d59db4ba2f2905777d1d4cb1f3242f",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_F4_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ece05cdbcb43e57d592e819806fe323395b68666",
+      "size": 241640,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ece05cdbcb43e57d592e819806fe323395b68666",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_F4_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a5d41fbab07b45e1c15f8332ad3a9be98d9087c",
+      "size": 267632,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5a5d41fbab07b45e1c15f8332ad3a9be98d9087c",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_F4_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3103fe64aa82efa50834f8060e6f869c70e74786",
+      "size": 346466,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3103fe64aa82efa50834f8060e6f869c70e74786",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a2e62d4053cf9d0260ededbe1b97b1963cdd1e0",
+      "size": 852008,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7a2e62d4053cf9d0260ededbe1b97b1963cdd1e0",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_G1_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f424612f211f3360db750f4f1cbd5c7c25b6812",
+      "size": 718130,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1f424612f211f3360db750f4f1cbd5c7c25b6812",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_G1_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e6b7510899020e0deffdf7cd84ebc207057ec27",
+      "size": 884180,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9e6b7510899020e0deffdf7cd84ebc207057ec27",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_G1_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc1935483eda7148f8db4cc3b62d0f6dce23a4d6",
+      "size": 977798,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/dc1935483eda7148f8db4cc3b62d0f6dce23a4d6",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_G3_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e51a603e5395b476a41ebdcf91e2b6902fe5bfd",
+      "size": 746396,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3e51a603e5395b476a41ebdcf91e2b6902fe5bfd",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_G3_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11b3dbf3c78e4ba6138d74a7001731d26f448a65",
+      "size": 719588,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/11b3dbf3c78e4ba6138d74a7001731d26f448a65",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_G3_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2aee48b5212697b6c897260d25c3ad31f6b8e8aa",
+      "size": 720596,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2aee48b5212697b6c897260d25c3ad31f6b8e8aa",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/pizzT/pizzT_G3_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b9ff26a22c79a87e0967bea0a871c9c4dfd12b69",
+      "size": 762104,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b9ff26a22c79a87e0967bea0a871c9c4dfd12b69",
+      "art": "pizz"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_A2_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01ed4d069a05a5077d0744c08db9af7c152702a6",
+      "size": 421418,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/01ed4d069a05a5077d0744c08db9af7c152702a6",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_A2_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ab7f2a2748a9c2c5544339393e04e2a15a12405",
+      "size": 356546,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5ab7f2a2748a9c2c5544339393e04e2a15a12405",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_A2_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6023bf05728d62289c152b3deb52f0e194dbf146",
+      "size": 893588,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6023bf05728d62289c152b3deb52f0e194dbf146",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_A2_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cf453f636aec69acaf3a67540560a6fb1b3a0c3",
+      "size": 871292,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6cf453f636aec69acaf3a67540560a6fb1b3a0c3",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_B1_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdecb0155c8203ab685159463ed1bd64f853e98f",
+      "size": 460220,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fdecb0155c8203ab685159463ed1bd64f853e98f",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_B1_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e4aec99a9c0d7ae0304e9074f9892fd038c28e1",
+      "size": 503720,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6e4aec99a9c0d7ae0304e9074f9892fd038c28e1",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_B1_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ea6d7230a2c6c29cd6750c9ff3357edb6621ee5",
+      "size": 476396,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7ea6d7230a2c6c29cd6750c9ff3357edb6621ee5",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_B1_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e68292dfe615f66e42cb2da40486beec4675e80",
+      "size": 527474,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3e68292dfe615f66e42cb2da40486beec4675e80",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_B3_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ad1734300412278953e53b4003cb46c6dd2c81c",
+      "size": 404822,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5ad1734300412278953e53b4003cb46c6dd2c81c",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_B3_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5710589c9a29deb66f170d97893bca670c34ab0",
+      "size": 368342,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/c5710589c9a29deb66f170d97893bca670c34ab0",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_B3_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15154d7fc1daef5b3a64ae37fe131a07c0264d92",
+      "size": 606824,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/15154d7fc1daef5b3a64ae37fe131a07c0264d92",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_B3_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aee9180f6955adcbb3a616772a53ef898824cb81",
+      "size": 595766,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/aee9180f6955adcbb3a616772a53ef898824cb81",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_C1_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a4fa67a26dd26715083cfd79967695edac31e06",
+      "size": 825956,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6a4fa67a26dd26715083cfd79967695edac31e06",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_C1_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a586d8c0a6238a46b5d349316add9f2a02c03e9",
+      "size": 851288,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4a586d8c0a6238a46b5d349316add9f2a02c03e9",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_C1_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a8bd5d4e51a6c38c7ce1949cd1b50850eecb51e6",
+      "size": 853964,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a8bd5d4e51a6c38c7ce1949cd1b50850eecb51e6",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_C1_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ac53906d49989bb98b5c0deb549e1f2c33c9dea",
+      "size": 926798,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4ac53906d49989bb98b5c0deb549e1f2c33c9dea",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_C3_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cc9f933429d125d89238c28baa48ff64819563d0",
+      "size": 399308,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/cc9f933429d125d89238c28baa48ff64819563d0",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_C3_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2ca393681c67a3f8de9a6a332ae253396f50350",
+      "size": 443348,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d2ca393681c67a3f8de9a6a332ae253396f50350",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_C3_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44110289cbce539a41aabc50f6d48a665f563198",
+      "size": 536360,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/44110289cbce539a41aabc50f6d48a665f563198",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_C3_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca63b74ef7bff88e4ed632f6032ead210f562079",
+      "size": 764744,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ca63b74ef7bff88e4ed632f6032ead210f562079",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_D2_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5424a07cdfa0213020f9d9b042baf25adca8e93",
+      "size": 394016,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d5424a07cdfa0213020f9d9b042baf25adca8e93",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_D2_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2257d013d9bef0761c28418069e69a95b7601486",
+      "size": 371936,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2257d013d9bef0761c28418069e69a95b7601486",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_D2_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "feaa6ecee38e4b5dd478aaf88c2cb1264cc45c4c",
+      "size": 896108,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/feaa6ecee38e4b5dd478aaf88c2cb1264cc45c4c",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_D2_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7566f8e267570edcdcf2e1b8069b4e30baaef610",
+      "size": 783068,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7566f8e267570edcdcf2e1b8069b4e30baaef610",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_D4_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce1cadfcdfe3929b5990b51f3b5afa446d5c3df6",
+      "size": 344240,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ce1cadfcdfe3929b5990b51f3b5afa446d5c3df6",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_D4_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f75159a874b88ba43971ccea9acd9ee61859faf6",
+      "size": 410558,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f75159a874b88ba43971ccea9acd9ee61859faf6",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_D4_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5eb423d25f48568b93920bc173d1c46b14c59be",
+      "size": 437876,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d5eb423d25f48568b93920bc173d1c46b14c59be",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_D4_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3de3959626e350483ab308ee73d1e522bf3cc619",
+      "size": 401546,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3de3959626e350483ab308ee73d1e522bf3cc619",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_E1_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f0d96a12f2113b45e8d0233f6b46cb8a6990098",
+      "size": 302264,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3f0d96a12f2113b45e8d0233f6b46cb8a6990098",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_E1_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f03bd7f7287388076a058a48db359dc527c94497",
+      "size": 359180,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f03bd7f7287388076a058a48db359dc527c94497",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_E1_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d40bd22e27a51218e404019a2b5920529cb2015",
+      "size": 459140,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9d40bd22e27a51218e404019a2b5920529cb2015",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_E1_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa826bae797c1c9b5a4191859fd65321c93949c0",
+      "size": 494612,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/aa826bae797c1c9b5a4191859fd65321c93949c0",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_E3_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d3a8ed35407f94b2681cb63edb88bb54ffef3c7",
+      "size": 358880,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4d3a8ed35407f94b2681cb63edb88bb54ffef3c7",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_E3_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74f6d2222e5e0a673852d22c34c70f15c84d785f",
+      "size": 309428,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/74f6d2222e5e0a673852d22c34c70f15c84d785f",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_E3_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd37800c131511727ba9f633b14e3d6ddd9bd472",
+      "size": 480080,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fd37800c131511727ba9f633b14e3d6ddd9bd472",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_E3_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8053f186261fb4247bdc5932c9cc932ca01ab7af",
+      "size": 600680,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8053f186261fb4247bdc5932c9cc932ca01ab7af",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_F2_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e2f2654ecdedcf68f9c1b87985025fac5443a9d",
+      "size": 286550,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/0e2f2654ecdedcf68f9c1b87985025fac5443a9d",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_F2_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3a928c5183452964d7924dce232e30d671354f5",
+      "size": 297674,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b3a928c5183452964d7924dce232e30d671354f5",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_F2_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c0258c27207d83e8f932c732c74534b077e3c08",
+      "size": 339830,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3c0258c27207d83e8f932c732c74534b077e3c08",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_F2_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a383e1f075923e4452286f07b4c1a2aae7b9a0b7",
+      "size": 399308,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a383e1f075923e4452286f07b4c1a2aae7b9a0b7",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_F4_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "495455b4beaceb03b3b6a82581dbba80e1f55084",
+      "size": 207674,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/495455b4beaceb03b3b6a82581dbba80e1f55084",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_F4_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48cd5dc529137258bb24ddce10830aac476c5168",
+      "size": 233954,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/48cd5dc529137258bb24ddce10830aac476c5168",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_F4_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a35d1c7ef09388d1e047f89c6410aa8b320a8ef0",
+      "size": 204488,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a35d1c7ef09388d1e047f89c6410aa8b320a8ef0",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_F4_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "109c3ea50bc7d1be36dc9f034aa3f09ca7a121cb",
+      "size": 356792,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/109c3ea50bc7d1be36dc9f034aa3f09ca7a121cb",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_G1_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48331d770d78700e7681f681e99876531a07ce99",
+      "size": 567434,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/48331d770d78700e7681f681e99876531a07ce99",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_G1_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc77aef2b1562bbf2e7cbf7ce886fe94b32647d3",
+      "size": 495434,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/dc77aef2b1562bbf2e7cbf7ce886fe94b32647d3",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_G1_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "373cf1dd9138334460fe9c108e31a3a257d22497",
+      "size": 856028,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/373cf1dd9138334460fe9c108e31a3a257d22497",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_G1_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e09e531c9a46ac44547c6c040dc7073c12e8c3d3",
+      "size": 755624,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e09e531c9a46ac44547c6c040dc7073c12e8c3d3",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_G3_v1_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f206574780f7e1661c050244a36a198de0cff4b4",
+      "size": 359354,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/f206574780f7e1661c050244a36a198de0cff4b4",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_G3_v1_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea163e3f86478b12c06ddab17b9fab7e5845110a",
+      "size": 392348,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ea163e3f86478b12c06ddab17b9fab7e5845110a",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_G3_v2_RR1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6b4769050f1e77567fd60c15d7318e96b5ebbef1",
+      "size": 400208,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6b4769050f1e77567fd60c15d7318e96b5ebbef1",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/spic/spic_G3_v2_RR2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10fb31cd9f4829f11a0e1747dfd8e0dd47dfb81e",
+      "size": 515834,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/10fb31cd9f4829f11a0e1747dfd8e0dd47dfb81e",
+      "art": "stac"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76df6b474aff133b2ac9d96bf2466cb6fd865c72",
+      "size": 2336738,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/76df6b474aff133b2ac9d96bf2466cb6fd865c72",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_A2_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad696c6ad3cbacb37b6d9cf4f26da4a54521e7ce",
+      "size": 3082676,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ad696c6ad3cbacb37b6d9cf4f26da4a54521e7ce",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_B1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b",
+      "size": 2372492,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_B1_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56c81412c60a2b04b8556dfa26a7e0127357c5cb",
+      "size": 3372962,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/56c81412c60a2b04b8556dfa26a7e0127357c5cb",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_B3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16d846690d7c4d385f3cfc8f1fe25873d6bd5b01",
+      "size": 1690082,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/16d846690d7c4d385f3cfc8f1fe25873d6bd5b01",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_B3_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b1685e657db57bd71c979da8c2d9d35d2d0d197",
+      "size": 2865086,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/3b1685e657db57bd71c979da8c2d9d35d2d0d197",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_C1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff87d1ae488d87189f33a0d18550d3bcde012f3d",
+      "size": 2347376,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/ff87d1ae488d87189f33a0d18550d3bcde012f3d",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_C1_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3820a6d57daf9a202a000bff0fa082a3f77acf6",
+      "size": 3335948,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d3820a6d57daf9a202a000bff0fa082a3f77acf6",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73ccb5dc2cc2a07926a1c41aa3c5621b19f420bf",
+      "size": 2444174,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/73ccb5dc2cc2a07926a1c41aa3c5621b19f420bf",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_C3_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a192845091cb8e669c72d3ff4a88eb1c5968e626",
+      "size": 3019394,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a192845091cb8e669c72d3ff4a88eb1c5968e626",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8076f809d4f6a8057f3835e12d22751a25e39252",
+      "size": 2550956,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8076f809d4f6a8057f3835e12d22751a25e39252",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_D2_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fdb46242bb68876ad275b9b8ed10c4b8508b9292",
+      "size": 3291368,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fdb46242bb68876ad275b9b8ed10c4b8508b9292",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_D4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1125afc13def9b43e4612cdcebd11b99fce20cc",
+      "size": 2153228,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e1125afc13def9b43e4612cdcebd11b99fce20cc",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_D4_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9189549dab9d3e0928fc7e42f94c04d66d28c52b",
+      "size": 2801210,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/9189549dab9d3e0928fc7e42f94c04d66d28c52b",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_E1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fcd27d29a8c0d520539cef6aad659bf9006ae730",
+      "size": 2468348,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/fcd27d29a8c0d520539cef6aad659bf9006ae730",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_E1_v1_2.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d5756d400ce67b25c332e04061dd9f32dc89d283",
+      "size": 2439512,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d5756d400ce67b25c332e04061dd9f32dc89d283",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_E1_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "666f0d1ba1a76133c12c9859222c1c7094b613cf",
+      "size": 3080426,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/666f0d1ba1a76133c12c9859222c1c7094b613cf",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_E3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63f4d6df3a25fb95f417b5d45b5f8bf6a11107bf",
+      "size": 2456672,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/63f4d6df3a25fb95f417b5d45b5f8bf6a11107bf",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_E3_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7711cb67795d692b0d732eb8fd234c41d5980f42",
+      "size": 3278270,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7711cb67795d692b0d732eb8fd234c41d5980f42",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_F2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78f52c49ddc8a357657d92b05cd89f15beb6c717",
+      "size": 2186012,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/78f52c49ddc8a357657d92b05cd89f15beb6c717",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_F2_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a384e84a342ab9be12ca55b92c845a3c351b75bf",
+      "size": 3062696,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/a384e84a342ab9be12ca55b92c845a3c351b75bf",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_F4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f39cccecb392eaa0ff4c94e3607dc2294458a30",
+      "size": 1922948,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7f39cccecb392eaa0ff4c94e3607dc2294458a30",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_F4_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "074f12a91124e13ea0e4fb34d9ecbe7279ec0806",
+      "size": 2726342,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/074f12a91124e13ea0e4fb34d9ecbe7279ec0806",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "42a2731d11a4749c3026f0618e21a8c9370c2024",
+      "size": 2161700,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/42a2731d11a4749c3026f0618e21a8c9370c2024",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_G1_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35971538059e18b8f38cdc556630967777a0a0d5",
+      "size": 3370496,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/35971538059e18b8f38cdc556630967777a0a0d5",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_G3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7880157fbb8e57fb0b7a694b8569701bc0d942ea",
+      "size": 2431598,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7880157fbb8e57fb0b7a694b8569701bc0d942ea",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/susvib/susvib_G3_v3_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "732d0c80596fdfc593f55b5a24f65c07cd3191cd",
+      "size": 3335768,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/732d0c80596fdfc593f55b5a24f65c07cd3191cd",
+      "art": "sus"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_A2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01ce1406581e223d03d177428cc71f8d5dc29182",
+      "size": 1999418,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/01ce1406581e223d03d177428cc71f8d5dc29182",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_A2_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3cd3fa75e3e3c811dd961e7d76886a4713c7f62",
+      "size": 2492954,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/b3cd3fa75e3e3c811dd961e7d76886a4713c7f62",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_B1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2db14b5e140812631f237e00a0bd4aacdcff43b1",
+      "size": 2057552,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/2db14b5e140812631f237e00a0bd4aacdcff43b1",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_B2_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ba6739037b2536455aa1e4209ced38c5fe12f09",
+      "size": 1816706,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8ba6739037b2536455aa1e4209ced38c5fe12f09",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_B3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cc90cd06bed0a3070eed294bc02084e436c453b",
+      "size": 2086118,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8cc90cd06bed0a3070eed294bc02084e436c453b",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_B3_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1a20c03fbf3a28d806683ba439e6917235a062bd",
+      "size": 2201306,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1a20c03fbf3a28d806683ba439e6917235a062bd",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_C1_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8141e6a8454370af624f9de17168e212e9437a45",
+      "size": 2770772,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8141e6a8454370af624f9de17168e212e9437a45",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_C3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83115162183b6ad0de0d61436725178876ee884d",
+      "size": 2166440,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/83115162183b6ad0de0d61436725178876ee884d",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_C3_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8963b914a975e7ace7b8778e95d228183a716202",
+      "size": 2155298,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/8963b914a975e7ace7b8778e95d228183a716202",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_D2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5ea16cf0e585b17de9a6091ecd10cbc3ef30f63a",
+      "size": 1837130,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5ea16cf0e585b17de9a6091ecd10cbc3ef30f63a",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_D2_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ecbe9a4436e2e523dd33a17417370c3d4aee1c4",
+      "size": 2194472,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/6ecbe9a4436e2e523dd33a17417370c3d4aee1c4",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_D4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d0e303b7e23498e25c325853bb35dfd489b46785",
+      "size": 1747856,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d0e303b7e23498e25c325853bb35dfd489b46785",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_D4_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e0ee3f7543a7ddf7327b5eb07e8984be90d45bf",
+      "size": 1877174,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7e0ee3f7543a7ddf7327b5eb07e8984be90d45bf",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_E1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f0b0e37586cc963551ba7184f52e7167a349bf5",
+      "size": 2504834,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/4f0b0e37586cc963551ba7184f52e7167a349bf5",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_E1_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40a2d21fe4b129d4418e9311a09111e3521406d1",
+      "size": 2206844,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/40a2d21fe4b129d4418e9311a09111e3521406d1",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_E3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b8d7f3284af6eaecfcfffc1af1bef17911b4820",
+      "size": 1789664,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/7b8d7f3284af6eaecfcfffc1af1bef17911b4820",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_E3_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "074c54e05e9f6a5a4912636a5cb5596c39ee1871",
+      "size": 2130890,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/074c54e05e9f6a5a4912636a5cb5596c39ee1871",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_F2_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "375d82e77d730ba12d9780c36a83ccf69ee6e809",
+      "size": 1857944,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/375d82e77d730ba12d9780c36a83ccf69ee6e809",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_F2_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5c951db69e1f4a025d65ea05aa439c4c049c358",
+      "size": 1805360,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e5c951db69e1f4a025d65ea05aa439c4c049c358",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_F4_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e93f13f0a0a8ef85427b1e49926d1bfb36fd3d95",
+      "size": 1980140,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/e93f13f0a0a8ef85427b1e49926d1bfb36fd3d95",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_F4_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fa88c274ec2a5c8459b6cf4a411c2701d85ad4a",
+      "size": 1922408,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/5fa88c274ec2a5c8459b6cf4a411c2701d85ad4a",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_G1_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d55c7811f86d14a9413837861a805ddebbc00d88",
+      "size": 1989578,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/d55c7811f86d14a9413837861a805ddebbc00d88",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_G1_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "134d8cc1208f874ddf4e92e38da5eceff00fad76",
+      "size": 2959028,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/134d8cc1208f874ddf4e92e38da5eceff00fad76",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_G3_v1_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "31bc5adda1a85a5266c890f7cbfb207c635067ba",
+      "size": 1926902,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/31bc5adda1a85a5266c890f7cbfb207c635067ba",
+      "art": "trem"
+    },
+    {
+      "path": "Strings/Cello Section/trem/trem_G3_v2_1.wav",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e5bc46d26793ae51fe85f4d56994d67133b7f9d",
+      "size": 2008850,
+      "url": "https://api.github.com/repos/sgossner/VSCO-2-CE/git/blobs/1e5bc46d26793ae51fe85f4d56994d67133b7f9d",
+      "art": "trem"
+    }
+  ],
+  "measurements": [
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav",
+      "region": "r0",
+      "peak": 0.104522705078125,
+      "rms": 0.012423019845501778,
+      "bytes": 763418,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_A2_v1_RR2.wav",
+      "region": "r1",
+      "peak": 0.10650634765625,
+      "rms": 0.011262020666222394,
+      "bytes": 714926,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_A2_v2_RR1.wav",
+      "region": "r2",
+      "peak": 0.27294921875,
+      "rms": 0.02336434840434487,
+      "bytes": 748484,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_A2_v2_RR2.wav",
+      "region": "r3",
+      "peak": 0.3192441463470459,
+      "rms": 0.032409521780301036,
+      "bytes": 757718,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_B1_v1_RR1.wav",
+      "region": "r4",
+      "peak": 0.07473766803741455,
+      "rms": 0.006986886755168998,
+      "bytes": 890366,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_B1_v1_RR2.wav",
+      "region": "r5",
+      "peak": 0.05337536334991455,
+      "rms": 0.0061046456439063975,
+      "bytes": 1005728,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_B1_v2_RR1.wav",
+      "region": "r6",
+      "peak": 0.2243959903717041,
+      "rms": 0.01584019964002753,
+      "bytes": 1058144,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_B1_v2_RR2.wav",
+      "region": "r7",
+      "peak": 0.2135009765625,
+      "rms": 0.018012108224774098,
+      "bytes": 851390,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_B3_v1_RR1.wav",
+      "region": "r8",
+      "peak": 0.04382336139678955,
+      "rms": 0.004033341765968013,
+      "bytes": 637034,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_B3_v1_RR2.wav",
+      "region": "r9",
+      "peak": 0.0805356502532959,
+      "rms": 0.007755438436532404,
+      "bytes": 462368,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_B3_v2_RR1.wav",
+      "region": "r10",
+      "peak": 0.1646728515625,
+      "rms": 0.011105336021065875,
+      "bytes": 528038,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_B3_v2_RR2.wav",
+      "region": "r11",
+      "peak": 0.31408703327178955,
+      "rms": 0.022133535198946078,
+      "bytes": 498176,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav",
+      "region": "r12",
+      "peak": 0.07290637493133545,
+      "rms": 0.005894905912798678,
+      "bytes": 829634,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_C1_v1_RR2.wav",
+      "region": "r13",
+      "peak": 0.0703425407409668,
+      "rms": 0.0052991424265826275,
+      "bytes": 858296,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_C1_v2_RR1.wav",
+      "region": "r14",
+      "peak": 0.24395763874053955,
+      "rms": 0.023855476103473813,
+      "bytes": 981176,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_C1_v2_RR2.wav",
+      "region": "r15",
+      "peak": 0.2836916446685791,
+      "rms": 0.016824378879461924,
+      "bytes": 886544,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_C3_v1_RR1.wav",
+      "region": "r16",
+      "peak": 0.10314953327178955,
+      "rms": 0.00886514154230524,
+      "bytes": 704396,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_C3_v1_RR2.wav",
+      "region": "r17",
+      "peak": 0.139617919921875,
+      "rms": 0.011333716144648799,
+      "bytes": 668192,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_C3_v2_RR1.wav",
+      "region": "r18",
+      "peak": 0.40652453899383545,
+      "rms": 0.02688015184321861,
+      "bytes": 762122,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_C3_v2_RR2.wav",
+      "region": "r19",
+      "peak": 0.415283203125,
+      "rms": 0.02222712346578035,
+      "bytes": 717008,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_D2_v1_RR1.wav",
+      "region": "r20",
+      "peak": 0.04556286334991455,
+      "rms": 0.0037791122302956296,
+      "bytes": 723014,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_D2_v1_RR2.wav",
+      "region": "r21",
+      "peak": 0.12768566608428955,
+      "rms": 0.010546728143252967,
+      "bytes": 769676,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_D2_v2_RR1.wav",
+      "region": "r22",
+      "peak": 0.412384033203125,
+      "rms": 0.0272182068604215,
+      "bytes": 770222,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_D2_v2_RR2.wav",
+      "region": "r23",
+      "peak": 0.22439491748809814,
+      "rms": 0.01343445311428291,
+      "bytes": 686930,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_D4_v1_RR1.wav",
+      "region": "r24",
+      "peak": 0.06878662109375,
+      "rms": 0.007513665907177283,
+      "bytes": 246806,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_D4_v1_RR2.wav",
+      "region": "r25",
+      "peak": 0.1190185546875,
+      "rms": 0.006923142116254681,
+      "bytes": 443942,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_D4_v2_RR1.wav",
+      "region": "r26",
+      "peak": 0.251953125,
+      "rms": 0.0224035151146719,
+      "bytes": 345608,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_D4_v2_RR2.wav",
+      "region": "r27",
+      "peak": 0.3211669921875,
+      "rms": 0.028173430543960723,
+      "bytes": 264272,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_E1_v1_RR1.wav",
+      "region": "r28",
+      "peak": 0.04232776165008545,
+      "rms": 0.002998447518079308,
+      "bytes": 842720,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_E1_v1_RR2.wav",
+      "region": "r29",
+      "peak": 0.04666149616241455,
+      "rms": 0.0048325562150797665,
+      "bytes": 688292,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_E1_v2_RR1.wav",
+      "region": "r30",
+      "peak": 0.1437075138092041,
+      "rms": 0.009604286433592202,
+      "bytes": 826130,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_E1_v2_RR2.wav",
+      "region": "r31",
+      "peak": 0.14797985553741455,
+      "rms": 0.011928120785004652,
+      "bytes": 1005260,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_E3_v1_RR1.wav",
+      "region": "r32",
+      "peak": 0.10336315631866455,
+      "rms": 0.00824266371132141,
+      "bytes": 512792,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_E3_v1_RR2.wav",
+      "region": "r33",
+      "peak": 0.27459728717803955,
+      "rms": 0.01484520458554366,
+      "bytes": 550814,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_E3_v2_RR1.wav",
+      "region": "r34",
+      "peak": 0.33990490436553955,
+      "rms": 0.024643036861204556,
+      "bytes": 613436,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_E3_v2_RR2.wav",
+      "region": "r35",
+      "peak": 0.40353405475616455,
+      "rms": 0.02924830876598284,
+      "bytes": 642656,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav",
+      "region": "r36",
+      "peak": 0.079132080078125,
+      "rms": 0.007564487082414905,
+      "bytes": 662600,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_F2_v1_RR2.wav",
+      "region": "r37",
+      "peak": 0.0816957950592041,
+      "rms": 0.0062179220015435585,
+      "bytes": 446198,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_F2_v2_RR1.wav",
+      "region": "r38",
+      "peak": 0.24727225303649902,
+      "rms": 0.024978529365493232,
+      "bytes": 479312,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_F2_v2_RR2.wav",
+      "region": "r39",
+      "peak": 0.25802600383758545,
+      "rms": 0.020221504553260137,
+      "bytes": 537716,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_F4_v1_RR1.wav",
+      "region": "r40",
+      "peak": 0.05145251750946045,
+      "rms": 0.004105820570753862,
+      "bytes": 231038,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_F4_v1_RR2.wav",
+      "region": "r41",
+      "peak": 0.16259753704071045,
+      "rms": 0.012356072631990062,
+      "bytes": 241640,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_F4_v2_RR1.wav",
+      "region": "r42",
+      "peak": 0.3804934024810791,
+      "rms": 0.0316815975444447,
+      "bytes": 267632,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_F4_v2_RR2.wav",
+      "region": "r43",
+      "peak": 0.3871767520904541,
+      "rms": 0.02525958641740908,
+      "bytes": 346466,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_G1_v1_RR1.wav",
+      "region": "r44",
+      "peak": 0.0922849178314209,
+      "rms": 0.009519654124802976,
+      "bytes": 852008,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_G1_v1_RR2.wav",
+      "region": "r45",
+      "peak": 0.12289440631866455,
+      "rms": 0.012845874308929014,
+      "bytes": 718130,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_G1_v2_RR1.wav",
+      "region": "r46",
+      "peak": 0.2271728515625,
+      "rms": 0.023099994833562554,
+      "bytes": 884180,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_G1_v2_RR2.wav",
+      "region": "r47",
+      "peak": 0.1579587459564209,
+      "rms": 0.011737435090007886,
+      "bytes": 977798,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_G3_v1_RR1.wav",
+      "region": "r48",
+      "peak": 0.11325085163116455,
+      "rms": 0.01012049770595325,
+      "bytes": 746396,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_G3_v1_RR2.wav",
+      "region": "r49",
+      "peak": 0.17535400390625,
+      "rms": 0.018658810905947055,
+      "bytes": 719588,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_G3_v2_RR1.wav",
+      "region": "r50",
+      "peak": 0.258819580078125,
+      "rms": 0.023065530699656493,
+      "bytes": 720596,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/pizzT/pizzT_G3_v2_RR2.wav",
+      "region": "r51",
+      "peak": 0.3630673885345459,
+      "rms": 0.02680821374393767,
+      "bytes": 762104,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_A2_v1_RR1.wav",
+      "region": "r52",
+      "peak": 0.06023275852203369,
+      "rms": 0.007605370574532311,
+      "bytes": 421418,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_A2_v1_RR2.wav",
+      "region": "r53",
+      "peak": 0.08800637722015381,
+      "rms": 0.011353474491862192,
+      "bytes": 356546,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_A2_v2_RR1.wav",
+      "region": "r54",
+      "peak": 0.47349750995635986,
+      "rms": 0.03819911367869203,
+      "bytes": 893588,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_A2_v2_RR2.wav",
+      "region": "r55",
+      "peak": 0.4934825897216797,
+      "rms": 0.04776606460046379,
+      "bytes": 871292,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_B1_v1_RR1.wav",
+      "region": "r56",
+      "peak": 0.08340287208557129,
+      "rms": 0.008829860233560478,
+      "bytes": 460220,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_B1_v1_RR2.wav",
+      "region": "r57",
+      "peak": 0.08414340019226074,
+      "rms": 0.009404786635184596,
+      "bytes": 503720,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_B1_v2_RR1.wav",
+      "region": "r58",
+      "peak": 0.29146313667297363,
+      "rms": 0.028545955368477156,
+      "bytes": 476396,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_B1_v2_RR2.wav",
+      "region": "r59",
+      "peak": 0.2906302213668823,
+      "rms": 0.032423644263649264,
+      "bytes": 527474,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_B3_v1_RR1.wav",
+      "region": "r60",
+      "peak": 0.08581435680389404,
+      "rms": 0.008639653729528634,
+      "bytes": 404822,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_B3_v1_RR2.wav",
+      "region": "r61",
+      "peak": 0.08981060981750488,
+      "rms": 0.009121849311616085,
+      "bytes": 368342,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_B3_v2_RR1.wav",
+      "region": "r62",
+      "peak": 0.3516559600830078,
+      "rms": 0.037039172468499255,
+      "bytes": 606824,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_B3_v2_RR2.wav",
+      "region": "r63",
+      "peak": 0.3676326274871826,
+      "rms": 0.02854597672315809,
+      "bytes": 595766,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_C1_v1_RR1.wav",
+      "region": "r64",
+      "peak": 0.06483137607574463,
+      "rms": 0.006375154080975301,
+      "bytes": 825956,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_C1_v1_RR2.wav",
+      "region": "r65",
+      "peak": 0.08754146099090576,
+      "rms": 0.006832754875219763,
+      "bytes": 851288,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_C1_v2_RR1.wav",
+      "region": "r66",
+      "peak": 0.3993399143218994,
+      "rms": 0.037785606845036165,
+      "bytes": 853964,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_C1_v2_RR2.wav",
+      "region": "r67",
+      "peak": 0.4460723400115967,
+      "rms": 0.03975403531527906,
+      "bytes": 926798,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_C3_v1_RR1.wav",
+      "region": "r68",
+      "peak": 0.11142027378082275,
+      "rms": 0.008662158969229847,
+      "bytes": 399308,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_C3_v1_RR2.wav",
+      "region": "r69",
+      "peak": 0.11977064609527588,
+      "rms": 0.011383585324833434,
+      "bytes": 443348,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_C3_v2_RR1.wav",
+      "region": "r70",
+      "peak": 0.314375638961792,
+      "rms": 0.026082681767800143,
+      "bytes": 536360,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_C3_v2_RR2.wav",
+      "region": "r71",
+      "peak": 0.31675779819488525,
+      "rms": 0.0253955677175707,
+      "bytes": 764744,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_D2_v1_RR1.wav",
+      "region": "r72",
+      "peak": 0.07983505725860596,
+      "rms": 0.008956367982862779,
+      "bytes": 394016,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_D2_v1_RR2.wav",
+      "region": "r73",
+      "peak": 0.0940248966217041,
+      "rms": 0.009533732693346175,
+      "bytes": 371936,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_D2_v2_RR1.wav",
+      "region": "r74",
+      "peak": 0.38178324699401855,
+      "rms": 0.03172708045905063,
+      "bytes": 896108,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_D2_v2_RR2.wav",
+      "region": "r75",
+      "peak": 0.4181734323501587,
+      "rms": 0.03206878137950473,
+      "bytes": 783068,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_D4_v1_RR1.wav",
+      "region": "r76",
+      "peak": 0.07509517669677734,
+      "rms": 0.005662814001161974,
+      "bytes": 344240,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_D4_v1_RR2.wav",
+      "region": "r77",
+      "peak": 0.08294594287872314,
+      "rms": 0.0062425141654319765,
+      "bytes": 410558,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_D4_v2_RR1.wav",
+      "region": "r78",
+      "peak": 0.36281728744506836,
+      "rms": 0.025782125129166087,
+      "bytes": 437876,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_D4_v2_RR2.wav",
+      "region": "r79",
+      "peak": 0.42512524127960205,
+      "rms": 0.027148581734931957,
+      "bytes": 401546,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_E1_v1_RR1.wav",
+      "region": "r80",
+      "peak": 0.06895995140075684,
+      "rms": 0.007146528087747576,
+      "bytes": 302264,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_E1_v1_RR2.wav",
+      "region": "r81",
+      "peak": 0.086234450340271,
+      "rms": 0.006531111808432519,
+      "bytes": 359180,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_E1_v2_RR1.wav",
+      "region": "r82",
+      "peak": 0.32677745819091797,
+      "rms": 0.027304529553278365,
+      "bytes": 459140,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_E1_v2_RR2.wav",
+      "region": "r83",
+      "peak": 0.3659517765045166,
+      "rms": 0.02967187839222217,
+      "bytes": 494612,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_E3_v1_RR1.wav",
+      "region": "r84",
+      "peak": 0.07151007652282715,
+      "rms": 0.006781781637920831,
+      "bytes": 358880,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_E3_v1_RR2.wav",
+      "region": "r85",
+      "peak": 0.07335484027862549,
+      "rms": 0.008430542216065064,
+      "bytes": 309428,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_E3_v2_RR1.wav",
+      "region": "r86",
+      "peak": 0.32028698921203613,
+      "rms": 0.03541571229462209,
+      "bytes": 480080,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_E3_v2_RR2.wav",
+      "region": "r87",
+      "peak": 0.348270058631897,
+      "rms": 0.03695391402249645,
+      "bytes": 600680,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_F2_v1_RR1.wav",
+      "region": "r88",
+      "peak": 0.10118257999420166,
+      "rms": 0.010726759727300991,
+      "bytes": 286550,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_F2_v1_RR2.wav",
+      "region": "r89",
+      "peak": 0.10020434856414795,
+      "rms": 0.008893389315302475,
+      "bytes": 297674,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_F2_v2_RR1.wav",
+      "region": "r90",
+      "peak": 0.3946659564971924,
+      "rms": 0.037955390145989774,
+      "bytes": 339830,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_F2_v2_RR2.wav",
+      "region": "r91",
+      "peak": 0.4047977924346924,
+      "rms": 0.03074667795457691,
+      "bytes": 399308,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_F4_v1_RR1.wav",
+      "region": "r92",
+      "peak": 0.08453595638275146,
+      "rms": 0.010039742296007431,
+      "bytes": 207674,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_F4_v1_RR2.wav",
+      "region": "r93",
+      "peak": 0.10824859142303467,
+      "rms": 0.008471433342454832,
+      "bytes": 233954,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_F4_v2_RR1.wav",
+      "region": "r94",
+      "peak": 0.28882038593292236,
+      "rms": 0.03203882722813049,
+      "bytes": 204488,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_F4_v2_RR2.wav",
+      "region": "r95",
+      "peak": 0.33363187313079834,
+      "rms": 0.03125442863387348,
+      "bytes": 356792,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_G1_v1_RR1.wav",
+      "region": "r96",
+      "peak": 0.0763176679611206,
+      "rms": 0.00756800677137371,
+      "bytes": 567434,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_G1_v1_RR2.wav",
+      "region": "r97",
+      "peak": 0.07210755348205566,
+      "rms": 0.008023552964085048,
+      "bytes": 495434,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_G1_v2_RR1.wav",
+      "region": "r98",
+      "peak": 0.26248717308044434,
+      "rms": 0.021789057292900454,
+      "bytes": 856028,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_G1_v2_RR2.wav",
+      "region": "r99",
+      "peak": 0.3493257761001587,
+      "rms": 0.0292209449854402,
+      "bytes": 755624,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_G3_v1_RR1.wav",
+      "region": "r100",
+      "peak": 0.14425420761108398,
+      "rms": 0.015637111495618423,
+      "bytes": 359354,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_G3_v1_RR2.wav",
+      "region": "r101",
+      "peak": 0.1469823122024536,
+      "rms": 0.01343357491022967,
+      "bytes": 392348,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_G3_v2_RR1.wav",
+      "region": "r102",
+      "peak": 0.5092417001724243,
+      "rms": 0.06040525060951692,
+      "bytes": 400208,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/spic/spic_G3_v2_RR2.wav",
+      "region": "r103",
+      "peak": 0.5166217088699341,
+      "rms": 0.048734843323383494,
+      "bytes": 515834,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+      "region": "r104",
+      "peak": 0.06381022930145264,
+      "rms": 0.017177150989669886,
+      "bytes": 2336738,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_A2_v3_1.wav",
+      "region": "r105",
+      "peak": 0.5146708488464355,
+      "rms": 0.0988446145359926,
+      "bytes": 3082676,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_B1_v1_1.wav",
+      "region": "r106",
+      "peak": 0.10081303119659424,
+      "rms": 0.026354208279777268,
+      "bytes": 2372492,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_B1_v3_1.wav",
+      "region": "r107",
+      "peak": 0.5810635089874268,
+      "rms": 0.13512293956992255,
+      "bytes": 3372962,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_B3_v1_1.wav",
+      "region": "r108",
+      "peak": 0.06684374809265137,
+      "rms": 0.013727556262258259,
+      "bytes": 1690082,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_B3_v3_1.wav",
+      "region": "r109",
+      "peak": 0.4249415397644043,
+      "rms": 0.07698085121180073,
+      "bytes": 2865086,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_C1_v1_1.wav",
+      "region": "r110",
+      "peak": 0.16969525814056396,
+      "rms": 0.0310962243473696,
+      "bytes": 2347376,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_C1_v3_1.wav",
+      "region": "r111",
+      "peak": 0.6990830898284912,
+      "rms": 0.1507750973532146,
+      "bytes": 3335948,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+      "region": "r112",
+      "peak": 0.09290528297424316,
+      "rms": 0.019579378875487455,
+      "bytes": 2444174,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_C3_v3_1.wav",
+      "region": "r113",
+      "peak": 0.5328893661499023,
+      "rms": 0.10100214748974087,
+      "bytes": 3019394,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+      "region": "r114",
+      "peak": 0.1276237964630127,
+      "rms": 0.026541829769429436,
+      "bytes": 2550956,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_D2_v3_1.wav",
+      "region": "r115",
+      "peak": 0.6602948904037476,
+      "rms": 0.14831338691556015,
+      "bytes": 3291368,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_D4_v1_1.wav",
+      "region": "r116",
+      "peak": 0.07373917102813721,
+      "rms": 0.012347768077049138,
+      "bytes": 2153228,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_D4_v3_1.wav",
+      "region": "r117",
+      "peak": 0.3477823734283447,
+      "rms": 0.06551932170288367,
+      "bytes": 2801210,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_E1_v1_1.wav",
+      "region": "r118",
+      "peak": 0.0647420883178711,
+      "rms": 0.013757232069101528,
+      "bytes": 2468348,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_E1_v1_2.wav",
+      "region": "r119",
+      "peak": 0.0894622802734375,
+      "rms": 0.016825103442043216,
+      "bytes": 2439512,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_E1_v3_1.wav",
+      "region": "r120",
+      "peak": 0.5986464023590088,
+      "rms": 0.11305284087844653,
+      "bytes": 3080426,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_E3_v1_1.wav",
+      "region": "r121",
+      "peak": 0.11831450462341309,
+      "rms": 0.01946799390701111,
+      "bytes": 2456672,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_E3_v3_1.wav",
+      "region": "r122",
+      "peak": 0.7436994314193726,
+      "rms": 0.14650057055103105,
+      "bytes": 3278270,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_F2_v1_1.wav",
+      "region": "r123",
+      "peak": 0.0809483528137207,
+      "rms": 0.016818638897029073,
+      "bytes": 2186012,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_F2_v3_1.wav",
+      "region": "r124",
+      "peak": 0.5346412658691406,
+      "rms": 0.100910917044758,
+      "bytes": 3062696,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_F4_v1_1.wav",
+      "region": "r125",
+      "peak": 0.059142231941223145,
+      "rms": 0.014354453082212207,
+      "bytes": 1922948,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_F4_v3_1.wav",
+      "region": "r126",
+      "peak": 0.32661008834838867,
+      "rms": 0.0671130794924047,
+      "bytes": 2726342,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+      "region": "r127",
+      "peak": 0.12083709239959717,
+      "rms": 0.026586086987441634,
+      "bytes": 2161700,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_G1_v3_1.wav",
+      "region": "r128",
+      "peak": 0.6441488265991211,
+      "rms": 0.14918994010430373,
+      "bytes": 3370496,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_G3_v1_1.wav",
+      "region": "r129",
+      "peak": 0.09568977355957031,
+      "rms": 0.022394087207067523,
+      "bytes": 2431598,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/susvib/susvib_G3_v3_1.wav",
+      "region": "r130",
+      "peak": 0.5475621223449707,
+      "rms": 0.09111169426127931,
+      "bytes": 3335768,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_A2_v1_1.wav",
+      "region": "r131",
+      "peak": 0.023131132125854492,
+      "rms": 0.0027040250327035305,
+      "bytes": 1999418,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_A2_v2_1.wav",
+      "region": "r132",
+      "peak": 0.9142066240310669,
+      "rms": 0.07477684317954099,
+      "bytes": 2492954,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_B1_v1_1.wav",
+      "region": "r133",
+      "peak": 0.03444015979766846,
+      "rms": 0.004842562399737165,
+      "bytes": 2057552,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_B2_v2_1.wav",
+      "region": "r134",
+      "peak": 0.6827448606491089,
+      "rms": 0.08656479594289922,
+      "bytes": 1816706,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_B3_v1_1.wav",
+      "region": "r135",
+      "peak": 0.02568674087524414,
+      "rms": 0.0026372514716293564,
+      "bytes": 2086118,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_B3_v2_1.wav",
+      "region": "r136",
+      "peak": 0.6547988653182983,
+      "rms": 0.08527617369347305,
+      "bytes": 2201306,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_C1_v2_1.wav",
+      "region": "r137",
+      "peak": 0.9994652271270752,
+      "rms": 0.10573726546275396,
+      "bytes": 2770772,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_C3_v1_1.wav",
+      "region": "r138",
+      "peak": 0.02627718448638916,
+      "rms": 0.002939436317071126,
+      "bytes": 2166440,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_C3_v2_1.wav",
+      "region": "r139",
+      "peak": 0.9848054647445679,
+      "rms": 0.08779640973215282,
+      "bytes": 2155298,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_D2_v1_1.wav",
+      "region": "r140",
+      "peak": 0.027072906494140625,
+      "rms": 0.004002943784725943,
+      "bytes": 1837130,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_D2_v2_1.wav",
+      "excluded": "source reaches full scale",
+      "count": 28
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_D4_v1_1.wav",
+      "region": "r142",
+      "peak": 0.017609477043151855,
+      "rms": 0.0019073529964614396,
+      "bytes": 1747856,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_D4_v2_1.wav",
+      "region": "r143",
+      "peak": 0.6850804090499878,
+      "rms": 0.07853660859358158,
+      "bytes": 1877174,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_E1_v1_1.wav",
+      "region": "r144",
+      "peak": 0.0323258638381958,
+      "rms": 0.0023505843888556935,
+      "bytes": 2504834,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_E1_v2_1.wav",
+      "region": "r145",
+      "peak": 0.7171156406402588,
+      "rms": 0.08124457179536884,
+      "bytes": 2206844,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_E3_v1_1.wav",
+      "region": "r146",
+      "peak": 0.027966856956481934,
+      "rms": 0.004562073730219104,
+      "bytes": 1789664,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_E3_v2_1.wav",
+      "region": "r147",
+      "peak": 0.9434983730316162,
+      "rms": 0.11668919407672206,
+      "bytes": 2130890,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_F2_v1_1.wav",
+      "region": "r148",
+      "peak": 0.03135383129119873,
+      "rms": 0.003461029280286741,
+      "bytes": 1857944,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_F2_v2_1.wav",
+      "region": "r149",
+      "peak": 0.6773560047149658,
+      "rms": 0.08873222443006969,
+      "bytes": 1805360,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_F4_v1_1.wav",
+      "region": "r150",
+      "peak": 0.017605900764465332,
+      "rms": 0.0030220715555705053,
+      "bytes": 1980140,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_F4_v2_1.wav",
+      "region": "r151",
+      "peak": 0.6659023761749268,
+      "rms": 0.0663053680253856,
+      "bytes": 1922408,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_G1_v1_1.wav",
+      "region": "r152",
+      "peak": 0.025724411010742188,
+      "rms": 0.0044407483452702816,
+      "bytes": 1989578,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_G1_v2_1.wav",
+      "region": "r153",
+      "peak": 0.9722350835800171,
+      "rms": 0.10224711634835655,
+      "bytes": 2959028,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_G3_v1_1.wav",
+      "region": "r154",
+      "peak": 0.022405624389648438,
+      "rms": 0.0027411103549014816,
+      "bytes": 1926902,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    },
+    {
+      "source": "Strings/Cello Section/trem/trem_G3_v2_1.wav",
+      "region": "r155",
+      "peak": 0.8878903388977051,
+      "rms": 0.09515724487392131,
+      "bytes": 2008850,
+      "sampleRate": 44100,
+      "bitDepth": 24,
+      "channels": 2,
+      "conversion": "none"
+    }
+  ]
+}
+

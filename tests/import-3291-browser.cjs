@@ -1,0 +1,57 @@
+const fs=require('fs'),path=require('path'),http=require('http'),{chromium}=require(process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES+'/playwright');
+const root=path.resolve(__dirname,'..'),www=path.join(root,'app/src/main/assets/www'),out=path.join(root,'reports/import-3.29.1');fs.mkdirSync(out,{recursive:true});const report={physicalAndroid:false,actualBowedEffigyArchiveAvailable:false,tests:[],errors:[]};
+const server=http.createServer((q,r)=>{let rel=decodeURIComponent(q.url.split('?')[0]);if(rel==='/test.html'){r.setHeader('Content-Type','text/html');return r.end('<!doctype html><html lang="fr"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="css/app.css"><body><div id="app"></div></body></html>');}if(rel==='/')rel='/index.html';const p=path.join(www,rel);r.setHeader('Content-Type',rel.endsWith('.js')?'text/javascript':rel.endsWith('.css')?'text/css':rel.endsWith('.json')?'application/json':rel.endsWith('.html')?'text/html':'application/octet-stream');fs.createReadStream(p).on('error',()=>{r.statusCode=404;r.end();}).pipe(r);});
+(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port,browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--no-sandbox','--autoplay-policy=no-user-gesture-required']});let failed=false;
+try{const page=await browser.newPage({viewport:{width:450,height:900},acceptDownloads:true});page.on('pageerror',e=>report.errors.push(e.message));await page.goto(base+'/test.html');
+async function test(name,fn){try{const result=await page.evaluate(fn);report.tests.push({name,pass:true,result});console.log('PASS',name,JSON.stringify(result));}catch(e){failed=true;report.tests.push({name,pass:false,error:e.message});console.log('FAIL',name,e.message);}}
+await test('preflight identifies a script-dependent patch without reading any audio',async()=>{
+ const D=await import('/js/decent-staged.js'),Z=await import('/js/zip-write.js'),W=await import('/js/wav.js'),ST=await import('/js/state.js');await ST.initStore();
+ const b=new AudioBuffer({numberOfChannels:1,length:22050,sampleRate:44100});for(let j=0;j<b.length;j++)b.getChannelData(0)[j]=.12*Math.sin(j*.06);window.wav=W.encodeWav(b);
+ window.poly='<DecentSampler><groups><group><sample path="Samples/tone.wav" rootNote="60" loNote="60" hiNote="60"/></group></groups></DecentSampler>';
+ window.legato='<DecentSampler><scripts><script path="Scripts/legato.js"/></scripts><groups><group><sample path="Samples/tone.wav" rootNote="60" loNote="60" hiNote="60"/></group></groups></DecentSampler>';
+ window.make=async bad=>new File([await Z.zipBlob([{name:'Poly.dspreset',data:window.poly},...(bad?[{name:'Legato.dspreset',data:window.legato},{name:'Scripts/legato.js',data:'// fixture only; not Bowed Effigy source'}]:[]),{name:'Samples/tone.wav',data:window.wav}])],bad?'Mixed-fixture.dslibrary':'Poly-fixture.dslibrary',{type:'application/octet-stream'});
+ window.mixed=await window.make(true);const source=await D.decentArchiveSource(window.mixed),read=source.read;let audioReads=0;source.read=e=>{if(/\.wav$/i.test(e.name))audioReads++;return read(e);};
+ const list=await D.inspectDecentArchive(source);if(audioReads||list.filter(x=>x.compatible).length!==1||!list.find(x=>!x.compatible)?.issue.includes('scripts'))throw Error(JSON.stringify({audioReads,list}));window.preflight=list;return{audioReads,presets:list.map(x=>({name:x.name,compatible:x.compatible}))};
+});
+await test('compatible preset can be explicitly selected and installed despite another scripted preset',async()=>{
+ const C=await import('/js/bank-import-ui.js'),B=await import('/js/bank-import.js'),P=await import('/js/packs.js');const choice=C.chooseDecentContents(window.mixed);
+ for(let i=0;i<100&&!document.querySelector('[aria-label="Legato.dspreset"]');i++)await new Promise(r=>setTimeout(r,10));
+ const bad=document.querySelector('[aria-label="Legato.dspreset"]'),good=document.querySelector('[aria-label="Poly.dspreset"]');if(!bad?.disabled||bad.checked||!good?.checked)throw Error('unsafe preset selection');
+ const dialog=[...document.querySelectorAll('[role=dialog]')].at(-1);if(!dialog.textContent.includes('scripts'))throw Error('no refusal reason');[...dialog.querySelectorAll('button')].find(x=>x.textContent==='Importer la sélection').click();
+ const selected=await choice;if(selected.decentPresets.join()!=='Poly.dspreset')throw Error('wrong subset');const result=await B.installAnyBank(window.mixed,()=>{},selected);if(result.meta.instruments.length!==1)throw Error('compatible patch not installed');
+ const I=result.meta.instruments[0],got=new Uint8Array(await(await P.packFile(result.meta.id,I.sample,'r0')).arrayBuffer());if(got.length!==window.wav.length||got.some((v,i)=>v!==window.wav[i]))throw Error('sample bytes changed');return{selected:selected.decentPresets,audioBytesPreserved:true};
+});
+await test('closing the preset selection resolves cancellation without installing anything',async()=>{
+ const C=await import('/js/bank-import-ui.js'),P=await import('/js/packs.js'),before=P.installedPacks().length;const pending=C.chooseDecentContents(window.mixed);
+ for(let i=0;i<100&&!document.querySelector('[role=dialog].open');i++)await new Promise(r=>setTimeout(r,10));await new Promise(r=>setTimeout(r,50));[...document.querySelectorAll('[role=dialog]')].at(-1).querySelector('[aria-label="Fermer"]').click();
+ if(await pending!==null||P.installedPacks().length!==before)throw Error('cancel changed banks');await new Promise(r=>setTimeout(r,300));return{cancelled:true};
+});
+await test('corrupt archive produces a visible modal error and leaves the importer reusable',async()=>{
+ const U=await import('/js/bank-import-panel.js');window.panel=U.bankImportPanel();document.body.prepend(window.panel);window.pick=file=>{const input=window.panel.querySelector('input[type=file]'),dt=new DataTransfer();dt.items.add(file);input.files=dt.files;input.dispatchEvent(new Event('change'));};
+ window.badFile=new File(['broken'],'Bowed-Effigy-test-corrupt.dslibrary');window.pick(window.badFile);
+ for(let i=0;i<150&&!document.querySelector('[role=alert]');i++)await new Promise(r=>setTimeout(r,10));const alert=document.querySelector('[role=alert]');if(!alert||!/ZIP tronqué/.test(alert.textContent))throw Error('silent failure');
+  await new Promise(r=>setTimeout(r,350));const r=alert.getBoundingClientRect();if(r.top>=innerHeight||r.bottom<=0)throw Error('error outside screen');if(window.panel.querySelector('input').disabled)throw Error('importer locked');window.errorText=alert.textContent;return{message:alert.textContent,errorVisible:true,retryEnabled:true};
+});
+await page.screenshot({path:path.join(out,'visible-error.png'),fullPage:true});
+await test('diagnostic includes bounded preset/script text and excludes audio',async()=>{
+ const U=await import('/js/bank-import-panel.js'),e=Error('section scripts non prise en charge');e.presetIssues=window.preflight;const d=await U.importDiagnostic(window.mixed,e,'Vérification des presets');if(!d.texts.some(t=>t.name==='Legato.dspreset')||!d.texts.some(t=>t.name.endsWith('.js'))||d.texts.some(t=>/\.wav$/i.test(t.name)))throw Error('diagnostic contents');if(new TextEncoder().encode(JSON.stringify(d)).length>3*1048576)throw Error('diagnostic too big');window.diagnostic=d;return{files:d.texts.map(x=>x.name),bytes:new TextEncoder().encode(JSON.stringify(d)).length};
+});
+const downloadPromise=page.waitForEvent('download');await page.getByRole('button',{name:'Exporter le diagnostic sans audio',exact:true}).click();const download=await downloadPromise;const downloaded=path.join(out,'diagnostic-export-fixture.json');await download.saveAs(downloaded);const diagnostic=JSON.parse(fs.readFileSync(downloaded,'utf8'));if(diagnostic.error!==await page.evaluate(()=>window.errorText)){failed=true;report.errors.push('Exported diagnostic error mismatch');}report.download={file:download.suggestedFilename(),bytes:fs.statSync(downloaded).size};
+await test('unexpected empty exceptions still have a useful error message',async()=>{const U=await import('/js/bank-import-panel.js');for(const e of [null,undefined,'',{name:'QuotaExceededError'},{name:'NotReadableError'}])if(!U.importErrorMessage(e).length)throw Error('blank error');return{cases:5};});
+await test('an archive with only scripted presets shows its refusal and installs no partial bank',async()=>{
+ for(const n of document.querySelectorAll('.sheet,.sheet-backdrop'))n.remove();const Z=await import('/js/zip-write.js'),P=await import('/js/packs.js'),before=P.installedPacks().length;
+ const file=new File([await Z.zipBlob([{name:'Legato.dspreset',data:window.legato},{name:'Scripts/legato.js',data:'// fixture, not vendor source'}])],'Scripted-fixture.dslibrary');window.pick(file);
+ for(let i=0;i<150&&!document.querySelector('[role=alert]');i++)await new Promise(r=>setTimeout(r,10));const message=document.querySelector('[role=alert]')?.textContent;if(!message?.includes('Aucun preset compatible')||!message.includes('scripts'))throw Error('script refusal hidden');
+ if(P.installedPacks().length!==before)throw Error('partial bank published');return{message,partialBank:false};
+});
+await test('a successful retry and duplicate both show a result and unlock the picker',async()=>{
+ for(const n of document.querySelectorAll('.sheet,.sheet-backdrop'))n.remove();const ST=await import('/js/state.js'),project=JSON.stringify(ST.state.project);window.pick(await window.make(false));
+ for(let i=0;i<300&&window.panel.querySelector('input').disabled;i++)await new Promise(r=>setTimeout(r,10));if(!/ajoutée|déjà installé|mise à jour/i.test(window.panel.textContent))throw Error('retry had no result: '+window.panel.textContent.slice(0,300));
+ window.pick(await window.make(false));for(let i=0;i<300&&window.panel.querySelector('input').disabled;i++)await new Promise(r=>setTimeout(r,10));if(!/déjà installé/i.test(window.panel.textContent)||window.panel.querySelector('input').disabled)throw Error('duplicate silent or locked: '+window.panel.textContent.slice(-400));if(JSON.stringify(ST.state.project)!==project)throw Error('project modified');ST.flushSave();return{duplicateVisible:true,projectUnchanged:true};
+});
+await page.reload();await test('last import result persists after reload',async()=>{const ST=await import('/js/state.js');await ST.initStore();if(ST.state.settings.lastBankImport?.kind!=='success')throw Error('last result lost');ST.updateSettings(s=>{s.tutorialDone=true;});ST.flushSave();return{kind:ST.state.settings.lastBankImport.kind};});
+await page.goto(base+'/');await page.waitForTimeout(1600);const skip=page.locator('.tuto .tuto-skip');if(await skip.count())await skip.click();await page.evaluate(()=>window.pupitreOpenSettings());await page.getByRole('button',{name:/Banques ajoutées|Ajouter une banque de sons/}).click();await page.waitForTimeout(350);const live=page.locator('[role=dialog]').last();if(await live.locator('.bank-import-panel input[type=file]').count()!==1)throw Error('new importer not wired into full app');report.fullAppImporter=true;report.fullAppLoaded=await page.title();
+}finally{await browser.close();server.close();}if(report.errors.length)failed=true;fs.writeFileSync(path.join(out,'browser.json'),JSON.stringify(report,null,2));process.exitCode=failed?1:0;
+})().catch(e=>{console.error(e.stack);server.close();process.exit(1);});
+
+
