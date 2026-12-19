@@ -1,0 +1,197 @@
+PUPITRE — CAHIER DES CHARGES À TRANSMETTRE À L’IA DE DÉVELOPPEMENT
+Base vérifiée 5.0.0, code Android 210 • Évolution proposée vers la 5.5
+Priorité absolue — Les notes se coupent trop tôt et les liaisons sonnent artificielles
+
+MA DEMANDE
+
+Je veux pouvoir jouer une mélodie lente et expressive sans entendre le son s’éteindre brutalement entre les notes, ni un glissement électronique à chaque changement de hauteur. Beaucoup de notes semblent écourtées, en particulier en jeu lié et en portamento, mais aussi dans d’autres modes. Vérifie également les notes isolées, les répétitions, les accords, les tenues et la dernière note de chaque phrase.
+
+Je préfère des instruments expressifs et spectaculaires, même si on s’éloigne du timbre d’origine. Je tiens à conserver une attaque vivante, la matière acoustique, le relief des nuances et une fin de note crédible. Je ne veux ni saturation facile, ni effet de synthétiseur imposé, ni réverbération qui masque des trous.
+
+Travaille sur les sources, reproduis les défauts, corrige-les et fournis les tests. La première livraison doit être un correctif de continuité sonore isolé et réversible. N’active les améliorations créatives qu’après avoir obtenu une base stable. Si les banques réelles manquent, avance avec des sons de contrôle et indique précisément ce qui reste à écouter.
+
+CONTEXTE ET FICHIERS
+
+• Application Android ARM64, paquet fr.pupitre.atelier.cinematic. Cible principale Samsung Galaxy Tab S8 Ultra, 8 Go de RAM. Vérifier les haut-parleurs, le casque filaire et le Bluetooth Realme Buds Air 5 Pro.
+• Archive à joindre séparément à ce texte — Pupitre-5.0.0-sources.zip. Empreinte SHA-256 de la base examinée
+  3262864d13e2fdc20a5f4d497938fbc52e8d87805c7318c1622d6aed2d195144
+• Lire LIRE-EN-PREMIER.md. Les chemins JS ci-dessous sont relatifs à app/src/main/assets/www/js/. Moteur natif dans app/src/main/cpp/pwa/. L’archive exclut les échantillons et la clé privée. Les banques intégrées se récupèrent avec tools/import-samples.py depuis un APK complet compatible. Les banques importées par l’utilisateur restent séparées.
+• Banques prioritaires pour les essais — Bowed Effigie pour les tenues et les raccords, DK Solo Cello pour les nuances et la saturation. Comparer à des cordes intégrées, à un instrument à vent et à un piano. Inclure si disponibles Spellsinger, VT Strands et une banque SFZ. Ne pas supposer que toutes utilisent le même chemin audio.
+• Préserver projets, banques, presets, automatisations, réglages MIDI et possibilité de mise à jour par-dessus la version installée. Travailler sur des copies des projets. Ne jamais publier les banques privées, la clé ni les mots de passe.
+
+════════════════════════════════════════════════════════════════
+LOT 0 — CORRIGER LES COUPURES AVANT TOUT AUTRE CHANTIER
+════════════════════════════════════════════════════════════════
+
+0.1  Distinguer quatre symptômes à l’oreille
+
+A. La touche reste enfoncée mais le son s’arrête. Vérifier la fin physique de l’échantillon, les bornes, la boucle, le streaming, le vol de voix et les événements de coupure.
+B. La note suivante entre après un trou, une chute de niveau ou un clic. Vérifier les deux enveloppes et le premier son réellement audible de la nouvelle prise.
+C. La touche est relâchée et la matière disparaît comme si l’on fermait un interrupteur. Examiner la queue de l’échantillon, la courbe de relâchement, les samples de release et la fin du transport.
+D. La durée est correcte mais le raccord sonne synthétique. Examiner le glissement, le redémarrage du vibrato, les battements, le changement de couche et les annulations de phase.
+
+Commencer par le signal sec et enregistrer simultanément la sortie traitée. Refaire le même passage avec Émotion désactivée, puis active, avec et sans Frisson. Isoler ensuite les effets de banque, le mixage, la salle et le mastering. Identifier le premier étage où le défaut apparaît.
+
+0.2  Points précis vérifiés dans la 5.0.0
+
+Les mesures suivantes proviennent de fonctions JavaScript sur des cas contrôlés. Elles ne prouvent pas à elles seules la cause des coupures dans les banques de l’utilisateur. Le script de reproduction se trouve à la fin de ce fichier.
+
+1) Deux relâchements différents pour une même note
+Fichier mapped-envelope.js, fonctions mappedAmplitude, rawAt, schedule, release et apply.
+
+Avec les courbes Decent par défaut, un sustain à 1 et une release de 400 ms, 200 ms après la fin de la note écrite, l’enveloppe vaut 0,0625 (−24,08 dB). En simulant le relâchement au clavier au même instant, elle vaut 0,22313 (−13,03 dB). Écart de 11,05 dB à mi-relâchement.
+
+La branche programmée tient compte de hasRelCurve() pour choisir la loi. Les ancres créées par release() et apply() utilisent spec.linearRelease seul. Unifier le calcul de la courbe, de la valeur instantanée, des rampes programmées et du temps de fin. Vérifier les courbes positives, négatives, nulles et les modifications de contrôleur pendant la queue. Éviter de remonter le gain au relâchement d’une touche lâchée en pleine attaque. Préserver les différences musicales explicitement voulues.
+
+2) Le fondu peut dépasser ce que l’ancienne voix peut encore fournir
+Fichiers audio.js, autour de canJoin et joining, et connected-notes.js, fonction retireTake.
+
+Une ancienne voix disposant de plus de 8 ms de son peut être retenue pour un raccord beaucoup plus long. Dans le test fourni, il lui reste 20 ms et l’attaque linéaire suivante dure 120 ms. L’arrêt est maintenu à 20 ms. À cet instant, la nouvelle enveloppe n’atteint que 16,7 % de sa cible (−15,56 dB). Cette valeur concerne la voix entrante seule.
+
+Calculer le chevauchement réellement utilisable après délai, silence initial, transposition et fin de source. Tenir compte du niveau actuel des deux prises, y compris si l’ancienne est déjà en release. Ajuster conjointement la sortie et l’entrée. Si le nouveau son arrive tard, utiliser sa zone audible préparée, une queue disponible ou une réattaque douce. Ne pas arrêter une prise encore exploitable avant confirmation de la suivante. Ne jamais lire au-delà du fichier ni prolonger artificiellement un silence écrit.
+
+3) Le comportement du portamento change brutalement selon l’intervalle
+Fichier connected-notes.js, fonctions slidePlan et slideSource. Vérifier aussi legatoPlan et legatoCommit dans audio.js.
+
+Sur le chemin des échantillons mappés, avec 450 ms entre attaques et une note de 500 ms, quatre demi-tons donnent un déplacement partagé de 400 cents en 114 ms. À cinq demi-tons, seule la nouvelle voix approche sa cible de 35 cents en 114 ms. Ce seuil est une piste pour expliquer une sensation de glissement artificiel. D’autres options peuvent ensuite raccourcir ce mouvement.
+
+En legato ordinaire, privilégier la continuité d’archet ou de souffle. Réserver les glissements nettement audibles au portamento voulu. Faire évoluer la profondeur et la durée progressivement selon le registre, l’intervalle, le tempo, la vélocité et le chevauchement. Conserver les vraies transitions enregistrées lorsqu’elles existent. Éviter de superposer un deuxième glissement aux transitions d’auteur et de remettre à zéro un pitch bend déjà en cours.
+
+4) Transition enregistrée et tenue de destination
+Fichiers recorded-legato.js, fonction stopPreviousRecordedVoice, et audio.js, fonctions playRecordedTransition et appel de stopPreviousRecordedVoice.
+
+Le code prévoit une extinction en 8 ms et un arrêt à 12 ms pour la voix précédente dans ce chemin. Il peut demander cet arrêt avant que playRecordedTransition vérifie la disponibilité de la tenue. Tester une tenue absente, retardée, trop courte ou hors de la plage de transposition admise. Valider transition, destination et durée avant de remplacer l’ancienne voix. Prévoir un retour à une attaque normale de la bonne note si la transition est indisponible. Éviter l’arrêt simultané de toutes les couches.
+
+5) Autres causes à vérifier, même sans legato
+• audio.js — linkLegato, holdNote, liveRelease, finish, nettoyage des voix, retards de chargement, allocation des voix et fin de lecture. Comparer les seuils de liaison du clavier, du séquenceur et des transitions enregistrées. Vérifier les notes raccourcies au bord d’un clip et les notes à cheval sur une boucle de transport.
+• mapped-loop.js, source-crossfade.js et audio.js — comparer loop_continuous, loop_sustain, one_shot et absence de boucle. En sortie de boucle, contrôler la position réelle après changement de vitesse, vibrato et portamento. Vérifier le passage vers la queue et l’alignement des deux canaux. Une prise sans boucle exploitable doit pouvoir finir naturellement. Signaler sa durée limitée ou proposer une extension facultative après analyse.
+• decent-chokes.js et release-event.js — distinguer coupure monophonique intentionnelle, note répétée, pédale, échantillon de relâchement et plusieurs microphones d’une même frappe. Éviter le double déclenchement de release et la suppression d’une seconde couche appartenant à la même note.
+• emotion.js et emotion-bus.js — vérifier si l’activation d’Émotion impose une liaison à une piste censée rester détachée. Donner priorité au choix explicite de l’utilisateur. Préserver les notes d’un accord, même si les doigts arrivent avec quelques millisecondes d’écart.
+• daw/song.js, daw/engine.js et daw/keyboardui.js — distinguer la durée écrite, la durée de touche réellement tenue, le sustain et la durée audible. Tracer les changements de doigt, glissements sur le clavier tactile, pointercancel, note-off MIDI, CC64, pause et reprise.
+• disk-samples.js, buffers et moteur C++ — séparer chargement tardif, sous-alimentation audio, source épuisée et vol de voix. Précharger les attaques et les queues critiques. Sous pression, alléger d’abord les doublures et effets facultatifs. Protéger la mélodie et ses raccords sans laisser de voix bloquée.
+
+0.3  Diagnostic à ajouter
+
+Étendre note-lifecycle.js et le diagnostic existant. Conserver dans un tampon circulaire borné les dernières fins de notes, même après disparition de la voix. Ne pas écrire de fichier ni allouer des objets à chaque échantillon sur le fil audio.
+
+Pour chaque incident, noter un identifiant de note et de groupe, la piste, la banque, la région, la hauteur, le mode de jeu, les heures prévues et réelles, le note-off, la pédale, la durée disponible, la boucle, les gains de sortie et d’entrée, la charge et la cause finale. Distinguer au minimum fin naturelle, relâchement, étouffement auteur, liaison, vol de voix, retard, manque de données, fin de clip et arrêt explicite.
+
+Ajouter un bouton « Signaler une coupure » marquant les dernières secondes du journal. Permettre l’export local du diagnostic. Ne joindre aucun son ni chemin privé sans action volontaire de l’utilisateur.
+
+0.4  Scénarios de validation obligatoires pour ce correctif
+
+Commencer avec une source synthétique stable, une attaque connue et un échantillon bouclé. Tester ensuite les banques musicales réellement disponibles.
+
+• Tenue isolée de 0,1 / 0,5 / 2 / 8 / 30 secondes, puis relâchement. Tester aussi le relâchement en pleine attaque et en pleine boucle.
+• Phrase de référence, notes MIDI 48, 50, 53, 52, 48, dans la tessiture de la banque. Départs espacés de 500 ms, durées de 520 ms, dernière note tenue 4 secondes. Refaire avec des durées de 500, 480 et 440 ms. Ajouter un silence volontaire de 250 ms qui doit rester perceptible.
+• Gamme rapide, note répétée, trille, sauts de 1, 2, 4, 5, 7 et 12 demi-tons dans les deux sens. Essayer des intervalles entre attaques de 80, 160, 300, 450 et 900 ms. Tester notes douces puis fortes et le mouvement inverse.
+• Accords de trois et six sons, attaques simultanées puis décalées de 5 à 30 ms, pédale enfoncée et relâchée. Les modes staccato, pizzicato et percussion doivent conserver leurs fins courtes intentionnelles.
+• Même phrase au clavier, en MIDI, dans le séquenceur, après réouverture, en lecture préparée, sur piste gelée et à l’export. Tester la première et la dernière note, les changements de tempo, les départs au milieu d’un clip et les passages de boucle.
+• Contrôler à 44,1 et 48 kHz, cache froid puis chaud, avec 1, 32, 64 et 128 voix. Vérifier sur l’appareil la latence et les interruptions. Un mix global non silencieux ne garantit pas que la mélodie soit intacte.
+
+Critères d’acceptation proposés
+• Sur une tenue de contrôle, aucune extinction avant le relâchement lorsqu’une boucle valide est disponible. Aucune note bloquée après relâchement et fin de sa queue.
+• Pour des enveloppes et événements identiques, viser moins de 0,5 dB d’écart entre les courbes du direct et du séquenceur au-dessus de −50 dB. Aligner les signaux dans le temps avant comparaison.
+• Sur des raccords de contrôle à niveau stable, signaler un creux supérieur à 6 dB pendant plus de 15 ms ou un pic supérieur à 3 dB par rapport aux plateaux voisins. Mesurer aussi la continuité de la forme d’onde et la hauteur. Ces seuils servent au diagnostic, pas à aplatir l’interprétation.
+• Écouter les rendus avant et après à sonie égalisée à 0,3 dB près, au casque, sur haut-parleurs et en mono. Examiner séparément le son sec, l’ancienne voix, la nouvelle voix, leur somme et la sortie finale. Refuser toute correction qui déplace le défaut vers une autre articulation, crée du pompage ou augmente la saturation.
+• Livrer un tableau avant/après, les défauts restant ouverts et de courts WAV comparatifs si les sources sont disponibles. Indiquer clairement les essais simulés et les essais réels.
+
+════════════════════════════════════════════════════════════════
+APRÈS VALIDATION DU LOT 0 — FEUILLE DE ROUTE PUPITRE 5.5
+════════════════════════════════════════════════════════════════
+
+LOT 1 — BANQUES ET INTERPRÉTATION
+
+1. Profil sonore par banque. Mesurer progressivement les crêtes, la sonie, le silence initial, le temps de montée, les résonances, les boucles, les queues, les écarts entre couches de vélocité et la cohérence mono. Distinguer une source déjà écrêtée d’une surcharge dans le moteur. Mémoriser les résultats par version de banque. Ne pas normaliser toutes les notes au même niveau. Sur une grosse banque, limiter la mémoire et analyser par blocs en arrière-plan.
+
+2. Expression par note. Faire varier l’entrée du vibrato, la pression d’archet, le souffle, les accents et le relâchement selon la phrase. La 5.0 partage une modulation entre les voix d’une piste. Ajouter une part individuelle, reproductible à l’export, en évitant de redoubler le vibrato déjà enregistré. Une note tenue doit pouvoir évoluer sous le doigt sans redéclenchement.
+
+3. Résonances. Tester des modèles légers de caisse et de cordes sympathiques, une persistance harmonique après le jeu et une réponse des cuivres aux fortes nuances. Adapter la quantité à la prise existante et compenser le gain. Prévoir une désactivation par piste.
+
+4. Du soliste à l’ensemble. Privilégier des prises réellement différentes, des alternances disponibles et une répartition musicale des voix. Décaler subtilement les attaques, changements d’archet et positions. Surveiller la compatibilité mono. Ne pas présenter des doubles modulés comme de nouveaux enregistrements.
+
+5. Répartition des ressources. Dans emotion-bus.js, la qualité dépend actuellement de l’ordre de création des bus. Vérifier notamment le passage de six à quatre puis deux copies et la réduction des effets à partir de la cinquième piste. Donner la priorité au soliste audible et à la piste jouée, avec des changements progressifs et sans saut au déplacement d’une piste.
+
+LOT 2 — MIXAGE, SATURATION ET MASTERING
+
+6. AutoMix fidèle au morceau entendu. Dans daw/automix.js, analyzeSong prépare des événements par piste sans ajouter directement la liste autoEvents utilisée dans l’aperçu de daw/automixui.js. Rejouer les gestes artistiques et le tempo réel tout en isolant les anciennes corrections automatiques. Ne pas appliquer deux fois les gains. Comparer les passages calmes, les crescendos et les sommets avant de proposer un mix.
+
+7. Rôles musicaux par passage. Permettre à un violoncelle de passer d’une basse d’accompagnement à un solo puis à un ensemble. Autoriser les rôles et réglages verrouillés. Ne pas remonter automatiquement une piste que l’utilisateur a volontairement placée au loin.
+
+8. Démasquage dynamique. Le système actuel combine huit bandes, une analyse par mesure et des traitements ciblés. Ajouter des fenêtres plus courtes pour les attaques. Si les cors couvrent le violoncelle, chercher la zone réelle de conflit et essayer une réduction locale de 1 à 3 dB sur les cors, limitée au conflit. Contrôler le cumul avec l’EQ manuelle, le compresseur et les corrections automatiques.
+
+9. Marge prédictive. Anticiper dans le séquenceur les attaques simultanées, les doublures, les queues de réverbération et les couches Frisson. En direct, protéger les crêtes avec une latence maîtrisée. Mesurer avant et après chaque étage important. Préserver les protections des banques importées. Vérifier DK Solo Cello en solo puis dans des accords et un orchestre dense. Ne pas obtenir la propreté en écrasant les nuances.
+
+10. Profondeur orchestrale. Définir cinq plans réglables, du soliste proche à l’ambiance lointaine. Coordonner son direct, réflexions précoces, largeur, diffusion et atténuation des aigus. Tenir compte de la salle déjà présente dans les prises. Garder les graves stables au centre et vérifier le rendu mono.
+
+11. Mastering cinéma. Dans daw/automaster.js, les essais de traitement des longs morceaux utilisent huit extraits de quatre secondes. Conserver ce mode rapide pour l’aperçu. Ajouter une vérification finale du morceau entier par blocs, avec crêtes interéchantillons, sonie, contraste entre sections, réduction du limiteur et horodatage des dépassements. Préserver une marge adaptée à la cible choisie.
+
+12. Écoute et export. Séparer le profil d’écoute des haut-parleurs de la Tab S8 Ultra du fichier exporté. Tester le grave perceptible, les résonances de caisse et les aigus agressifs sur la tablette. Proposer un rendu hors ligne haute qualité avec queues complètes, ressources suffisantes pour chaque piste et export WAV 24 bits. Dans daw/compare-ui.js, vérifier que le témoin sec neutralise réellement Émotion et que la version traitée rejoue les gestes et le tempo. Autoriser le choix manuel du passage comparé.
+
+LOT 3 — COMPOSITION ET ORCHESTRATION
+
+13. Développement thématique. À partir de quatre mesures sélectionnées, proposer introduction, exposition intime, réponse, développement, montée, climax et rappel final. Garder un intervalle caractéristique, le rythme et les accents reconnaissables. Permettre de régénérer une seule section. Écouter chaque proposition avant insertion et pouvoir l’annuler.
+
+14. Conduite des voix. Améliorer chordVoicings dans daw/harmony.js et les plans de daw/composition.js. Optimiser sur plusieurs accords les notes communes, la tessiture, les renversements, la basse et le mouvement contraire. Garder la possibilité de grands sauts expressifs.
+
+Cas de référence, accords Ré mineur → Si♭ → Fa → Do. Les trois voix supérieures produites sur les triades testées sont [62,65,69], [58,62,65], [53,57,60], [48,52,55]. Le déplacement cumulé atteint 41 demi-tons. Comparer avec [62,65,69], [62,65,70], [60,65,69], [60,64,67], soit 7 demi-tons. Conserver indépendamment la ligne de basse. Laisser choisir entre fluidité et mouvement dramatique.
+
+15. Couleurs harmoniques. Proposer des variantes néoclassique, fantastique, nordique, tragique, aventure, horreur psychologique, science-fiction et sacrée. Utiliser avec discernement pédales, accords suspendus, neuvièmes, emprunts modaux et résolutions retardées. Expliquer en termes musicaux l’effet de chaque variante.
+
+16. Contrechant indépendant. Faire répondre un instrument dans les respirations de la mélodie. Varier rythme, contour et registre. Prévoir des passages de relais entre bois, cordes et cuivres, et vérifier que le thème reste intelligible.
+
+17. Orchestration évolutive. Fonder les propositions sur les banques réellement disponibles, leur tessiture et leurs articulations. Exemple de forme en 32 mesures à essayer
+   1–4     Violoncelle solo et piano feutré
+   5–8     Entrée des altos
+   9–12    Réponse de bois
+   13–16   Ostinato de cordes
+   17–20   Entrée progressive des cors
+   21–24   Suspension et retrait des graves
+   25–28   Orchestre complet et percussions
+   29–32   Retour du soliste et résonance finale
+
+LOT 4 — DIRECTION MUSICALE ET CONFORT
+
+18. Chef d’orchestre virtuel. Ajouter une courbe d’intensité dramatique dessinable au doigt ou au stylet au-dessus des pistes. Piloter séparément les nuances, les entrées de familles, les accents, la respiration, la largeur et la profondeur. Laisser verrouiller chaque paramètre. Les changements de notes ou d’harmonie demandent une préécoute et une validation. Conserver la courbe Émotion par piste et afficher comment elle se combine avec la courbe globale.
+
+19. Frisson 2.0. Dans emotion.js, scoreEmotion utilise un ensemble de temps déjà renforcés. Sur deux pistes éligibles jouant ensemble, inverser leur ordre a déplacé l’octave grave de l’une à l’autre. Classer d’abord tous les candidats selon leur rôle, le registre, l’harmonie, la densité et la marge disponible. Refaire le test après permutation des pistes. Préparer les sommets par le contraste, le retrait temporaire des graves, une suspension et le retour de l’ensemble. Rendre la doublure grave facultative.
+
+20. Confort et performances. Précharger les prochains sons et alléger progressivement les pistes secondaires. Prévoir un gel réversible sans perte d’automation, la récupération facultative des dernières notes MIDI jouées, plusieurs prises comparables, le remplacement d’une banque avec conservation des nuances compatibles et un repérage des notes anormalement écourtées dans le piano-roll.
+
+LIVRAISONS ATTENDUES
+
+• D’abord un correctif ciblé du lot 0, puis des lots séparés avec tests de non-régression. Documenter les limites et les comportements effectivement modifiés. Ne pas présenter une piste d’amélioration comme déjà réalisée.
+• Exécuter depuis la racine du projet les commandes suivantes selon l’environnement disponible
+  npm test
+  node --experimental-vm-modules tools/check-modules.cjs
+  bash tests/check-native.sh
+• Compléter les tests existants, notamment tools/stress-128.cjs, tools/accord-452.mjs et tools/test-emotion.cjs, par des rendus de liaisons et de fins de notes. Le nombre de tests réussis ne remplace pas l’écoute des banques réelles.
+• Fournir les sources modifiées, les tests, un journal clair et, si l’environnement le permet, un APK de mise à jour signé avec le certificat d’origine, avec un versionCode supérieur à celui déjà installé. Vérifier le manifeste, la signature, les ressources et la migration d’un projet témoin. En cas d’absence de la clé, fournir la procédure de signature privée et signaler la limite. Ne jamais conseiller de désinstaller l’application pour contourner un échec de mise à jour.
+
+════════════════════════════════════════════════════════════════
+ANNEXE — TEST MINIMAL REPRODUCTIBLE SUR LES SOURCES 5.0.0
+════════════════════════════════════════════════════════════════
+
+Copier uniquement le code entre les deux repères dans probe-notes.mjs à la racine du projet, à côté de package.json. Exécuter node probe-notes.mjs avant et après le correctif. Ce test contrôle les enveloppes et événements prévus. Il ne rend pas le signal audio. Le troisième cas compare deux plans de glissement. Ajouter ensuite des assertions et des rendus audio correspondant aux choix retenus.
+
+--- DÉBUT DU CODE ---
+import { mappedAmplitude, DECENT_CURVES } from './app/src/main/assets/www/js/mapped-envelope.js'
+import { retireTake, slidePlan } from './app/src/main/assets/www/js/connected-notes.js'
+const spec = {delay:0, attack:.01, hold:0, decay:0, sustain:1,
+  release:.4, curves:DECENT_CURVES, linearRelease:false}
+const fake = () => ({cancelAndHoldAtTime(){}, setValueAtTime(){},
+  linearRampToValueAtTime(){}, setTargetAtTime(){}})
+for (const live of [false,true]) {
+  const env = mappedAmplitude({currentTime:0},fake(),spec,
+    {start:0,gate:live?120:1,peak:1})
+  if (live) env.release(1)
+  const v=env.valueAt(1.2)
+  console.log(live?'clavier':'partition',v,20*Math.log10(v),'dB')
+}
+let stop
+const old={out:{gain:fake()}, joinLevel:()=>1,
+  mappedSources:[{stop(t){stop=t}}], end:1.02}
+retireTake(old,1,.12,u=>u,null)
+console.log('arrêt',stop,'gain entrant en dB',20*Math.log10((stop-1)/.12))
+for (const interval of [4,5]) console.log(interval,slidePlan('port',interval,.45,.5))
+--- FIN DU CODE ---
